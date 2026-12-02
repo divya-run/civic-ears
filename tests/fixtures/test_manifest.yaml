@@ -1,1 +1,10 @@
-bWVldGluZ3M6CiAgLSBpZDogdGVzdC0yMDI2LTAzLTMwCiAgICBjaXR5OiBGZXN0dXMKICAgIGJvZHk6IENpdHkgQ291bmNpbAogICAgZGF0ZTogIjIwMjYtMDMtMzAiCiAgICBhdWRpbzogbWVkaWEvdGVzdF9tZWV0aW5nLm1wMwogICAgbW9ja19ldmVudHM6IG1vY2tfZXZlbnRzLmpzb24KICAgIGNlbnRlcjogWzM4LjIyMDYsIC05MC4zOTYwXQogICAgZ2VvX2hpbnRzOgogICAgICAiT2xkIEVuZ2xhbmQiOiBbMzguMjQwMCwgLTkwLjQxNzBdCg==
+meetings:
+  - id: test-2026-03-30
+    city: Festus
+    body: City Council
+    date: "2026-03-30"
+    audio: media/test_meeting.mp3
+    mock_events: mock_events.json
+    center: [38.2206, -90.3960]
+    geo_hints:
+      "Old England": [38.2400, -90.4170]

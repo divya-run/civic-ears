@@ -1,1 +1,59 @@
-IiIiUGhhc2UgMSBjaGVja3BvaW50OiBCdWRnZXQuY2hlY2soKSByZWZ1c2VzIG92ZXJzcGVuZCBhbmQgb3ZlcnNpemVkIHJlcXVlc3RzLiIiIgppbXBvcnQganNvbgppbXBvcnQgc3lzCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKc3lzLnBhdGguaW5zZXJ0KDAsIHN0cihQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50LnBhcmVudCkpCgpmcm9tIGNpdmljX2VhcnMuZW1iZXIgaW1wb3J0IEJ1ZGdldCwgQnVkZ2V0RXhjZWVkZWQsIGNvc3RfdXNkCgoKZGVmIHRlc3Rfb3ZlcnNpemVkX3JlcXVlc3RfcmVmdXNlZCh0bXBfcGF0aCk6CiAgICBiID0gQnVkZ2V0LmxvYWQoOC4wLCB0bXBfcGF0aCAvICJ0cmFjZS5qc29ubCIpCiAgICB0cnk6CiAgICAgICAgYi5jaGVjaygxOTBfMDAxLCAxMDApCiAgICBleGNlcHQgQnVkZ2V0RXhjZWVkZWQgYXMgZToKICAgICAgICBhc3NlcnQgInNwbGl0IiBpbiBzdHIoZSkKICAgIGVsc2U6CiAgICAgICAgcmFpc2UgQXNzZXJ0aW9uRXJyb3IoIm92ZXJzaXplZCByZXF1ZXN0IHdhcyBub3QgcmVmdXNlZCIpCgoKZGVmIHRlc3Rfc3BlbmRfbmVhcl9jYXBfcmVmdXNlZCh0bXBfcGF0aCk6CiAgICBwID0gdG1wX3BhdGggLyAidHJhY2UuanNvbmwiCiAgICAjIEZha2Ugc3BlbmQgb2YgJDcuOTkgYWxyZWFkeSBpbiB0aGUgdHJhY2U7IGEgJDAuMDEyIHdvcnN0LWNhc2UgY2FsbCBtdXN0IGZhaWwuCiAgICBwLndyaXRlX3RleHQoanNvbi5kdW1wcyh7Im1vY2siOiBGYWxzZSwgImNvc3RfdXNkIjogNy45OSwgImlucHV0X3Rva2VucyI6IDEwMDAsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIm91dHB1dF90b2tlbnMiOiAxMDAwLCAiYXVkaW9fc2Vjb25kcyI6IE5vbmV9KSArICJcbiIpCiAgICBiID0gQnVkZ2V0LmxvYWQoOC4wLCBwKQogICAgYXNzZXJ0IGFicyhiLnNwZW50X3VzZCAtIDcuOTkpIDwgMWUtOQogICAgdHJ5OgogICAgICAgIGIuY2hlY2soMTAwXzAwMCwgNDAwMCkgICMgd29yc3QgY2FzZSAkMC4wMSBpbnB1dCArICQwLjAwMiBvdXRwdXQgPSAkMC4wMTIsIG92ZXIgY2FwCiAgICBleGNlcHQgQnVkZ2V0RXhjZWVkZWQ6CiAgICAgICAgcGFzcwogICAgZWxzZToKICAgICAgICByYWlzZSBBc3NlcnRpb25FcnJvcigiY2FsbCBvdmVyIGNhcCB3YXMgbm90IHJlZnVzZWQiKQoKCmRlZiB0ZXN0X21vY2tfcmVjb3Jkc19pZ25vcmVkX29uX2xvYWQodG1wX3BhdGgpOgogICAgcCA9IHRtcF9wYXRoIC8gInRyYWNlLmpzb25sIgogICAgcC53cml0ZV90ZXh0KGpzb24uZHVtcHMoeyJtb2NrIjogVHJ1ZSwgImNvc3RfdXNkIjogOTk5LjAsICJpbnB1dF90b2tlbnMiOiAxLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICJvdXRwdXRfdG9rZW5zIjogMSwgImF1ZGlvX3NlY29uZHMiOiBOb25lfSkgKyAiXG4iKQogICAgYiA9IEJ1ZGdldC5sb2FkKDguMCwgcCkKICAgIGFzc2VydCBiLnNwZW50X3VzZCA9PSAwLjAgYW5kIGIuY2FsbHMgPT0gMAoKCmRlZiB0ZXN0X2Nvc3RfbWF0aCgpOgogICAgYXNzZXJ0IGFicyhjb3N0X3VzZCgxXzAwMF8wMDAsIDApIC0gMC4xMCkgPCAxZS05CiAgICBhc3NlcnQgYWJzKGNvc3RfdXNkKDAsIDFfMDAwXzAwMCkgLSAwLjUwKSA8IDFlLTkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgaW1wb3J0IHRlbXBmaWxlCiAgICBmb3IgbmFtZSwgZm4gaW4gbGlzdChnbG9iYWxzKCkuaXRlbXMoKSk6CiAgICAgICAgaWYgbmFtZS5zdGFydHN3aXRoKCJ0ZXN0XyIpOgogICAgICAgICAgICB3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIHRkOgogICAgICAgICAgICAgICAgaWYgInRtcF9wYXRoIiBpbiBmbi5fX2NvZGVfXy5jb192YXJuYW1lczoKICAgICAgICAgICAgICAgICAgICBmbihQYXRoKHRkKSkKICAgICAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICAgICAgZm4oKQogICAgICAgICAgICBwcmludChmIlBBU1Mge25hbWV9IikKICAgIHByaW50KCJhbGwgYnVkZ2V0IHRlc3RzIHBhc3NlZCIpCg==
+"""Phase 1 checkpoint: Budget.check() refuses overspend and oversized requests."""
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from civic_ears.ember import Budget, BudgetExceeded, cost_usd
+
+
+def test_oversized_request_refused(tmp_path):
+    b = Budget.load(8.0, tmp_path / "trace.jsonl")
+    try:
+        b.check(190_001, 100)
+    except BudgetExceeded as e:
+        assert "split" in str(e)
+    else:
+        raise AssertionError("oversized request was not refused")
+
+
+def test_spend_near_cap_refused(tmp_path):
+    p = tmp_path / "trace.jsonl"
+    # Fake spend of $7.99 already in the trace; a $0.012 worst-case call must fail.
+    p.write_text(json.dumps({"mock": False, "cost_usd": 7.99, "input_tokens": 1000,
+                             "output_tokens": 1000, "audio_seconds": None}) + "\n")
+    b = Budget.load(8.0, p)
+    assert abs(b.spent_usd - 7.99) < 1e-9
+    try:
+        b.check(100_000, 4000)  # worst case $0.01 input + $0.002 output = $0.012, over cap
+    except BudgetExceeded:
+        pass
+    else:
+        raise AssertionError("call over cap was not refused")
+
+
+def test_mock_records_ignored_on_load(tmp_path):
+    p = tmp_path / "trace.jsonl"
+    p.write_text(json.dumps({"mock": True, "cost_usd": 999.0, "input_tokens": 1,
+                             "output_tokens": 1, "audio_seconds": None}) + "\n")
+    b = Budget.load(8.0, p)
+    assert b.spent_usd == 0.0 and b.calls == 0
+
+
+def test_cost_math():
+    assert abs(cost_usd(1_000_000, 0) - 0.10) < 1e-9
+    assert abs(cost_usd(0, 1_000_000) - 0.50) < 1e-9
+
+
+if __name__ == "__main__":
+    import tempfile
+    for name, fn in list(globals().items()):
+        if name.startswith("test_"):
+            with tempfile.TemporaryDirectory() as td:
+                if "tmp_path" in fn.__code__.co_varnames:
+                    fn(Path(td))
+                else:
+                    fn()
+            print(f"PASS {name}")
+    print("all budget tests passed")

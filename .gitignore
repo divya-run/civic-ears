@@ -1,1 +1,9 @@
-bWVkaWEvCioubXAzCioubXA0Ci5nZW9jYWNoZS5qc29uCmFsZXJ0cy5qc29uCnRyYWNlcy9tb2NrX3RyYWNlLmpzb25sCl9fcHljYWNoZV9fLwouZW52Ci52ZW52Lwo=
+media/
+*.mp3
+*.mp4
+.geocache.json
+alerts.json
+traces/mock_trace.jsonl
+__pycache__/
+.env
+.venv/

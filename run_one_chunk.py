@@ -1,1 +1,96 @@
-IiIiUnVuIE9ORSBFbWJlciBleHRyYWN0aW9uIGNhbGwgb24gYSBzaW5nbGUgMzAtbWludXRlIGNodW5rLgoKVXNhZ2UgKEdpdEh1YiBBY3Rpb25zLCBvbmUtY2h1bmsgd29ya2Zsb3cpOgogICAgcHl0aG9uIC11IHJ1bl9vbmVfY2h1bmsucHkgLS1hdWRpbyBtZWRpYS9zYW5qb3NlLWNvdW5jaWwtMjAyNi0xMS0xNy5tcDMgLS1zdGFydCAxOTA3CgpTYW4gSm9zZSBDaXR5IENvdW5jaWwsIE5vdiAxNyAyMDI2LCBpdGVtIDguMSAoZmlsZSAyNi0xMjIwKSBzdGFydHMgYXQKMTkwNyBzZWNvbmRzIGluIHRoZSBHcmFuaWN1cyByZWNvcmRpbmcuIFRoaXMgc2NyaXB0IGN1dHMgZXhhY3RseSBvbmUKMTgwMC1zZWNvbmQgY2h1bmsgKDE5MDctMzcwNyksIG1vbm8gMTYga0h6IDMyIGticHMsIGFuZCBzZW5kcyBpdCB0bwpNdXNlIEVtYmVyIG9uY2UgYXQgcmVhc29uaW5nIGVmZm9ydCBsb3cuIE5vdGhpbmcgZWxzZSBpcyBzZW50IHRvIEVtYmVyLgoKV3JpdGVzIG91dHB1dHMvb25lX2NodW5rX2V2ZW50cy5qc29uIGFuZCBwcmludHMgaW5wdXRfdG9rZW5zLApvdXRwdXRfdG9rZW5zLCBjb3N0X3VzZCwgYW5kIG1lYXN1cmVkIGF1ZGlvIHRva2VucyBwZXIgc2Vjb25kCihpbnB1dF90b2tlbnMgLyAxODAwKS4gQnVkZ2V0IGNhcCAkOCwgdHJhY2UgdHJhY2VzL2VtYmVyX3RyYWNlLmpzb25sLgoiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBqc29uCmltcG9ydCBvcwppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50CnN5cy5wYXRoLmluc2VydCgwLCBzdHIoUk9PVCkpCgpmcm9tIGNpdmljX2VhcnMuZW1iZXIgaW1wb3J0IEJ1ZGdldCwgRW1iZXIsIGNvc3RfdXNkICAjIG5vcWE6IEU0MDIKZnJvbSBjaXZpY19lYXJzLmV4dHJhY3QgaW1wb3J0IEVWRU5UX1NDSEVNQSwgUFJPTVBUICAjIG5vcWE6IEU0MDIKCkNIVU5LX1NFQyA9IDE4MDAKRVNUX0lOUFVUX1RPS0VOUyA9IENIVU5LX1NFQyAqIDUwICsgODAwICAjIDkwLDgwMCwgY29uc2VydmF0aXZlIDUwIHRvay9zZWMKTUFYX09VVFBVVF9UT0tFTlMgPSA2MDAwCgoKZGVmIG1haW4oKSAtPiBOb25lOgogICAgcCA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPSJTZW5kIG9uZSAzMC1taW51dGUgY2h1bmsgdG8gRW1iZXIuIikKICAgIHAuYWRkX2FyZ3VtZW50KCItLWF1ZGlvIiwgcmVxdWlyZWQ9VHJ1ZSwgaGVscD0iTG9jYWwgTVAzIHBhdGgsIGZ1bGwgbWVldGluZy4iKQogICAgcC5hZGRfYXJndW1lbnQoIi0tc3RhcnQiLCB0eXBlPWludCwgcmVxdWlyZWQ9VHJ1ZSwgaGVscD0iQ2h1bmsgc3RhcnQgb2Zmc2V0IGluIHNlY29uZHMuIikKICAgIHAuYWRkX2FyZ3VtZW50KCItLWNpdHkiLCBkZWZhdWx0PSJTYW4gSm9zZSIpCiAgICBwLmFkZF9hcmd1bWVudCgiLS1ib2R5IiwgZGVmYXVsdD0iQ2l0eSBDb3VuY2lsIikKICAgIHAuYWRkX2FyZ3VtZW50KCItLWRhdGUiLCBkZWZhdWx0PSIyMDI2LTExLTE3IikKICAgIHAuYWRkX2FyZ3VtZW50KCItLW1lZXRpbmctaWQiLCBkZWZhdWx0PSJzYW5qb3NlLWNvdW5jaWwtMjAyNi0xMS0xNyIpCiAgICBwLmFkZF9hcmd1bWVudCgiLS1idWRnZXQiLCB0eXBlPWZsb2F0LCBkZWZhdWx0PWZsb2F0KG9zLmVudmlyb24uZ2V0KCJCVURHRVRfU1RPUF9VU0QiLCAiOC4wMCIpKSkKICAgIGEgPSBwLnBhcnNlX2FyZ3MoKQoKICAgIHNyYyA9IFBhdGgoYS5hdWRpbykKICAgIGlmIG5vdCBzcmMuZXhpc3RzKCk6CiAgICAgICAgc3lzLmV4aXQoZiJBdWRpbyBmaWxlIG5vdCBmb3VuZDoge3NyY30iKQoKICAgIGJ1ZGdldCA9IEJ1ZGdldC5sb2FkKGEuYnVkZ2V0LCBST09UIC8gInRyYWNlcyIgLyAiZW1iZXJfdHJhY2UuanNvbmwiKQogICAgZW1iZXIgPSBFbWJlcihidWRnZXQsIG1vY2s9RmFsc2UsIGVmZm9ydD0ibG93IikKCiAgICB3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIHRkOgogICAgICAgIGNodW5rID0gUGF0aCh0ZCkgLyAiY2h1bmsubXAzIgogICAgICAgIHN1YnByb2Nlc3MucnVuKAogICAgICAgICAgICBbImZmbXBlZyIsICIteSIsICItbG9nbGV2ZWwiLCAiZXJyb3IiLCAiLXNzIiwgc3RyKGEuc3RhcnQpLCAiLXQiLCBzdHIoQ0hVTktfU0VDKSwKICAgICAgICAgICAgICItaSIsIHN0cihzcmMpLCAiLWFjIiwgIjEiLCAiLWFyIiwgIjE2MDAwIiwgIi1iOmEiLCAiMzJrIiwgc3RyKGNodW5rKV0sCiAgICAgICAgICAgIGNoZWNrPVRydWUsCiAgICAgICAgKQogICAgICAgIHByb21wdCA9IFBST01QVC5mb3JtYXQoCiAgICAgICAgICAgIG9mZnNldD1hLnN0YXJ0LCBib2R5PWEuYm9keSwgY2l0eT1hLmNpdHksIGRhdGU9YS5kYXRlKQogICAgICAgIG91dCA9IGVtYmVyLmNhbGwoCiAgICAgICAgICAgIHRhc2s9ImV4dHJhY3RfZXZlbnRzIiwKICAgICAgICAgICAgcGFydHM9W2VtYmVyLnRleHRfcGFydChwcm9tcHQpLCBlbWJlci5hdWRpb19wYXJ0KGNodW5rKV0sCiAgICAgICAgICAgIHNjaGVtYT1FVkVOVF9TQ0hFTUEsCiAgICAgICAgICAgIGVzdF9pbnB1dF90b2tlbnM9RVNUX0lOUFVUX1RPS0VOUywKICAgICAgICAgICAgbWF4X291dHB1dF90b2tlbnM9TUFYX09VVFBVVF9UT0tFTlMsCiAgICAgICAgICAgIGF1ZGlvX3NlY29uZHM9ZmxvYXQoQ0hVTktfU0VDKSwKICAgICAgICAgICAgbWV0YT17Im1lZXRpbmdfaWQiOiBhLm1lZXRpbmdfaWQsICJjaHVua19vZmZzZXQiOiBhLnN0YXJ0fSwKICAgICAgICApCgogICAgZXZlbnRzID0gb3V0LmdldCgiZXZlbnRzIiwgW10pCiAgICBmb3IgZSBpbiBldmVudHM6CiAgICAgICAgZS51cGRhdGUobWVldGluZ19pZD1hLm1lZXRpbmdfaWQsIGNpdHk9YS5jaXR5LCBib2R5PWEuYm9keSwKICAgICAgICAgICAgICAgICBkYXRlPWEuZGF0ZSwgc291cmNlPSJhdWRpbyIsCiAgICAgICAgICAgICAgICAgdmlkZW9fdXJsPSJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PV8wUEpDS0gyM2s4IikKCiAgICBvdXRfZGlyID0gUk9PVCAvICJvdXRwdXRzIgogICAgb3V0X2Rpci5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICAob3V0X2RpciAvICJvbmVfY2h1bmtfZXZlbnRzLmpzb24iKS53cml0ZV90ZXh0KGpzb24uZHVtcHMoZXZlbnRzLCBpbmRlbnQ9MikpCgogICAgaW5fdG9rID0gYnVkZ2V0LmlucHV0X3Rva2VucwogICAgb3V0X3RvayA9IGJ1ZGdldC5vdXRwdXRfdG9rZW5zCiAgICBjb3N0ID0gY29zdF91c2QoaW5fdG9rLCBvdXRfdG9rKQogICAgcHJpbnQoZiJldmVudHM6IHtsZW4oZXZlbnRzKX0iKQogICAgcHJpbnQoZiJpbnB1dF90b2tlbnM6IHtpbl90b2t9IikKICAgIHByaW50KGYib3V0cHV0X3Rva2Vuczoge291dF90b2t9IikKICAgIHByaW50KGYiY29zdF91c2Q6IHtjb3N0Oi42Zn0iKQogICAgcHJpbnQoZiJtZWFzdXJlZF9hdWRpb190b2tlbnNfcGVyX3NlYzoge2luX3RvayAvIENIVU5LX1NFQzouMmZ9IikKICAgIHByaW50KGYic3BlbnRfdXNkX3RvdGFsOiB7YnVkZ2V0LnNwZW50X3VzZDouNmZ9IikKICAgIHByaW50KCJ3cm90ZSBvdXRwdXRzL29uZV9jaHVua19ldmVudHMuanNvbiIpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+"""Run ONE Ember extraction call on a single 30-minute chunk.
+
+Usage (GitHub Actions, one-chunk workflow):
+    python -u run_one_chunk.py --audio media/sanjose-council-2026-11-17.mp3 --start 1907
+
+San Jose City Council, Nov 17 2026, item 8.1 (file 26-1220) starts at
+1907 seconds in the Granicus recording. This script cuts exactly one
+1800-second chunk (1907-3707), mono 16 kHz 32 kbps, and sends it to
+Muse Ember once at reasoning effort low. Nothing else is sent to Ember.
+
+Writes outputs/one_chunk_events.json and prints input_tokens,
+output_tokens, cost_usd, and measured audio tokens per second
+(input_tokens / 1800). Budget cap $8, trace traces/ember_trace.jsonl.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
+
+from civic_ears.ember import Budget, Ember, cost_usd  # noqa: E402
+from civic_ears.extract import EVENT_SCHEMA, PROMPT  # noqa: E402
+
+CHUNK_SEC = 1800
+EST_INPUT_TOKENS = CHUNK_SEC * 50 + 800  # 90,800, conservative 50 tok/sec
+MAX_OUTPUT_TOKENS = 6000
+
+
+def main() -> None:
+    p = argparse.ArgumentParser(description="Send one 30-minute chunk to Ember.")
+    p.add_argument("--audio", required=True, help="Local MP3 path, full meeting.")
+    p.add_argument("--start", type=int, required=True, help="Chunk start offset in seconds.")
+    p.add_argument("--city", default="San Jose")
+    p.add_argument("--body", default="City Council")
+    p.add_argument("--date", default="2026-11-17")
+    p.add_argument("--meeting-id", default="sanjose-council-2026-11-17")
+    p.add_argument("--budget", type=float, default=float(os.environ.get("BUDGET_STOP_USD", "8.00")))
+    a = p.parse_args()
+
+    src = Path(a.audio)
+    if not src.exists():
+        sys.exit(f"Audio file not found: {src}")
+
+    budget = Budget.load(a.budget, ROOT / "traces" / "ember_trace.jsonl")
+    ember = Ember(budget, mock=False, effort="low")
+
+    with tempfile.TemporaryDirectory() as td:
+        chunk = Path(td) / "chunk.mp3"
+        subprocess.run(
+            ["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a.start), "-t", str(CHUNK_SEC),
+             "-i", str(src), "-ac", "1", "-ar", "16000", "-b:a", "32k", str(chunk)],
+            check=True,
+        )
+        prompt = PROMPT.format(
+            offset=a.start, body=a.body, city=a.city, date=a.date)
+        out = ember.call(
+            task="extract_events",
+            parts=[ember.text_part(prompt), ember.audio_part(chunk)],
+            schema=EVENT_SCHEMA,
+            est_input_tokens=EST_INPUT_TOKENS,
+            max_output_tokens=MAX_OUTPUT_TOKENS,
+            audio_seconds=float(CHUNK_SEC),
+            meta={"meeting_id": a.meeting_id, "chunk_offset": a.start},
+        )
+
+    events = out.get("events", [])
+    for e in events:
+        e.update(meeting_id=a.meeting_id, city=a.city, body=a.body,
+                 date=a.date, source="audio",
+                 video_url="https://www.youtube.com/watch?v=_0PJCKH23k8")
+
+    out_dir = ROOT / "outputs"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "one_chunk_events.json").write_text(json.dumps(events, indent=2))
+
+    in_tok = budget.input_tokens
+    out_tok = budget.output_tokens
+    cost = cost_usd(in_tok, out_tok)
+    print(f"events: {len(events)}")
+    print(f"input_tokens: {in_tok}")
+    print(f"output_tokens: {out_tok}")
+    print(f"cost_usd: {cost:.6f}")
+    print(f"measured_audio_tokens_per_sec: {in_tok / CHUNK_SEC:.2f}")
+    print(f"spent_usd_total: {budget.spent_usd:.6f}")
+    print("wrote outputs/one_chunk_events.json")
+
+
+if __name__ == "__main__":
+    main()

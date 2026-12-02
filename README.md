@@ -1,1 +1,73 @@
-IyBDaXZpYyBFYXJzCgoqKk11c2UgRW1iZXIgbGlzdGVucyB0byBldmVyeSBjaXR5IGNvdW5jaWwgYW5kIHBsYW5uaW5nIG1lZXRpbmcsIHRoZW4gdGVsbHMgZWFjaCByZXNpZGVudCBvbmx5IHdoYXQgYWZmZWN0cyB0aGVpciBibG9jaywgd2hpbGUgdGhlcmUncyBzdGlsbCB0aW1lIHRvIHNwZWFrIHVwLioqCgpNb3N0IHBlb3BsZSBuZXZlciB3YXRjaCBhIGZvdXItaG91ciBjb3VuY2lsIG1lZXRpbmcsIHNvIHRoZXkgZmluZCBvdXQgYWJvdXQgYSByZXpvbmluZyBvciBhIGRhdGEgY2VudGVyIGFmdGVyIHRoZSB2b3RlLiBJbiBGZXN0dXMsIE1PLCB0aGUgZGF0YSBjZW50ZXIgd2VudCB0aHJvdWdoIGZpdmUgcHVibGljIG1lZXRpbmdzIG92ZXIgMTU0IGRheXMgYmVmb3JlIHRoZSBmaW5hbCA24oCTMiB2b3RlIG9uIE1hcmNoIDMwLCAyMDI2LiBBIHdlZWsgbGF0ZXIsIHZvdGVycyByZW1vdmVkIGV2ZXJ5IGluY3VtYmVudCBvbiB0aGUgYmFsbG90LiBDaXZpYyBFYXJzIHdvdWxkIGhhdmUgYWxlcnRlZCBuZWFyYnkgcmVzaWRlbnRzIGF0IHRoZSBmaXJzdCBvZiB0aG9zZSBtZWV0aW5ncy4KCiMjIEhvdyBpdCB3b3JrcwoKMS4gKipDb2xsZWN0OioqIG1lZXRpbmcgcmVjb3JkaW5ncyAoWW91VHViZSwgR3JhbmljdXMpIHZpYSBgeXQtZGxwYCwgcGx1cyBhZ2VuZGEvbWludXRlcyBQREZzLgoyLiAqKkNodW5rOioqIDMwLW1pbnV0ZSBtb25vIDE2IGtIeiBNUDMgc2xpY2VzLCBzbyBldmVyeSBjYWxsIHN0YXlzIHVuZGVyIEVtYmVyJ3MgMjAwSy10b2tlbiBsb25nLWNvbnRleHQgdGllci4KMy4gKipFbWJlciBsaXN0ZW5zOioqIG5hdGl2ZSBhdWRpbyBpbnB1dCDihpIgc2NoZW1hLWd1YXJhbnRlZWQgSlNPTiBwZXIgYWdlbmRhIGl0ZW06IHBsYWNlLCBzdGFnZSwgdm90ZSwgaW1wYWN0IDHigJM1LCBuZXh0IGRlYWRsaW5lLCBjbGlwIHRpbWVzdGFtcHMgKGBjaXZpY19lYXJzL2V4dHJhY3QucHlgKS4KNC4gKipQbGFjZToqKiBVUyBDZW5zdXMgZ2VvY29kZXIsIHRoZW4gT3BlblN0cmVldE1hcCwgdGhlbiBwZXItY2l0eSBoaW50cyAoYGNpdmljX2VhcnMvZ2VvLnB5YCkuCjUuICoqUmFuazoqKiBkaXN0YW5jZSDDlyBpbnRlcmVzdCDDlyBpbXBhY3Qgw5cgaG93IGNsb3NlIHRoZSBpdGVtIGlzIHRvIGEgdm90ZSAoYGNpdmljX2VhcnMvYWxlcnRzLnB5YCkuCjYuICoqQWxlcnQ6KiogYSBzZWNvbmQgRW1iZXIgcGFzcyBhdCBtaW5pbWFsIHJlYXNvbmluZyBlZmZvcnQgd3JpdGVzIHRoZSBhbGVydCBhbmQgYSBuZXV0cmFsIGNvbW1lbnQgZW1haWwuCgojIyBCdWRnZXQgc2FmZXR5IChyZWFkIHRoaXMgZmlyc3QpCgpUaGUgTWV0YSBzcGVuZC1saW1pdCBhbGVydCAqKm9ubHkgZW1haWxzIHlvdTsgaXQgZG9lc24ndCBzdG9wIHVzYWdlKiosIGFuZCBnb2luZyBvdmVyICQxMCBkaXNxdWFsaWZpZXMgdGhlIGVudHJ5LiBTbyBgY2l2aWNfZWFycy9lbWJlci5weWA6CgotIHJlZnVzZXMgYW55IGNhbGwgd2hvc2Ugd29yc3QtY2FzZSBjb3N0IHdvdWxkIHB1c2ggdG90YWwgc3BlbmQgcGFzdCBgLS1idWRnZXRgIChkZWZhdWx0ICoqJDgqKik7Ci0gcmVidWlsZHMgcnVubmluZyBzcGVuZCBmcm9tIGB0cmFjZXMvZW1iZXJfdHJhY2UuanNvbmxgIG9uIGV2ZXJ5IHN0YXJ0LCBzbyByZXN0YXJ0cyBjYW4ndCBvdmVyc3BlbmQ7Ci0gcmVmdXNlcyByZXF1ZXN0cyBvdmVyIDE5MEsgaW5wdXQgdG9rZW5zIChhdm9pZHMgdGhlIGhpZ2hlciBsb25nLWNvbnRleHQgcmF0ZSk7Ci0gcnVucyBleHRyYWN0aW9uIGF0IHJlYXNvbmluZyBlZmZvcnQgYGxvd2AgKEVtYmVyIGRlZmF1bHRzIHRvIGBtYXhgLCBhbmQgcmVhc29uaW5nIHRva2VucyBiaWxsIGFzIG91dHB1dCk7Ci0gbWVhc3VyZXMgdGhlIHJlYWwgYXVkaW8gdG9rZW5zLXBlci1zZWNvbmQgb24gdGhlIGZpcnN0IGNhbGwgYW5kIHVzZXMgdGhhdCBmb3IgZXZlcnkgbGF0ZXIgZXN0aW1hdGUuCgojIyBSdW4gaXQKCmBgYGJhc2gKcGlwIGluc3RhbGwgb3BlbmFpIHB5eWFtbCB5dC1kbHAgICAgICAjIHBsdXMgZmZtcGVnIG9uIHlvdXIgUEFUSApleHBvcnQgTU9ERUxfQVBJX0tFWT0uLi4gICAgICAgICAgICAgICMgZnJvbSBkZXYubWV0YS5haQoKIyAwLiBEcnkgcnVuLCBubyBrZXksIG5vIHNwZW5kIChtYWtlcyBhIHNpbGVudC1pc2ggdGVzdCB0b25lIGZpcnN0KQpta2RpciAtcCB0ZXN0cy9maXh0dXJlcy9tZWRpYSAmJiBmZm1wZWcgLWYgbGF2ZmkgLWkgInNpbmU9ZnJlcXVlbmN5PTQ0MDpkdXJhdGlvbj00MDAwIiAtYWMgMSAtYXIgMTYwMDAgLWI6YSAxNmsgdGVzdHMvZml4dHVyZXMvbWVkaWEvdGVzdF9tZWV0aW5nLm1wMwpweXRob24gLW0gY2l2aWNfZWFycy5jbGkgcnVuIC0tbWFuaWZlc3QgdGVzdHMvZml4dHVyZXMvdGVzdF9tYW5pZmVzdC55YW1sIC0tbW9jayAtLW9mZmxpbmUgLS1mcmVzaAoKIyAxLiBQYXN0ZSByZWNvcmRpbmcgVVJMcyBpbnRvIG1hbmlmZXN0cy9jYWxpZm9ybmlhLnlhbWwgKGFuZCBmZXN0dXMueWFtbCksIHRoZW4KcHl0aG9uIC1tIGNpdmljX2VhcnMuY2xpIGZldGNoIC0tbWFuaWZlc3QgbWFuaWZlc3RzL2NhbGlmb3JuaWEueWFtbAojICAgIGFuZCBhZGQgYGF1ZGlvOiBtZWRpYS88aWQ+Lm1wM2AgdG8gZWFjaCBtZWV0aW5nCgojIDIuIENhbGlicmF0ZSBvbiBPTkUgbWVldGluZyBhbmQgY2hlY2sgdGhlIGNvc3QgaXQgcHJpbnRzCnB5dGhvbiAtbSBjaXZpY19lYXJzLmNsaSBydW4gLS1tYW5pZmVzdCBtYW5pZmVzdHMvY2FsaWZvcm5pYS55YW1sIC0tbGltaXQgMSAtLWJ1ZGdldCA4CgojIDMuIFNjYWxlIHVwIChpdCBzdG9wcyBpdHNlbGYgYXQgdGhlIGNhcCBhbmQga2VlcHMgd2hhdCBpdCBoYXMpCnB5dGhvbiAtbSBjaXZpY19lYXJzLmNsaSBydW4gLS1tYW5pZmVzdCBtYW5pZmVzdHMvY2FsaWZvcm5pYS55YW1sIC0tYnVkZ2V0IDgKCiMgNC4gQWxlcnRzIGZvciBhbiBhZGRyZXNzCnB5dGhvbiAtbSBjaXZpY19lYXJzLmNsaSBhbGVydHMgLS1hZGRyZXNzICIyMDAgRSBTYW50YSBDbGFyYSBTdCwgU2FuIEpvc2UsIENBIiBcCiAgLS1jaXR5ICJTYW4gSm9zZSIgLS1pbnRlcmVzdHMgZGF0YV9jZW50ZXIsaG91c2luZyAtLXJhZGl1cyAxLjUKCiMgNS4gVXNhZ2UgdGFibGUgZm9yIHRoZSBzdWJtaXNzaW9uCnB5dGhvbiAtbSBjaXZpY19lYXJzLmNsaSByZXBvcnQgICAgICAgIyB3cml0ZXMgdHJhY2VzL1VTQUdFLm1kCmBgYAoKT3BlbiB0aGUgZGVtbyB3aXRoIGBjZCB3ZWIgJiYgcHl0aG9uIC1tIGh0dHAuc2VydmVyYCDihpIgaHR0cDovL2xvY2FsaG9zdDo4MDAwLiBPbmNlIGB3ZWIvZGF0YS9ldmVudHMuanNvbmAgZXhpc3RzLCB0aGUgTGl2ZSB2aWV3IGFkZHMgRW1iZXIncyBldmVudHMgKG1hcmtlZCAiZnJvbSBFbWJlciIsIHdpdGgganVtcC10by1jbGlwIGxpbmtzKSB0byB0aGUgYnVpbHQtaW4gc2FtcGxlIGl0ZW1zLgoKIyMgUmVwbyBtYXAKCmBgYApjaXZpY19lYXJzL2VtYmVyLnB5ICAgICBSZXNwb25zZXMgQVBJIGNsaWVudCwgYnVkZ2V0IGd1YXJkLCB0b2tlbiB0cmFjZQpjaXZpY19lYXJzL2V4dHJhY3QucHkgICBjaHVua2luZyArIGV4dHJhY3Rpb24gc2NoZW1hICsgcHJvbXB0CmNpdmljX2VhcnMvZ2VvLnB5ICAgICAgIGdlb2NvZGluZyArIGRpc3RhbmNlCmNpdmljX2VhcnMvYWxlcnRzLnB5ICAgIHJhbmtpbmcgKyBhbGVydC9lbWFpbCB3cml0ZXIKY2l2aWNfZWFycy9jbGkucHkgICAgICAgZmV0Y2ggLyBydW4gLyBhbGVydHMgLyByZXBvcnQKbWFuaWZlc3RzLyAgICAgICAgICAgICAgRmVzdHVzIHJlcGxheSArIGxpdmUgQ2FsaWZvcm5pYSBtZWV0aW5ncwp3ZWIvaW5kZXguaHRtbCAgICAgICAgICBkZW1vOiBGZXN0dXMgcmVwbGF5LCBsaXZlIENhbGlmb3JuaWEgYWxlcnRzLCBjb3N0IG1vZGVsCnRyYWNlcy8gICAgICAgICAgICAgICAgIGVtYmVyX3RyYWNlLmpzb25sIChldmVyeSBjYWxsKSwgVVNBR0UubWQKYGBgCgojIyBTb3VyY2VzIGZvciB0aGUgZGVtbydzIHNhbXBsZSBpdGVtcwoKRmVzdHVzOiBTdC4gTG91aXMgUHVibGljIFJhZGlvLCBLQ1VSLCBMZWFkZXIgUHVibGljYXRpb25zLCBFJkUgTmV3cywgQ2l0eSBvZiBGZXN0dXMgc3RhdGVtZW50IChGZWIgMjUsIDIwMjYpLiBJbmRlcGVuZGVuY2U6IEtDVVIsIE5ld3N3ZWVrLiBTYW4gSm9zZTogS1FFRCAoQXVnIDIwMjYpLiBGYWlyZmllbGQ6IEFCQzEwIHZpYSBGb3VyV2Vla01CQS4gTW9udGVyZXkgUGFyazogTEEgVGltZXMsIFBsYW5ldGl6ZW4sIEtBQkMuIFRoZSBzYW1wbGUgaXRlbXMgd2VyZSB3cml0dGVuIGJ5IGhhbmQgZnJvbSB0aGlzIHJlcG9ydGluZzsgdGhlIHBpcGVsaW5lIHJlcGxhY2VzIHRoZW0gd2l0aCBFbWJlciBvdXRwdXQuCgpCdWlsdCBmb3IgdGhlIE1ldGEgTXVzZSBFbWJlciBIYWNrYXRob24sIE5vdiAyMyB0byBEZWMgMiwgMjAyNi4K
+# Civic Ears
+
+**Muse Ember listens to every city council and planning meeting, then tells each resident only what affects their block, while there's still time to speak up.**
+
+Most people never watch a four-hour council meeting, so they find out about a rezoning or a data center after the vote. In Festus, MO, the data center went through five public meetings over 154 days before the final 6–2 vote on March 30, 2026. A week later, voters removed every incumbent on the ballot. Civic Ears would have alerted nearby residents at the first of those meetings.
+
+## How it works
+
+1. **Collect:** meeting recordings (YouTube, Granicus) via `yt-dlp`, plus agenda/minutes PDFs.
+2. **Chunk:** 30-minute mono 16 kHz MP3 slices, so every call stays under Ember's 200K-token long-context tier.
+3. **Ember listens:** native audio input → schema-guaranteed JSON per agenda item: place, stage, vote, impact 1–5, next deadline, clip timestamps (`civic_ears/extract.py`).
+4. **Place:** US Census geocoder, then OpenStreetMap, then per-city hints (`civic_ears/geo.py`).
+5. **Rank:** distance × interest × impact × how close the item is to a vote (`civic_ears/alerts.py`).
+6. **Alert:** a second Ember pass at minimal reasoning effort writes the alert and a neutral comment email.
+
+## Budget safety (read this first)
+
+The Meta spend-limit alert **only emails you; it doesn't stop usage**, and going over $10 disqualifies the entry. So `civic_ears/ember.py`:
+
+- refuses any call whose worst-case cost would push total spend past `--budget` (default **$8**);
+- rebuilds running spend from `traces/ember_trace.jsonl` on every start, so restarts can't overspend;
+- refuses requests over 190K input tokens (avoids the higher long-context rate);
+- runs extraction at reasoning effort `low` (Ember defaults to `max`, and reasoning tokens bill as output);
+- measures the real audio tokens-per-second on the first call and uses that for every later estimate.
+
+## Run it
+
+```bash
+pip install openai pyyaml yt-dlp      # plus ffmpeg on your PATH
+export MODEL_API_KEY=...              # from dev.meta.ai
+
+# 0. Dry run, no key, no spend (makes a silent-ish test tone first)
+mkdir -p tests/fixtures/media && ffmpeg -f lavfi -i "sine=frequency=440:duration=4000" -ac 1 -ar 16000 -b:a 16k tests/fixtures/media/test_meeting.mp3
+python -m civic_ears.cli run --manifest tests/fixtures/test_manifest.yaml --mock --offline --fresh
+
+# 1. Paste recording URLs into manifests/california.yaml (and festus.yaml), then
+python -m civic_ears.cli fetch --manifest manifests/california.yaml
+#    and add `audio: media/<id>.mp3` to each meeting
+
+# 2. Calibrate on ONE meeting and check the cost it prints
+python -m civic_ears.cli run --manifest manifests/california.yaml --limit 1 --budget 8
+
+# 3. Scale up (it stops itself at the cap and keeps what it has)
+python -m civic_ears.cli run --manifest manifests/california.yaml --budget 8
+
+# 4. Alerts for an address
+python -m civic_ears.cli alerts --address "200 E Santa Clara St, San Jose, CA" \
+  --city "San Jose" --interests data_center,housing --radius 1.5
+
+# 5. Usage table for the submission
+python -m civic_ears.cli report       # writes traces/USAGE.md
+```
+
+Open the demo with `cd web && python -m http.server` → http://localhost:8000. Once `web/data/events.json` exists, the Live view adds Ember's events (marked "from Ember", with jump-to-clip links) to the built-in sample items.
+
+## Repo map
+
+```
+civic_ears/ember.py     Responses API client, budget guard, token trace
+civic_ears/extract.py   chunking + extraction schema + prompt
+civic_ears/geo.py       geocoding + distance
+civic_ears/alerts.py    ranking + alert/email writer
+civic_ears/cli.py       fetch / run / alerts / report
+manifests/              Festus replay + live California meetings
+web/index.html          demo: Festus replay, live California alerts, cost model
+traces/                 ember_trace.jsonl (every call), USAGE.md
+```
+
+## Sources for the demo's sample items
+
+Festus: St. Louis Public Radio, KCUR, Leader Publications, E&E News, City of Festus statement (Feb 25, 2026). Independence: KCUR, Newsweek. San Jose: KQED (Aug 2026). Fairfield: ABC10 via FourWeekMBA. Monterey Park: LA Times, Planetizen, KABC. The sample items were written by hand from this reporting; the pipeline replaces them with Ember output.
+
+Built for the Meta Muse Ember Hackathon, Nov 23 to Dec 2, 2026.

@@ -1,1 +1,81 @@
-IiIiRGVjaWRlIHdoaWNoIGV2ZW50cyBhIHJlc2lkZW50IHNob3VsZCBoZWFyIGFib3V0LCB0aGVuIGhhdmUgRW1iZXIgd3JpdGUKdGhlIGFsZXJ0IGFuZCBhIHJlYWR5LXRvLXNlbmQgY29tbWVudCBlbWFpbC4KClJlbGV2YW5jZSA9IGRpc3RhbmNlIHggdG9waWMgaW50ZXJlc3QgeCBpbXBhY3QuIENpdHl3aWRlIGl0ZW1zIChubyBwbGFjZQpuYW1lZCkgb25seSBhbGVydCB3aGVuIGltcGFjdCA+PSA0IGFuZCB0aGUgcmVzaWRlbnQgbGl2ZXMgaW4gdGhhdCBjaXR5LgoiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKZnJvbSAuZW1iZXIgaW1wb3J0IEVtYmVyCmZyb20gLmdlbyBpbXBvcnQgbWlsZXMKClNUQUdFX1VSR0VOQ1kgPSB7ImludHJvZHVjZWQiOiAxLjAsICJkaXNjdXNzZWQiOiAxLjAsICJwdWJsaWNfaGVhcmluZyI6IDEuMywKICAgICAgICAgICAgICAgICAicmVjb21tZW5kZWQiOiAxLjQsICJtb3JhdG9yaXVtIjogMS4yLCAiY29udGludWVkIjogMS4xLAogICAgICAgICAgICAgICAgICJhcHByb3ZlZCI6IDAuOSwgImRlbmllZCI6IDAuNiwgIndpdGhkcmF3biI6IDAuM30KCgpkZWYgc2NvcmUoZXZlbnQ6IGRpY3QsIGhvbWU6IHR1cGxlLCBjaXR5OiBzdHIgfCBOb25lLCBpbnRlcmVzdHM6IHNldFtzdHJdLAogICAgICAgICAgcmFkaXVzX21pOiBmbG9hdCkgLT4gZmxvYXQgfCBOb25lOgogICAgaWYgZXZlbnQuZ2V0KCJsYXQiKSBpcyBub3QgTm9uZSBhbmQgbm90IGV2ZW50LmdldCgiYXBwcm94X2xvY2F0aW9uIik6CiAgICAgICAgZCA9IG1pbGVzKGhvbWUsIChldmVudFsibGF0Il0sIGV2ZW50WyJsb24iXSkpCiAgICAgICAgZXZlbnRbImRpc3RhbmNlX21pIl0gPSByb3VuZChkLCAyKQogICAgICAgIGlmIGQgPiByYWRpdXNfbWkgKiAoMiBpZiBldmVudFsiaW1wYWN0Il0gPj0gNSBlbHNlIDEpOgogICAgICAgICAgICByZXR1cm4gTm9uZQogICAgICAgIGNsb3NlbmVzcyA9IG1heCgwLjI1LCAxIC0gZCAvIChyYWRpdXNfbWkgKiAyKSkKICAgIGVsc2U6CiAgICAgICAgaWYgbm90IGNpdHkgb3IgY2l0eS5sb3dlcigpICE9IGV2ZW50WyJjaXR5Il0ubG93ZXIoKSBvciBldmVudFsiaW1wYWN0Il0gPCA0OgogICAgICAgICAgICByZXR1cm4gTm9uZQogICAgICAgIGV2ZW50WyJkaXN0YW5jZV9taSJdID0gTm9uZQogICAgICAgIGNsb3NlbmVzcyA9IDAuNQogICAgaW50ZXJlc3QgPSAxLjUgaWYgZXZlbnRbInRvcGljIl0gaW4gaW50ZXJlc3RzIGVsc2UgKDEuMCBpZiBub3QgaW50ZXJlc3RzIGVsc2UgMC42KQogICAgcmV0dXJuIHJvdW5kKGV2ZW50WyJpbXBhY3QiXSAqIGNsb3NlbmVzcyAqIGludGVyZXN0ICogU1RBR0VfVVJHRU5DWS5nZXQoZXZlbnRbInN0YWdlIl0sIDEpLCAzKQoKCmRlZiByYW5rKGV2ZW50cywgaG9tZSwgY2l0eSwgaW50ZXJlc3RzLCByYWRpdXNfbWk9MS4wLCBtaW5fc2NvcmU9MS41KToKICAgIG91dCA9IFtdCiAgICBmb3IgZSBpbiBldmVudHM6CiAgICAgICAgcyA9IHNjb3JlKGUsIGhvbWUsIGNpdHksIHNldChpbnRlcmVzdHMpLCByYWRpdXNfbWkpCiAgICAgICAgaWYgcyBpcyBub3QgTm9uZSBhbmQgcyA+PSBtaW5fc2NvcmU6CiAgICAgICAgICAgIG91dC5hcHBlbmQoeyoqZSwgInNjb3JlIjogc30pCiAgICByZXR1cm4gc29ydGVkKG91dCwga2V5PWxhbWJkYSBlOiAtZVsic2NvcmUiXSkKCgpBTEVSVF9TQ0hFTUEgPSB7CiAgICAidHlwZSI6ICJvYmplY3QiLCAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiBGYWxzZSwgInJlcXVpcmVkIjogWyJhbGVydHMiXSwKICAgICJwcm9wZXJ0aWVzIjogeyJhbGVydHMiOiB7InR5cGUiOiAiYXJyYXkiLCAiaXRlbXMiOiB7CiAgICAgICAgInR5cGUiOiAib2JqZWN0IiwgImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjogRmFsc2UsCiAgICAgICAgInJlcXVpcmVkIjogWyJpbmRleCIsICJoZWFkbGluZSIsICJ3aHlfeW91IiwgIndoYXRfeW91X2Nhbl9kbyIsICJlbWFpbF9zdWJqZWN0IiwgImVtYWlsX2JvZHkiXSwKICAgICAgICAicHJvcGVydGllcyI6IHsKICAgICAgICAgICAgImluZGV4IjogeyJ0eXBlIjogImludGVnZXIifSwKICAgICAgICAgICAgImhlYWRsaW5lIjogeyJ0eXBlIjogInN0cmluZyIsICJkZXNjcmlwdGlvbiI6ICI8PSAxMiB3b3JkcywgY29uY3JldGUifSwKICAgICAgICAgICAgIndoeV95b3UiOiB7InR5cGUiOiAic3RyaW5nIiwgImRlc2NyaXB0aW9uIjogIjEgc2VudGVuY2UgdGllZCB0byB0aGVpciBhZGRyZXNzL2ludGVyZXN0cyJ9LAogICAgICAgICAgICAid2hhdF95b3VfY2FuX2RvIjogeyJ0eXBlIjogInN0cmluZyIsICJkZXNjcmlwdGlvbiI6ICJ0aGUgc2luZ2xlIG5leHQgYWN0aW9uIGFuZCBpdHMgZGVhZGxpbmUifSwKICAgICAgICAgICAgImVtYWlsX3N1YmplY3QiOiB7InR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICAgICJlbWFpbF9ib2R5IjogeyJ0eXBlIjogInN0cmluZyIsICJkZXNjcmlwdGlvbiI6ICI8PTEyMCB3b3JkcywgcG9saXRlLCBuZXV0cmFsOyByZXNpZGVudCBmaWxscyBpbiB0aGVpciBzdGFuY2UifSwKICAgICAgICB9fX19LAp9CgoKZGVmIHdyaXRlX2FsZXJ0cyhlbWJlcjogRW1iZXIsIHJhbmtlZDogbGlzdFtkaWN0XSwgYWRkcmVzczogc3RyLCBpbnRlcmVzdHM6IGxpc3Rbc3RyXSkgLT4gbGlzdFtkaWN0XToKICAgIGlmIG5vdCByYW5rZWQ6CiAgICAgICAgcmV0dXJuIFtdCiAgICBpdGVtcyA9ICJcbiIuam9pbigKICAgICAgICBmIlt7aX1dIHtlWydjaXR5J119IHtlWydib2R5J119IHtlWydkYXRlJ119IHwge2VbJ3RpdGxlJ119IHwgc3RhZ2U9e2VbJ3N0YWdlJ119IHwgIgogICAgICAgIGYiaW1wYWN0PXtlWydpbXBhY3QnXX0gfCB3aGVyZT17ZS5nZXQoJ2xvY2F0aW9uX3RleHQnKX0gfCBkaXN0X21pPXtlLmdldCgnZGlzdGFuY2VfbWknKX0gfCAiCiAgICAgICAgZiJuZXh0PXtlLmdldCgnbmV4dF9zdGVwJyl9IHwge2VbJ3BsYWluX3N1bW1hcnknXX0iCiAgICAgICAgZm9yIGksIGUgaW4gZW51bWVyYXRlKHJhbmtlZCkpCiAgICBwcm9tcHQgPSAoZiJSZXNpZGVudCBhZGRyZXNzOiB7YWRkcmVzc30uIEludGVyZXN0czogeycsICcuam9pbihpbnRlcmVzdHMpIG9yICdhbnknfS5cbiIKICAgICAgICAgICAgICAiV3JpdGUgb25lIGFsZXJ0IHBlciBpdGVtIGJlbG93LiBTdGF5IG5ldXRyYWw6IG5ldmVyIHRlbGwgdGhlbSB3aGF0IHBvc2l0aW9uIHRvIHRha2UuICIKICAgICAgICAgICAgICAiVGhlIGVtYWlsIHNob3VsZCBhc2sgZm9yIHRoZWlyIGNvbW1lbnQgdG8gYmUgZW50ZXJlZCBpbnRvIHRoZSByZWNvcmQgYW5kIGxlYXZlIGEgIgogICAgICAgICAgICAgICJicmFja2V0ZWQgYmxhbmsgZm9yIHRoZWlyIG93biB2aWV3LlxuXG4iICsgaXRlbXMpCiAgICBvdXQgPSBlbWJlci5jYWxsKHRhc2s9IndyaXRlX2FsZXJ0cyIsIHBhcnRzPVtlbWJlci50ZXh0X3BhcnQocHJvbXB0KV0sIHNjaGVtYT1BTEVSVF9TQ0hFTUEsCiAgICAgICAgICAgICAgICAgICAgIGVzdF9pbnB1dF90b2tlbnM9bGVuKHByb21wdCkgLy8gMyArIDMwMCwgbWF4X291dHB1dF90b2tlbnM9NDAwMCwKICAgICAgICAgICAgICAgICAgICAgbW9ja19yZXNwb25zZT17ImFsZXJ0cyI6IFt7CiAgICAgICAgICAgICAgICAgICAgICAgICAiaW5kZXgiOiBpLCAiaGVhZGxpbmUiOiBlWyJ0aXRsZSJdLAogICAgICAgICAgICAgICAgICAgICAgICAgIndoeV95b3UiOiBmIkFib3V0IHtlLmdldCgnZGlzdGFuY2VfbWknKX0gbWkgZnJvbSB5b3UuIiwKICAgICAgICAgICAgICAgICAgICAgICAgICJ3aGF0X3lvdV9jYW5fZG8iOiAoZS5nZXQoIm5leHRfc3RlcCIpIG9yIHt9KS5nZXQoIndoYXQiLCAiU2VuZCBhIGNvbW1lbnQiKSwKICAgICAgICAgICAgICAgICAgICAgICAgICJlbWFpbF9zdWJqZWN0IjogZiJQdWJsaWMgY29tbWVudDoge2VbJ3RpdGxlJ119IiwKICAgICAgICAgICAgICAgICAgICAgICAgICJlbWFpbF9ib2R5IjogIkRlYXIgQ291bmNpbCwgcGxlYXNlIGVudGVyIG15IGNvbW1lbnQgaW50byB0aGUgcmVjb3JkOiBbeW91ciB2aWV3XS4ifQogICAgICAgICAgICAgICAgICAgICAgICAgZm9yIGksIGUgaW4gZW51bWVyYXRlKHJhbmtlZCldfSkKICAgIGJ5X2kgPSB7YVsiaW5kZXgiXTogYSBmb3IgYSBpbiBvdXQuZ2V0KCJhbGVydHMiLCBbXSl9CiAgICByZXR1cm4gW3sqKmUsICJhbGVydCI6IGJ5X2kuZ2V0KGkpfSBmb3IgaSwgZSBpbiBlbnVtZXJhdGUocmFua2VkKV0K
+"""Decide which events a resident should hear about, then have Ember write
+the alert and a ready-to-send comment email.
+
+Relevance = distance x topic interest x impact. Citywide items (no place
+named) only alert when impact >= 4 and the resident lives in that city.
+"""
+from __future__ import annotations
+
+from .ember import Ember
+from .geo import miles
+
+STAGE_URGENCY = {"introduced": 1.0, "discussed": 1.0, "public_hearing": 1.3,
+                 "recommended": 1.4, "moratorium": 1.2, "continued": 1.1,
+                 "approved": 0.9, "denied": 0.6, "withdrawn": 0.3}
+
+
+def score(event: dict, home: tuple, city: str | None, interests: set[str],
+          radius_mi: float) -> float | None:
+    if event.get("lat") is not None and not event.get("approx_location"):
+        d = miles(home, (event["lat"], event["lon"]))
+        event["distance_mi"] = round(d, 2)
+        if d > radius_mi * (2 if event["impact"] >= 5 else 1):
+            return None
+        closeness = max(0.25, 1 - d / (radius_mi * 2))
+    else:
+        if not city or city.lower() != event["city"].lower() or event["impact"] < 4:
+            return None
+        event["distance_mi"] = None
+        closeness = 0.5
+    interest = 1.5 if event["topic"] in interests else (1.0 if not interests else 0.6)
+    return round(event["impact"] * closeness * interest * STAGE_URGENCY.get(event["stage"], 1), 3)
+
+
+def rank(events, home, city, interests, radius_mi=1.0, min_score=1.5):
+    out = []
+    for e in events:
+        s = score(e, home, city, set(interests), radius_mi)
+        if s is not None and s >= min_score:
+            out.append({**e, "score": s})
+    return sorted(out, key=lambda e: -e["score"])
+
+
+ALERT_SCHEMA = {
+    "type": "object", "additionalProperties": False, "required": ["alerts"],
+    "properties": {"alerts": {"type": "array", "items": {
+        "type": "object", "additionalProperties": False,
+        "required": ["index", "headline", "why_you", "what_you_can_do", "email_subject", "email_body"],
+        "properties": {
+            "index": {"type": "integer"},
+            "headline": {"type": "string", "description": "<= 12 words, concrete"},
+            "why_you": {"type": "string", "description": "1 sentence tied to their address/interests"},
+            "what_you_can_do": {"type": "string", "description": "the single next action and its deadline"},
+            "email_subject": {"type": "string"},
+            "email_body": {"type": "string", "description": "<=120 words, polite, neutral; resident fills in their stance"},
+        }}}},
+}
+
+
+def write_alerts(ember: Ember, ranked: list[dict], address: str, interests: list[str]) -> list[dict]:
+    if not ranked:
+        return []
+    items = "\n".join(
+        f"[{i}] {e['city']} {e['body']} {e['date']} | {e['title']} | stage={e['stage']} | "
+        f"impact={e['impact']} | where={e.get('location_text')} | dist_mi={e.get('distance_mi')} | "
+        f"next={e.get('next_step')} | {e['plain_summary']}"
+        for i, e in enumerate(ranked))
+    prompt = (f"Resident address: {address}. Interests: {', '.join(interests) or 'any'}.\n"
+              "Write one alert per item below. Stay neutral: never tell them what position to take. "
+              "The email should ask for their comment to be entered into the record and leave a "
+              "bracketed blank for their own view.\n\n" + items)
+    out = ember.call(task="write_alerts", parts=[ember.text_part(prompt)], schema=ALERT_SCHEMA,
+                     est_input_tokens=len(prompt) // 3 + 300, max_output_tokens=4000,
+                     mock_response={"alerts": [{
+                         "index": i, "headline": e["title"],
+                         "why_you": f"About {e.get('distance_mi')} mi from you.",
+                         "what_you_can_do": (e.get("next_step") or {}).get("what", "Send a comment"),
+                         "email_subject": f"Public comment: {e['title']}",
+                         "email_body": "Dear Council, please enter my comment into the record: [your view]."}
+                         for i, e in enumerate(ranked)]})
+    by_i = {a["index"]: a for a in out.get("alerts", [])}
+    return [{**e, "alert": by_i.get(i)} for i, e in enumerate(ranked)]

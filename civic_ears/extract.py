@@ -1,1 +1,167 @@
-IiIiVHVybiBhIG1lZXRpbmcgKGF1ZGlvLCB2aWRlbywgYWdlbmRhL21pbnV0ZXMgUERGLCBvciB0cmFuc2NyaXB0KSBpbnRvIGV2ZW50cy4KCk9uZSBtZWV0aW5nIGlzIGN1dCBpbnRvIH4zMC1taW51dGUgYXVkaW8gY2h1bmtzIHNvIGVhY2ggcmVxdWVzdCBzdGF5cyB3ZWxsCnVuZGVyIHRoZSAyMDBLLXRva2VuIGxvbmctY29udGV4dCBwcmljZSB0aWVyLiBFbWJlciBsaXN0ZW5zIHRvIGVhY2ggY2h1bmsKYW5kIHJldHVybnMgc2NoZW1hLWd1YXJhbnRlZWQgSlNPTjogb25lIHJlY29yZCBwZXIgYWdlbmRhIGl0ZW0gZGlzY3Vzc2VkLgoiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGpzb24KaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHRlbXBmaWxlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKZnJvbSAuZW1iZXIgaW1wb3J0IEVtYmVyCgpUT1BJQ1MgPSBbImhvdXNpbmciLCAiZGF0YV9jZW50ZXIiLCAiem9uaW5nX2xhbmRfdXNlIiwgInRyYWZmaWNfcGFya2luZyIsCiAgICAgICAgICAidHJhbnNpdCIsICJ1dGlsaXRpZXNfcmF0ZXMiLCAidGF4ZXNfYnVkZ2V0IiwgInNjaG9vbHMiLCAicGFya3MiLAogICAgICAgICAgInB1YmxpY19zYWZldHkiLCAiZW52aXJvbm1lbnQiLCAiYnVzaW5lc3MiLCAib3RoZXIiXQpTVEFHRVMgPSBbImludHJvZHVjZWQiLCAiZGlzY3Vzc2VkIiwgInB1YmxpY19oZWFyaW5nIiwgInJlY29tbWVuZGVkIiwKICAgICAgICAgICJhcHByb3ZlZCIsICJkZW5pZWQiLCAiY29udGludWVkIiwgIm1vcmF0b3JpdW0iLCAid2l0aGRyYXduIl0KCgpkZWYgX251bGxhYmxlKHQ6IHN0cikgLT4gZGljdDoKICAgIHJldHVybiB7InR5cGUiOiBbdCwgIm51bGwiXX0KCgpFVkVOVF9TQ0hFTUEgPSB7CiAgICAidHlwZSI6ICJvYmplY3QiLAogICAgImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjogRmFsc2UsCiAgICAicmVxdWlyZWQiOiBbImV2ZW50cyJdLAogICAgInByb3BlcnRpZXMiOiB7ImV2ZW50cyI6IHsidHlwZSI6ICJhcnJheSIsICJpdGVtcyI6IHsKICAgICAgICAidHlwZSI6ICJvYmplY3QiLAogICAgICAgICJhZGRpdGlvbmFsUHJvcGVydGllcyI6IEZhbHNlLAogICAgICAgICJyZXF1aXJlZCI6IFsidGl0bGUiLCAicGxhaW5fc3VtbWFyeSIsICJ0b3BpYyIsICJzdGFnZSIsICJsb2NhdGlvbl90ZXh0IiwKICAgICAgICAgICAgICAgICAgICAgInBhcmNlbF9vcl9hZGRyZXNzIiwgImltcGFjdCIsICJpbXBhY3RfcmVhc29uIiwgInZvdGUiLAogICAgICAgICAgICAgICAgICAgICAicHVibGljX2NvbW1lbnQiLCAibmV4dF9zdGVwIiwgImNsaXBfc3RhcnRfc2VjIiwKICAgICAgICAgICAgICAgICAgICAgImNsaXBfZW5kX3NlYyIsICJrZXlfcXVvdGUiLCAic3BlYWtlciJdLAogICAgICAgICJwcm9wZXJ0aWVzIjogewogICAgICAgICAgICAidGl0bGUiOiB7InR5cGUiOiAic3RyaW5nIn0sCiAgICAgICAgICAgICJwbGFpbl9zdW1tYXJ5IjogeyJ0eXBlIjogInN0cmluZyIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJkZXNjcmlwdGlvbiI6ICIyIHNlbnRlbmNlcyBhIHJlc2lkZW50IHVuZGVyc3RhbmRzOyBubyBqYXJnb24ifSwKICAgICAgICAgICAgInRvcGljIjogeyJ0eXBlIjogInN0cmluZyIsICJlbnVtIjogVE9QSUNTfSwKICAgICAgICAgICAgInN0YWdlIjogeyJ0eXBlIjogInN0cmluZyIsICJlbnVtIjogU1RBR0VTfSwKICAgICAgICAgICAgImxvY2F0aW9uX3RleHQiOiBfbnVsbGFibGUoInN0cmluZyIpLAogICAgICAgICAgICAicGFyY2VsX29yX2FkZHJlc3MiOiBfbnVsbGFibGUoInN0cmluZyIpLAogICAgICAgICAgICAiaW1wYWN0IjogeyJ0eXBlIjogImludGVnZXIiLCAibWluaW11bSI6IDEsICJtYXhpbXVtIjogNX0sCiAgICAgICAgICAgICJpbXBhY3RfcmVhc29uIjogeyJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgICAidm90ZSI6IHsidHlwZSI6IFsib2JqZWN0IiwgIm51bGwiXSwgImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjogRmFsc2UsCiAgICAgICAgICAgICAgICAgICAgICJyZXF1aXJlZCI6IFsieWVzIiwgIm5vIiwgImFic3RhaW4iLCAicmVzdWx0Il0sCiAgICAgICAgICAgICAgICAgICAgICJwcm9wZXJ0aWVzIjogeyJ5ZXMiOiBfbnVsbGFibGUoImludGVnZXIiKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIm5vIjogX251bGxhYmxlKCJpbnRlZ2VyIiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJhYnN0YWluIjogX251bGxhYmxlKCJpbnRlZ2VyIiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJyZXN1bHQiOiBfbnVsbGFibGUoInN0cmluZyIpfX0sCiAgICAgICAgICAgICJwdWJsaWNfY29tbWVudCI6IHsidHlwZSI6ICJvYmplY3QiLCAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiBGYWxzZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJyZXF1aXJlZCI6IFsic3BlYWtlcnMiLCAibW9zdGx5Il0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAicHJvcGVydGllcyI6IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAic3BlYWtlcnMiOiBfbnVsbGFibGUoImludGVnZXIiKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAibW9zdGx5IjogeyJ0eXBlIjogInN0cmluZyIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAiZW51bSI6IFsic3VwcG9ydCIsICJvcHBvc2UiLCAibWl4ZWQiLCAibm9uZSJdfX19LAogICAgICAgICAgICAibmV4dF9zdGVwIjogeyJ0eXBlIjogWyJvYmplY3QiLCAibnVsbCJdLCAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiBGYWxzZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAicmVxdWlyZWQiOiBbIndoYXQiLCAiZGF0ZSJdLAogICAgICAgICAgICAgICAgICAgICAgICAgICJwcm9wZXJ0aWVzIjogeyJ3aGF0IjogeyJ0eXBlIjogInN0cmluZyJ9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJkYXRlIjogX251bGxhYmxlKCJzdHJpbmciKX19LAogICAgICAgICAgICAiY2xpcF9zdGFydF9zZWMiOiBfbnVsbGFibGUoImludGVnZXIiKSwKICAgICAgICAgICAgImNsaXBfZW5kX3NlYyI6IF9udWxsYWJsZSgiaW50ZWdlciIpLAogICAgICAgICAgICAia2V5X3F1b3RlIjogX251bGxhYmxlKCJzdHJpbmciKSwKICAgICAgICAgICAgInNwZWFrZXIiOiBfbnVsbGFibGUoInN0cmluZyIpLAogICAgICAgIH19fX0sCn0KClBST01QVCA9ICIiIllvdSBhcmUgYSBjaXZpYyByZXBvcnRlciBsaXN0ZW5pbmcgdG8gcGFydCBvZiBhIHB1YmxpYyBtZWV0aW5nLgpNZWV0aW5nOiB7Ym9keX0gb2Yge2NpdHl9LCB7ZGF0ZX0uIFRoaXMgY2h1bmsgc3RhcnRzIGF0IHtvZmZzZXR9IHNlY29uZHMgaW50byB0aGUgcmVjb3JkaW5nLgoKTGlzdCBldmVyeSBhZ2VuZGEgaXRlbSB0aGF0IGlzIGFjdHVhbGx5IGRpc2N1c3NlZCBvciB2b3RlZCBvbiBpbiB0aGlzIGNodW5rLgpTa2lwIHJvbGwgY2FsbCwgcGxlZGdlLCBjZXJlbW9uaWFsIHByb2NsYW1hdGlvbnMgYW5kIGFwcHJvdmFscyBvZiBwYXN0IG1pbnV0ZXMuCkZvciBlYWNoIGl0ZW06Ci0gcGxhaW5fc3VtbWFyeTogd2hhdCBjaGFuZ2VzIGZvciByZXNpZGVudHMsIGluIDIgc2hvcnQgc2VudGVuY2VzLgotIGxvY2F0aW9uX3RleHQgLyBwYXJjZWxfb3JfYWRkcmVzczogdGhlIG1vc3Qgc3BlY2lmaWMgcGxhY2UgbmFtZWQgKHN0cmVldCwKICBpbnRlcnNlY3Rpb24sIHBhcmNlbCBudW1iZXIsIGxhbmRtYXJrKSwgb3IgbnVsbCBpZiBjaXR5d2lkZS4KLSBpbXBhY3QgMS01OiA1ID0gbGFyZ2UgcGh5c2ljYWwgcHJvamVjdCBvciBydWxlIHRoYXQgY2hhbmdlcyBkYWlseSBsaWZlIGZvcgogIG1hbnkgcmVzaWRlbnRzIChiaWcgZGV2ZWxvcG1lbnQsIHJlem9uaW5nLCBuZXcgZmVlcywgZGF0YSBjZW50ZXJzLCBzY2hvb2wKICBjbG9zdXJlcyk7IDEgPSByb3V0aW5lL2FkbWluaXN0cmF0aXZlLgotIGNsaXBfc3RhcnRfc2VjIC8gY2xpcF9lbmRfc2VjOiBhYnNvbHV0ZSBzZWNvbmRzIGluIHRoZSBmdWxsIHJlY29yZGluZwogIChhZGQge29mZnNldH0gdG8gdGltZXMgd2l0aGluIHRoaXMgY2h1bmspLgotIG5leHRfc3RlcDogdGhlIG5leHQgaGVhcmluZywgdm90ZSwgb3IgY29tbWVudCBkZWFkbGluZSBpZiBhbnlvbmUgbWVudGlvbnMgaXQuCi0ga2V5X3F1b3RlOiBvbmUgc2hvcnQgdmVyYmF0aW0gc2VudGVuY2UgKHVuZGVyIDIwIHdvcmRzKSB0aGF0IGNhcHR1cmVzIHRoZSBpdGVtLgpSZXR1cm4gb25seSBpdGVtcyB5b3UgaGVhcmQuIERvIG5vdCBndWVzcyB2b3RlcyB5b3UgZGlkIG5vdCBoZWFyLiIiIgoKCmRlZiBhdWRpb19kdXJhdGlvbihwYXRoOiBQYXRoKSAtPiBmbG9hdDoKICAgIG91dCA9IHN1YnByb2Nlc3MucnVuKAogICAgICAgIFsiZmZwcm9iZSIsICItdiIsICJlcnJvciIsICItc2hvd19lbnRyaWVzIiwgImZvcm1hdD1kdXJhdGlvbiIsCiAgICAgICAgICItb2YiLCAiZGVmYXVsdD1udz0xOm5rPTEiLCBzdHIocGF0aCldLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUsIGNoZWNrPVRydWUpCiAgICByZXR1cm4gZmxvYXQob3V0LnN0ZG91dC5zdHJpcCgpKQoKCmRlZiBzcGxpdF9hdWRpbyhzcmM6IFBhdGgsIGNodW5rX3NlYzogaW50LCB3b3JrZGlyOiBQYXRoKSAtPiBsaXN0W3R1cGxlW1BhdGgsIGludCwgZmxvYXRdXToKICAgICIiIlJldHVybiAoY2h1bmtfcGF0aCwgb2Zmc2V0X3NlYywgZHVyYXRpb25fc2VjKS4gTW9ubyAxNiBrSHogbXAzIGtlZXBzIHVwbG9hZHMgc21hbGwuIiIiCiAgICB0b3RhbCA9IGF1ZGlvX2R1cmF0aW9uKHNyYykKICAgIGNodW5rcyA9IFtdCiAgICBvZmZzZXQgPSAwCiAgICBpID0gMAogICAgd2hpbGUgb2Zmc2V0IDwgdG90YWw6CiAgICAgICAgZHN0ID0gd29ya2RpciAvIGYie3NyYy5zdGVtfV97aTowM2R9Lm1wMyIKICAgICAgICBzdWJwcm9jZXNzLnJ1bigKICAgICAgICAgICAgWyJmZm1wZWciLCAiLXkiLCAiLWxvZ2xldmVsIiwgImVycm9yIiwgIi1zcyIsIHN0cihvZmZzZXQpLCAiLXQiLCBzdHIoY2h1bmtfc2VjKSwKICAgICAgICAgICAgICItaSIsIHN0cihzcmMpLCAiLWFjIiwgIjEiLCAiLWFyIiwgIjE2MDAwIiwgIi1iOmEiLCAiMzJrIiwgc3RyKGRzdCldLCBjaGVjaz1UcnVlKQogICAgICAgIGNodW5rcy5hcHBlbmQoKGRzdCwgb2Zmc2V0LCBtaW4oY2h1bmtfc2VjLCB0b3RhbCAtIG9mZnNldCkpKQogICAgICAgIG9mZnNldCArPSBjaHVua19zZWMKICAgICAgICBpICs9IDEKICAgIHJldHVybiBjaHVua3MKCgpkZWYgZXh0cmFjdF9tZWV0aW5nKGVtYmVyOiBFbWJlciwgbWVldGluZzogZGljdCwgYmFzZV9kaXI6IFBhdGgsCiAgICAgICAgICAgICAgICAgICAgY2h1bmtfc2VjOiBpbnQgPSAxODAwLCBtb2NrX2V2ZW50czogbGlzdCB8IE5vbmUgPSBOb25lKSAtPiBsaXN0W2RpY3RdOgogICAgIiIibWVldGluZzoge2lkLCBjaXR5LCBib2R5LCBkYXRlLCBhdWRpb3x2aWRlb3xwZGZ8dHJhbnNjcmlwdCwgdmlkZW9fdXJsP30iIiIKICAgIGN0eCA9IHtrOiBtZWV0aW5nLmdldChrLCAiIikgZm9yIGsgaW4gKCJjaXR5IiwgImJvZHkiLCAiZGF0ZSIpfQogICAgZXZlbnRzOiBsaXN0W2RpY3RdID0gW10KCiAgICBkZWYgdGFnKGV2cywgc291cmNlKToKICAgICAgICBmb3IgZSBpbiBldnM6CiAgICAgICAgICAgIGUudXBkYXRlKG1lZXRpbmdfaWQ9bWVldGluZ1siaWQiXSwgY2l0eT1tZWV0aW5nWyJjaXR5Il0sIGJvZHk9bWVldGluZ1siYm9keSJdLAogICAgICAgICAgICAgICAgICAgICBkYXRlPW1lZXRpbmdbImRhdGUiXSwgc291cmNlPXNvdXJjZSwKICAgICAgICAgICAgICAgICAgICAgdmlkZW9fdXJsPW1lZXRpbmcuZ2V0KCJ2aWRlb191cmwiKSkKICAgICAgICByZXR1cm4gZXZzCgogICAgbWVkaWEgPSBtZWV0aW5nLmdldCgiYXVkaW8iKSBvciBtZWV0aW5nLmdldCgidmlkZW8iKQogICAgaWYgbWVkaWE6CiAgICAgICAgc3JjID0gKGJhc2VfZGlyIC8gbWVkaWEpLnJlc29sdmUoKQogICAgICAgIHdpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgdGQ6CiAgICAgICAgICAgIGZvciBwYXRoLCBvZmZzZXQsIGR1ciBpbiBzcGxpdF9hdWRpbyhzcmMsIGNodW5rX3NlYywgUGF0aCh0ZCkpOgogICAgICAgICAgICAgICAgZXN0ID0gaW50KGR1ciAqIGVtYmVyLmJ1ZGdldC5hdWRpb190b2tlbnNfcGVyX3NlYykgKyA4MDAKICAgICAgICAgICAgICAgIG91dCA9IGVtYmVyLmNhbGwoCiAgICAgICAgICAgICAgICAgICAgdGFzaz0iZXh0cmFjdF9ldmVudHMiLAogICAgICAgICAgICAgICAgICAgIHBhcnRzPVtlbWJlci50ZXh0X3BhcnQoUFJPTVBULmZvcm1hdChvZmZzZXQ9b2Zmc2V0LCAqKmN0eCkpLAogICAgICAgICAgICAgICAgICAgICAgICAgICBlbWJlci5hdWRpb19wYXJ0KHBhdGgpXSwKICAgICAgICAgICAgICAgICAgICBzY2hlbWE9RVZFTlRfU0NIRU1BLCBlc3RfaW5wdXRfdG9rZW5zPWVzdCwgYXVkaW9fc2Vjb25kcz1kdXIsCiAgICAgICAgICAgICAgICAgICAgbWV0YT17Im1lZXRpbmdfaWQiOiBtZWV0aW5nWyJpZCJdLCAiY2h1bmtfb2Zmc2V0Ijogb2Zmc2V0fSwKICAgICAgICAgICAgICAgICAgICBtb2NrX3Jlc3BvbnNlPXsiZXZlbnRzIjogW2UgZm9yIGUgaW4gKG1vY2tfZXZlbnRzIG9yIFtdKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgb2Zmc2V0IDw9IChlLmdldCgiY2xpcF9zdGFydF9zZWMiKSBvciAwKSA8IG9mZnNldCArIGNodW5rX3NlY119KQogICAgICAgICAgICAgICAgZXZlbnRzICs9IHRhZyhvdXQuZ2V0KCJldmVudHMiLCBbXSksICJhdWRpbyIpCiAgICBpZiBtZWV0aW5nLmdldCgicGRmIik6CiAgICAgICAgcGRmID0gKGJhc2VfZGlyIC8gbWVldGluZ1sicGRmIl0pLnJlc29sdmUoKQogICAgICAgIG91dCA9IGVtYmVyLmNhbGwoCiAgICAgICAgICAgIHRhc2s9ImV4dHJhY3RfZXZlbnRzX3BkZiIsCiAgICAgICAgICAgIHBhcnRzPVtlbWJlci50ZXh0X3BhcnQoUFJPTVBULmZvcm1hdChvZmZzZXQ9MCwgKipjdHgpICsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAiXG5UaGlzIGlzIHRoZSBhZ2VuZGEvbWludXRlcyBQREYsIG5vdCBhdWRpbzsgY2xpcCB0aW1lcyBhcmUgbnVsbC4iKSwKICAgICAgICAgICAgICAgICAgIGVtYmVyLmZpbGVfcGFydChwZGYpXSwKICAgICAgICAgICAgc2NoZW1hPUVWRU5UX1NDSEVNQSwgZXN0X2lucHV0X3Rva2Vucz02MF8wMDAsCiAgICAgICAgICAgIG1ldGE9eyJtZWV0aW5nX2lkIjogbWVldGluZ1siaWQiXX0sCiAgICAgICAgICAgIG1vY2tfcmVzcG9uc2U9eyJldmVudHMiOiBtb2NrX2V2ZW50cyBvciBbXX0pCiAgICAgICAgZXZlbnRzICs9IHRhZyhvdXQuZ2V0KCJldmVudHMiLCBbXSksICJwZGYiKQogICAgaWYgbWVldGluZy5nZXQoInRyYW5zY3JpcHQiKToKICAgICAgICB0ZXh0ID0gKGJhc2VfZGlyIC8gbWVldGluZ1sidHJhbnNjcmlwdCJdKS5yZWFkX3RleHQoKQogICAgICAgIG91dCA9IGVtYmVyLmNhbGwoCiAgICAgICAgICAgIHRhc2s9ImV4dHJhY3RfZXZlbnRzX3RyYW5zY3JpcHQiLAogICAgICAgICAgICBwYXJ0cz1bZW1iZXIudGV4dF9wYXJ0KFBST01QVC5mb3JtYXQob2Zmc2V0PTAsICoqY3R4KSArICJcblxuVFJBTlNDUklQVDpcbiIgKyB0ZXh0KV0sCiAgICAgICAgICAgIHNjaGVtYT1FVkVOVF9TQ0hFTUEsIGVzdF9pbnB1dF90b2tlbnM9bGVuKHRleHQpIC8vIDMgKyA4MDAsCiAgICAgICAgICAgIG1ldGE9eyJtZWV0aW5nX2lkIjogbWVldGluZ1siaWQiXX0sCiAgICAgICAgICAgIG1vY2tfcmVzcG9uc2U9eyJldmVudHMiOiBtb2NrX2V2ZW50cyBvciBbXX0pCiAgICAgICAgZXZlbnRzICs9IHRhZyhvdXQuZ2V0KCJldmVudHMiLCBbXSksICJ0cmFuc2NyaXB0IikKICAgIHJldHVybiBldmVudHMKCgpkZWYgZHVtcChldmVudHM6IGxpc3RbZGljdF0sIHBhdGg6IFBhdGgpIC0+IE5vbmU6CiAgICBwYXRoLnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICBwYXRoLndyaXRlX3RleHQoanNvbi5kdW1wcyhldmVudHMsIGluZGVudD0yKSkK
+"""Turn a meeting (audio, video, agenda/minutes PDF, or transcript) into events.
+
+One meeting is cut into ~30-minute audio chunks so each request stays well
+under the 200K-token long-context price tier. Ember listens to each chunk
+and returns schema-guaranteed JSON: one record per agenda item discussed.
+"""
+from __future__ import annotations
+
+import json
+import subprocess
+import tempfile
+from pathlib import Path
+
+from .ember import Ember
+
+TOPICS = ["housing", "data_center", "zoning_land_use", "traffic_parking",
+          "transit", "utilities_rates", "taxes_budget", "schools", "parks",
+          "public_safety", "environment", "business", "other"]
+STAGES = ["introduced", "discussed", "public_hearing", "recommended",
+          "approved", "denied", "continued", "moratorium", "withdrawn"]
+
+
+def _nullable(t: str) -> dict:
+    return {"type": [t, "null"]}
+
+
+EVENT_SCHEMA = {
+    "type": "object",
+    "additionalProperties": False,
+    "required": ["events"],
+    "properties": {"events": {"type": "array", "items": {
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["title", "plain_summary", "topic", "stage", "location_text",
+                     "parcel_or_address", "impact", "impact_reason", "vote",
+                     "public_comment", "next_step", "clip_start_sec",
+                     "clip_end_sec", "key_quote", "speaker"],
+        "properties": {
+            "title": {"type": "string"},
+            "plain_summary": {"type": "string",
+                              "description": "2 sentences a resident understands; no jargon"},
+            "topic": {"type": "string", "enum": TOPICS},
+            "stage": {"type": "string", "enum": STAGES},
+            "location_text": _nullable("string"),
+            "parcel_or_address": _nullable("string"),
+            "impact": {"type": "integer", "minimum": 1, "maximum": 5},
+            "impact_reason": {"type": "string"},
+            "vote": {"type": ["object", "null"], "additionalProperties": False,
+                     "required": ["yes", "no", "abstain", "result"],
+                     "properties": {"yes": _nullable("integer"),
+                                    "no": _nullable("integer"),
+                                    "abstain": _nullable("integer"),
+                                    "result": _nullable("string")}},
+            "public_comment": {"type": "object", "additionalProperties": False,
+                               "required": ["speakers", "mostly"],
+                               "properties": {
+                                   "speakers": _nullable("integer"),
+                                   "mostly": {"type": "string",
+                                              "enum": ["support", "oppose", "mixed", "none"]}}},
+            "next_step": {"type": ["object", "null"], "additionalProperties": False,
+                          "required": ["what", "date"],
+                          "properties": {"what": {"type": "string"},
+                                         "date": _nullable("string")}},
+            "clip_start_sec": _nullable("integer"),
+            "clip_end_sec": _nullable("integer"),
+            "key_quote": _nullable("string"),
+            "speaker": _nullable("string"),
+        }}}},
+}
+
+PROMPT = """You are a civic reporter listening to part of a public meeting.
+Meeting: {body} of {city}, {date}. This chunk starts at {offset} seconds into the recording.
+
+List every agenda item that is actually discussed or voted on in this chunk.
+Skip roll call, pledge, ceremonial proclamations and approvals of past minutes.
+For each item:
+- plain_summary: what changes for residents, in 2 short sentences.
+- location_text / parcel_or_address: the most specific place named (street,
+  intersection, parcel number, landmark), or null if citywide.
+- impact 1-5: 5 = large physical project or rule that changes daily life for
+  many residents (big development, rezoning, new fees, data centers, school
+  closures); 1 = routine/administrative.
+- clip_start_sec / clip_end_sec: absolute seconds in the full recording
+  (add {offset} to times within this chunk).
+- next_step: the next hearing, vote, or comment deadline if anyone mentions it.
+- key_quote: one short verbatim sentence (under 20 words) that captures the item.
+Return only items you heard. Do not guess votes you did not hear."""
+
+
+def audio_duration(path: Path) -> float:
+    out = subprocess.run(
+        ["ffprobe", "-v", "error", "-show_entries", "format=duration",
+         "-of", "default=nw=1:nk=1", str(path)], capture_output=True, text=True, check=True)
+    return float(out.stdout.strip())
+
+
+def split_audio(src: Path, chunk_sec: int, workdir: Path) -> list[tuple[Path, int, float]]:
+    """Return (chunk_path, offset_sec, duration_sec). Mono 16 kHz mp3 keeps uploads small."""
+    total = audio_duration(src)
+    chunks = []
+    offset = 0
+    i = 0
+    while offset < total:
+        dst = workdir / f"{src.stem}_{i:03d}.mp3"
+        subprocess.run(
+            ["ffmpeg", "-y", "-loglevel", "error", "-ss", str(offset), "-t", str(chunk_sec),
+             "-i", str(src), "-ac", "1", "-ar", "16000", "-b:a", "32k", str(dst)], check=True)
+        chunks.append((dst, offset, min(chunk_sec, total - offset)))
+        offset += chunk_sec
+        i += 1
+    return chunks
+
+
+def extract_meeting(ember: Ember, meeting: dict, base_dir: Path,
+                    chunk_sec: int = 1800, mock_events: list | None = None) -> list[dict]:
+    """meeting: {id, city, body, date, audio|video|pdf|transcript, video_url?}"""
+    ctx = {k: meeting.get(k, "") for k in ("city", "body", "date")}
+    events: list[dict] = []
+
+    def tag(evs, source):
+        for e in evs:
+            e.update(meeting_id=meeting["id"], city=meeting["city"], body=meeting["body"],
+                     date=meeting["date"], source=source,
+                     video_url=meeting.get("video_url"))
+        return evs
+
+    media = meeting.get("audio") or meeting.get("video")
+    if media:
+        src = (base_dir / media).resolve()
+        with tempfile.TemporaryDirectory() as td:
+            for path, offset, dur in split_audio(src, chunk_sec, Path(td)):
+                est = int(dur * ember.budget.audio_tokens_per_sec) + 800
+                out = ember.call(
+                    task="extract_events",
+                    parts=[ember.text_part(PROMPT.format(offset=offset, **ctx)),
+                           ember.audio_part(path)],
+                    schema=EVENT_SCHEMA, est_input_tokens=est, audio_seconds=dur,
+                    meta={"meeting_id": meeting["id"], "chunk_offset": offset},
+                    mock_response={"events": [e for e in (mock_events or [])
+                                              if offset <= (e.get("clip_start_sec") or 0) < offset + chunk_sec]})
+                events += tag(out.get("events", []), "audio")
+    if meeting.get("pdf"):
+        pdf = (base_dir / meeting["pdf"]).resolve()
+        out = ember.call(
+            task="extract_events_pdf",
+            parts=[ember.text_part(PROMPT.format(offset=0, **ctx) +
+                                   "\nThis is the agenda/minutes PDF, not audio; clip times are null."),
+                   ember.file_part(pdf)],
+            schema=EVENT_SCHEMA, est_input_tokens=60_000,
+            meta={"meeting_id": meeting["id"]},
+            mock_response={"events": mock_events or []})
+        events += tag(out.get("events", []), "pdf")
+    if meeting.get("transcript"):
+        text = (base_dir / meeting["transcript"]).read_text()
+        out = ember.call(
+            task="extract_events_transcript",
+            parts=[ember.text_part(PROMPT.format(offset=0, **ctx) + "\n\nTRANSCRIPT:\n" + text)],
+            schema=EVENT_SCHEMA, est_input_tokens=len(text) // 3 + 800,
+            meta={"meeting_id": meeting["id"]},
+            mock_response={"events": mock_events or []})
+        events += tag(out.get("events", []), "transcript")
+    return events
+
+
+def dump(events: list[dict], path: Path) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(events, indent=2))

@@ -1,1 +1,173 @@
-IiIiY2l2aWMtZWFycyBjb21tYW5kIGxpbmUuCgogIHB5dGhvbiAtbSBjaXZpY19lYXJzLmNsaSBmZXRjaCAgIC0tbWFuaWZlc3QgbWFuaWZlc3RzL2NhbGlmb3JuaWEueWFtbAogIHB5dGhvbiAtbSBjaXZpY19lYXJzLmNsaSBydW4gICAgIC0tbWFuaWZlc3QgbWFuaWZlc3RzL2NhbGlmb3JuaWEueWFtbCAtLWJ1ZGdldCA4CiAgcHl0aG9uIC1tIGNpdmljX2VhcnMuY2xpIGFsZXJ0cyAgLS1hZGRyZXNzICIyMDAgRSBTYW50YSBDbGFyYSBTdCwgU2FuIEpvc2UsIENBIiAtLWNpdHkgIlNhbiBKb3NlIiBcCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLS1pbnRlcmVzdHMgZGF0YV9jZW50ZXIsaG91c2luZwogIHB5dGhvbiAtbSBjaXZpY19lYXJzLmNsaSByZXBvcnQKIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBhcmdwYXJzZQppbXBvcnQganNvbgppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKaW1wb3J0IHlhbWwKCmZyb20gLiBpbXBvcnQgYWxlcnRzIGFzIGFsZXJ0c19tb2QKZnJvbSAuZW1iZXIgaW1wb3J0IEJ1ZGdldCwgQnVkZ2V0RXhjZWVkZWQsIEVtYmVyCmZyb20gLmV4dHJhY3QgaW1wb3J0IGF1ZGlvX2R1cmF0aW9uLCBkdW1wLCBleHRyYWN0X21lZXRpbmcKZnJvbSAuZ2VvIGltcG9ydCBnZW9jb2RlLCBwbGFjZV9ldmVudHMKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50LnBhcmVudApUUkFDRSA9IFJPT1QgLyAidHJhY2VzIiAvICJlbWJlcl90cmFjZS5qc29ubCIKTU9DS19UUkFDRSA9IFJPT1QgLyAidHJhY2VzIiAvICJtb2NrX3RyYWNlLmpzb25sIgpFVkVOVFMgPSBST09UIC8gIndlYiIgLyAiZGF0YSIgLyAiZXZlbnRzLmpzb24iClNUQVRTID0gUk9PVCAvICJ3ZWIiIC8gImRhdGEiIC8gInN0YXRzLmpzb24iCgoKZGVmIGxvYWRfbWFuaWZlc3QocGF0aDogUGF0aCkgLT4gbGlzdFtkaWN0XToKICAgIHJldHVybiB5YW1sLnNhZmVfbG9hZChwYXRoLnJlYWRfdGV4dCgpKVsibWVldGluZ3MiXQoKCmRlZiBjbWRfZmV0Y2goYSk6CiAgICAiIiJEb3dubG9hZCBtZWV0aW5nIGF1ZGlvIHdpdGggeXQtZGxwICh3b3JrcyBmb3IgWW91VHViZSwgR3JhbmljdXMgYW5kIG1vc3QgY2l0eSB2aWRlbyBob3N0cykuIiIiCiAgICBiYXNlID0gUGF0aChhLm1hbmlmZXN0KS5wYXJlbnQKICAgIGZvciBtIGluIGxvYWRfbWFuaWZlc3QoUGF0aChhLm1hbmlmZXN0KSk6CiAgICAgICAgdXJsID0gbS5nZXQoInZpZGVvX3VybCIpCiAgICAgICAgaWYgbm90IHVybCBvciBzdHIodXJsKS5zdGFydHN3aXRoKCJUT0RPIikgb3IgbS5nZXQoImF1ZGlvIik6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgb3V0ID0gYmFzZSAvICJtZWRpYSIgLyBmInttWydpZCddfS4lKGV4dClzIgogICAgICAgIHByaW50KGYiZmV0Y2hpbmcge21bJ2lkJ119IC4uLiIpCiAgICAgICAgc3VicHJvY2Vzcy5ydW4oWyJ5dC1kbHAiLCAiLXgiLCAiLS1hdWRpby1mb3JtYXQiLCAibXAzIiwgIi0tYXVkaW8tcXVhbGl0eSIsICI5IiwKICAgICAgICAgICAgICAgICAgICAgICAgIi1vIiwgc3RyKG91dCksIHVybF0sIGNoZWNrPUZhbHNlKQogICAgICAgIHByaW50KGYiICAtPiBzZXQgYGF1ZGlvOiBtZWRpYS97bVsnaWQnXX0ubXAzYCBpbiB0aGUgbWFuaWZlc3QiKQoKCmRlZiBjbWRfcnVuKGEpOgogICAgbWFuaWZlc3QgPSBQYXRoKGEubWFuaWZlc3QpCiAgICBtZWV0aW5ncyA9IGxvYWRfbWFuaWZlc3QobWFuaWZlc3QpWzogYS5saW1pdCBvciBOb25lXQogICAgYnVkZ2V0ID0gQnVkZ2V0LmxvYWQoYS5idWRnZXQsIE1PQ0tfVFJBQ0UgaWYgYS5tb2NrIGVsc2UgVFJBQ0UpCiAgICBlbWJlciA9IEVtYmVyKGJ1ZGdldCwgbW9jaz1hLm1vY2ssIGVmZm9ydD1hLmVmZm9ydCkKICAgIGJ5X2lkID0ge21bImlkIl06IG0gZm9yIG0gaW4gbWVldGluZ3N9CiAgICBleGlzdGluZyA9IGpzb24ubG9hZHMoRVZFTlRTLnJlYWRfdGV4dCgpKSBpZiBFVkVOVFMuZXhpc3RzKCkgYW5kIG5vdCBhLmZyZXNoIGVsc2UgW10KICAgIGRvbmUgPSB7ZVsibWVldGluZ19pZCJdIGZvciBlIGluIGV4aXN0aW5nfQogICAgYWxsX2V2ZW50cyA9IGV4aXN0aW5nCiAgICBob3VycyA9IDAuMAogICAgZm9yIG0gaW4gbWVldGluZ3M6CiAgICAgICAgaWYgbVsiaWQiXSBpbiBkb25lOgogICAgICAgICAgICBwcmludChmInNraXAge21bJ2lkJ119IChhbHJlYWR5IGV4dHJhY3RlZCkiKQogICAgICAgICAgICBjb250aW51ZQogICAgICAgIG1lZGlhID0gbS5nZXQoImF1ZGlvIikgb3IgbS5nZXQoInZpZGVvIikKICAgICAgICBpZiBtZWRpYToKICAgICAgICAgICAgaG91cnMgKz0gYXVkaW9fZHVyYXRpb24oKG1hbmlmZXN0LnBhcmVudCAvIG1lZGlhKS5yZXNvbHZlKCkpIC8gMzYwMAogICAgICAgIG1vY2tfZXZlbnRzID0gTm9uZQogICAgICAgIGlmIGEubW9jayBhbmQgbS5nZXQoIm1vY2tfZXZlbnRzIik6CiAgICAgICAgICAgIG1vY2tfZXZlbnRzID0ganNvbi5sb2FkcygobWFuaWZlc3QucGFyZW50IC8gbVsibW9ja19ldmVudHMiXSkucmVhZF90ZXh0KCkpCiAgICAgICAgdHJ5OgogICAgICAgICAgICBldnMgPSBleHRyYWN0X21lZXRpbmcoZW1iZXIsIG0sIG1hbmlmZXN0LnBhcmVudCwgYS5jaHVuaywgbW9ja19ldmVudHMpCiAgICAgICAgZXhjZXB0IEJ1ZGdldEV4Y2VlZGVkIGFzIGU6CiAgICAgICAgICAgIHByaW50KGYiXG57ZX1cblNhdmVkIHdoYXQgd2UgaGF2ZSBzbyBmYXIuIikKICAgICAgICAgICAgYnJlYWsKICAgICAgICBwcmludChmInttWydpZCddfToge2xlbihldnMpfSBldmVudHMgIHwgIHNwZW50ICR7YnVkZ2V0LnNwZW50X3VzZDouNGZ9IikKICAgICAgICBhbGxfZXZlbnRzICs9IGV2cwogICAgICAgIGR1bXAoYWxsX2V2ZW50cywgRVZFTlRTKQogICAgcGxhY2VfZXZlbnRzKGFsbF9ldmVudHMsIGJ5X2lkLCBvZmZsaW5lPWEub2ZmbGluZSkKICAgIGR1bXAoYWxsX2V2ZW50cywgRVZFTlRTKQogICAgc3RhdHMgPSB7CiAgICAgICAgIm1lZXRpbmdzIjogbGVuKHtlWydtZWV0aW5nX2lkJ10gZm9yIGUgaW4gYWxsX2V2ZW50c30pLAogICAgICAgICJldmVudHMiOiBsZW4oYWxsX2V2ZW50cyksCiAgICAgICAgImF1ZGlvX2hvdXJzX3RoaXNfcnVuIjogcm91bmQoaG91cnMsIDIpLAogICAgICAgICJlbWJlcl9jYWxscyI6IGJ1ZGdldC5jYWxscywKICAgICAgICAiaW5wdXRfdG9rZW5zIjogYnVkZ2V0LmlucHV0X3Rva2VucywKICAgICAgICAib3V0cHV0X3Rva2VucyI6IGJ1ZGdldC5vdXRwdXRfdG9rZW5zLAogICAgICAgICJzcGVudF91c2QiOiByb3VuZChidWRnZXQuc3BlbnRfdXNkLCA0KSwKICAgICAgICAiY29zdF9wZXJfbWVldGluZ19ob3VyIjogcm91bmQoYnVkZ2V0LnNwZW50X3VzZCAvIGhvdXJzLCA0KSBpZiBob3VycyBlbHNlIE5vbmUsCiAgICAgICAgIm1vY2siOiBhLm1vY2ssCiAgICB9CiAgICBTVEFUUy53cml0ZV90ZXh0KGpzb24uZHVtcHMoc3RhdHMsIGluZGVudD0yKSkKICAgIHByaW50KGpzb24uZHVtcHMoc3RhdHMsIGluZGVudD0yKSkKCgpkZWYgY21kX2FsZXJ0cyhhKToKICAgIGV2ZW50cyA9IGpzb24ubG9hZHMoRVZFTlRTLnJlYWRfdGV4dCgpKQogICAgaG9tZSA9IChhLmxhdCwgYS5sb24pIGlmIGEubGF0IGlzIG5vdCBOb25lIGVsc2UgZ2VvY29kZShhLmFkZHJlc3MpCiAgICBpZiBub3QgaG9tZToKICAgICAgICBzeXMuZXhpdCgiQ291bGQgbm90IGdlb2NvZGUgdGhhdCBhZGRyZXNzOyBwYXNzIC0tbGF0Ly0tbG9uLiIpCiAgICBpbnRlcmVzdHMgPSBbaSBmb3IgaSBpbiBhLmludGVyZXN0cy5zcGxpdCgiLCIpIGlmIGldCiAgICByYW5rZWQgPSBhbGVydHNfbW9kLnJhbmsoZXZlbnRzLCBob21lLCBhLmNpdHksIGludGVyZXN0cywgYS5yYWRpdXMpCiAgICBidWRnZXQgPSBCdWRnZXQubG9hZChhLmJ1ZGdldCwgTU9DS19UUkFDRSBpZiBhLm1vY2sgZWxzZSBUUkFDRSkKICAgIG91dCA9IGFsZXJ0c19tb2Qud3JpdGVfYWxlcnRzKEVtYmVyKGJ1ZGdldCwgbW9jaz1hLm1vY2ssIGVmZm9ydD0ibWluaW1hbCIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmFua2VkWzogYS50b3BdLCBhLmFkZHJlc3MsIGludGVyZXN0cykKICAgIGZvciBlIGluIG91dDoKICAgICAgICBhbCA9IGUuZ2V0KCJhbGVydCIpIG9yIHt9CiAgICAgICAgcHJpbnQoZiJcblt7ZVsnc2NvcmUnXX1dIHthbC5nZXQoJ2hlYWRsaW5lJywgZVsndGl0bGUnXSl9IikKICAgICAgICBwcmludChmIiAgIHtlWydjaXR5J119IHtlWydib2R5J119IHtlWydkYXRlJ119ICB8ICB7ZS5nZXQoJ2Rpc3RhbmNlX21pJyl9IG1pIikKICAgICAgICBwcmludChmIiAgIHthbC5nZXQoJ3doeV95b3UnLCAnJyl9IikKICAgICAgICBwcmludChmIiAgIE5leHQ6IHthbC5nZXQoJ3doYXRfeW91X2Nhbl9kbycsICcnKX0iKQogICAgUGF0aChhLm91dCkud3JpdGVfdGV4dChqc29uLmR1bXBzKG91dCwgaW5kZW50PTIpKQogICAgcHJpbnQoZiJcbndyb3RlIHthLm91dH0gIHwgIHRvdGFsIHNwZW50ICR7YnVkZ2V0LnNwZW50X3VzZDouNGZ9IikKCgpkZWYgY21kX3JlcG9ydChhKToKICAgICIiIlN1bW1hcmlzZSB0aGUgcmVhbCAobm9uLW1vY2spIHRyYWNlIGZvciB0aGUgc3VibWlzc2lvbi4iIiIKICAgIGlmIG5vdCBUUkFDRS5leGlzdHMoKToKICAgICAgICBzeXMuZXhpdCgiTm8gcmVhbCBFbWJlciBjYWxscyB5ZXQgKHRyYWNlcy9lbWJlcl90cmFjZS5qc29ubCBtaXNzaW5nKS4iKQogICAgcmVjcyA9IFtqc29uLmxvYWRzKGwpIGZvciBsIGluIFRSQUNFLnJlYWRfdGV4dCgpLnNwbGl0bGluZXMoKSBpZiBsLnN0cmlwKCldCiAgICBieV90YXNrOiBkaWN0W3N0ciwgZGljdF0gPSB7fQogICAgZm9yIHIgaW4gcmVjczoKICAgICAgICB0ID0gYnlfdGFzay5zZXRkZWZhdWx0KHJbInRhc2siXSwgeyJjYWxscyI6IDAsICJpbnB1dF90b2tlbnMiOiAwLCAib3V0cHV0X3Rva2VucyI6IDAsICJjb3N0X3VzZCI6IDB9KQogICAgICAgIHRbImNhbGxzIl0gKz0gMQogICAgICAgIHRbImlucHV0X3Rva2VucyJdICs9IHJbImlucHV0X3Rva2VucyJdCiAgICAgICAgdFsib3V0cHV0X3Rva2VucyJdICs9IHJbIm91dHB1dF90b2tlbnMiXQogICAgICAgIHRbImNvc3RfdXNkIl0gKz0gclsiY29zdF91c2QiXQogICAgdG90YWwgPSBzdW0odFsiY29zdF91c2QiXSBmb3IgdCBpbiBieV90YXNrLnZhbHVlcygpKQogICAgbGluZXMgPSBbIiMgTXVzZSBFbWJlciB1c2FnZSB0cmFjZSIsICIiLCBmIk1vZGVsOiBtdXNlLWVtYmVyLTEuMCAgfCAgY2FsbHM6IHtsZW4ocmVjcyl9ICB8ICAiCiAgICAgICAgICAgICBmInRvdGFsOiAke3RvdGFsOi40Zn0iLCAiIiwgInwgdGFzayB8IGNhbGxzIHwgaW5wdXQgdG9rZW5zIHwgb3V0cHV0IHRva2VucyB8IGNvc3QgfCIsCiAgICAgICAgICAgICAifC0tLXwtLS18LS0tfC0tLXwtLS18Il0KICAgIGZvciBrLCB0IGluIGJ5X3Rhc2suaXRlbXMoKToKICAgICAgICBsaW5lcy5hcHBlbmQoZiJ8IHtrfSB8IHt0WydjYWxscyddfSB8IHt0WydpbnB1dF90b2tlbnMnXTosfSB8IHt0WydvdXRwdXRfdG9rZW5zJ106LH0gfCAke3RbJ2Nvc3RfdXNkJ106LjRmfSB8IikKICAgIGxpbmVzICs9IFsiIiwgIkV2ZXJ5IGNhbGwsIHdpdGggcHJvbXB0IHByZXZpZXcgYW5kIHRva2VuIGNvdW50czogYHRyYWNlcy9lbWJlcl90cmFjZS5qc29ubGAuIl0KICAgIChST09UIC8gInRyYWNlcyIgLyAiVVNBR0UubWQiKS53cml0ZV90ZXh0KCJcbiIuam9pbihsaW5lcykpCiAgICBwcmludCgiXG4iLmpvaW4obGluZXMpKQoKCmRlZiBtYWluKCk6CiAgICBwID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIocHJvZz0iY2l2aWMtZWFycyIpCiAgICBzdWIgPSBwLmFkZF9zdWJwYXJzZXJzKGRlc3Q9ImNtZCIsIHJlcXVpcmVkPVRydWUpCgogICAgZiA9IHN1Yi5hZGRfcGFyc2VyKCJmZXRjaCIpOyBmLmFkZF9hcmd1bWVudCgiLS1tYW5pZmVzdCIsIHJlcXVpcmVkPVRydWUpOyBmLnNldF9kZWZhdWx0cyhmbj1jbWRfZmV0Y2gpCgogICAgciA9IHN1Yi5hZGRfcGFyc2VyKCJydW4iKQogICAgci5hZGRfYXJndW1lbnQoIi0tbWFuaWZlc3QiLCByZXF1aXJlZD1UcnVlKQogICAgci5hZGRfYXJndW1lbnQoIi0tYnVkZ2V0IiwgdHlwZT1mbG9hdCwgZGVmYXVsdD04LjAsIGhlbHA9ImhhcmQgY2FwIGluIFVTRCAoZGVmYXVsdCA4KSIpCiAgICByLmFkZF9hcmd1bWVudCgiLS1jaHVuayIsIHR5cGU9aW50LCBkZWZhdWx0PTE4MDAsIGhlbHA9InNlY29uZHMgb2YgYXVkaW8gcGVyIEVtYmVyIGNhbGwiKQogICAgci5hZGRfYXJndW1lbnQoIi0tZWZmb3J0IiwgZGVmYXVsdD0ibG93IiwgY2hvaWNlcz1bIm1pbmltYWwiLCAibG93IiwgIm1lZGl1bSIsICJoaWdoIiwgIm1heCJdKQogICAgci5hZGRfYXJndW1lbnQoIi0tbGltaXQiLCB0eXBlPWludCwgZGVmYXVsdD0wKQogICAgci5hZGRfYXJndW1lbnQoIi0tbW9jayIsIGFjdGlvbj0ic3RvcmVfdHJ1ZSIpCiAgICByLmFkZF9hcmd1bWVudCgiLS1vZmZsaW5lIiwgYWN0aW9uPSJzdG9yZV90cnVlIiwgaGVscD0ic2tpcCBnZW9jb2RpbmcgbmV0d29yayBjYWxscyIpCiAgICByLmFkZF9hcmd1bWVudCgiLS1mcmVzaCIsIGFjdGlvbj0ic3RvcmVfdHJ1ZSIsIGhlbHA9Imlnbm9yZSBleGlzdGluZyBldmVudHMuanNvbiIpCiAgICByLnNldF9kZWZhdWx0cyhmbj1jbWRfcnVuKQoKICAgIGFsID0gc3ViLmFkZF9wYXJzZXIoImFsZXJ0cyIpCiAgICBhbC5hZGRfYXJndW1lbnQoIi0tYWRkcmVzcyIsIHJlcXVpcmVkPVRydWUpCiAgICBhbC5hZGRfYXJndW1lbnQoIi0tY2l0eSIpCiAgICBhbC5hZGRfYXJndW1lbnQoIi0taW50ZXJlc3RzIiwgZGVmYXVsdD0iIikKICAgIGFsLmFkZF9hcmd1bWVudCgiLS1yYWRpdXMiLCB0eXBlPWZsb2F0LCBkZWZhdWx0PTEuMCkKICAgIGFsLmFkZF9hcmd1bWVudCgiLS1sYXQiLCB0eXBlPWZsb2F0KTsgYWwuYWRkX2FyZ3VtZW50KCItLWxvbiIsIHR5cGU9ZmxvYXQpCiAgICBhbC5hZGRfYXJndW1lbnQoIi0tdG9wIiwgdHlwZT1pbnQsIGRlZmF1bHQ9NSkKICAgIGFsLmFkZF9hcmd1bWVudCgiLS1idWRnZXQiLCB0eXBlPWZsb2F0LCBkZWZhdWx0PTguMCkKICAgIGFsLmFkZF9hcmd1bWVudCgiLS1tb2NrIiwgYWN0aW9uPSJzdG9yZV90cnVlIikKICAgIGFsLmFkZF9hcmd1bWVudCgiLS1vdXQiLCBkZWZhdWx0PSJhbGVydHMuanNvbiIpCiAgICBhbC5zZXRfZGVmYXVsdHMoZm49Y21kX2FsZXJ0cykKCiAgICBycCA9IHN1Yi5hZGRfcGFyc2VyKCJyZXBvcnQiKTsgcnAuc2V0X2RlZmF1bHRzKGZuPWNtZF9yZXBvcnQpCgogICAgYSA9IHAucGFyc2VfYXJncygpCiAgICBhLmZuKGEpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+"""civic-ears command line.
+
+  python -m civic_ears.cli fetch   --manifest manifests/california.yaml
+  python -m civic_ears.cli run     --manifest manifests/california.yaml --budget 8
+  python -m civic_ears.cli alerts  --address "200 E Santa Clara St, San Jose, CA" --city "San Jose" \
+                                   --interests data_center,housing
+  python -m civic_ears.cli report
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+import yaml
+
+from . import alerts as alerts_mod
+from .ember import Budget, BudgetExceeded, Ember
+from .extract import audio_duration, dump, extract_meeting
+from .geo import geocode, place_events
+
+ROOT = Path(__file__).resolve().parent.parent
+TRACE = ROOT / "traces" / "ember_trace.jsonl"
+MOCK_TRACE = ROOT / "traces" / "mock_trace.jsonl"
+EVENTS = ROOT / "web" / "data" / "events.json"
+STATS = ROOT / "web" / "data" / "stats.json"
+
+
+def load_manifest(path: Path) -> list[dict]:
+    return yaml.safe_load(path.read_text())["meetings"]
+
+
+def cmd_fetch(a):
+    """Download meeting audio with yt-dlp (works for YouTube, Granicus and most city video hosts)."""
+    base = Path(a.manifest).parent
+    for m in load_manifest(Path(a.manifest)):
+        url = m.get("video_url")
+        if not url or str(url).startswith("TODO") or m.get("audio"):
+            continue
+        out = base / "media" / f"{m['id']}.%(ext)s"
+        print(f"fetching {m['id']} ...")
+        subprocess.run(["yt-dlp", "-x", "--audio-format", "mp3", "--audio-quality", "9",
+                        "-o", str(out), url], check=False)
+        print(f"  -> set `audio: media/{m['id']}.mp3` in the manifest")
+
+
+def cmd_run(a):
+    manifest = Path(a.manifest)
+    meetings = load_manifest(manifest)[: a.limit or None]
+    budget = Budget.load(a.budget, MOCK_TRACE if a.mock else TRACE)
+    ember = Ember(budget, mock=a.mock, effort=a.effort)
+    by_id = {m["id"]: m for m in meetings}
+    existing = json.loads(EVENTS.read_text()) if EVENTS.exists() and not a.fresh else []
+    done = {e["meeting_id"] for e in existing}
+    all_events = existing
+    hours = 0.0
+    for m in meetings:
+        if m["id"] in done:
+            print(f"skip {m['id']} (already extracted)")
+            continue
+        media = m.get("audio") or m.get("video")
+        if media:
+            hours += audio_duration((manifest.parent / media).resolve()) / 3600
+        mock_events = None
+        if a.mock and m.get("mock_events"):
+            mock_events = json.loads((manifest.parent / m["mock_events"]).read_text())
+        try:
+            evs = extract_meeting(ember, m, manifest.parent, a.chunk, mock_events)
+        except BudgetExceeded as e:
+            print(f"\n{e}\nSaved what we have so far.")
+            break
+        print(f"{m['id']}: {len(evs)} events  |  spent ${budget.spent_usd:.4f}")
+        all_events += evs
+        dump(all_events, EVENTS)
+    place_events(all_events, by_id, offline=a.offline)
+    dump(all_events, EVENTS)
+    stats = {
+        "meetings": len({e['meeting_id'] for e in all_events}),
+        "events": len(all_events),
+        "audio_hours_this_run": round(hours, 2),
+        "ember_calls": budget.calls,
+        "input_tokens": budget.input_tokens,
+        "output_tokens": budget.output_tokens,
+        "spent_usd": round(budget.spent_usd, 4),
+        "cost_per_meeting_hour": round(budget.spent_usd / hours, 4) if hours else None,
+        "mock": a.mock,
+    }
+    STATS.write_text(json.dumps(stats, indent=2))
+    print(json.dumps(stats, indent=2))
+
+
+def cmd_alerts(a):
+    events = json.loads(EVENTS.read_text())
+    home = (a.lat, a.lon) if a.lat is not None else geocode(a.address)
+    if not home:
+        sys.exit("Could not geocode that address; pass --lat/--lon.")
+    interests = [i for i in a.interests.split(",") if i]
+    ranked = alerts_mod.rank(events, home, a.city, interests, a.radius)
+    budget = Budget.load(a.budget, MOCK_TRACE if a.mock else TRACE)
+    out = alerts_mod.write_alerts(Ember(budget, mock=a.mock, effort="minimal"),
+                                  ranked[: a.top], a.address, interests)
+    for e in out:
+        al = e.get("alert") or {}
+        print(f"\n[{e['score']}] {al.get('headline', e['title'])}")
+        print(f"   {e['city']} {e['body']} {e['date']}  |  {e.get('distance_mi')} mi")
+        print(f"   {al.get('why_you', '')}")
+        print(f"   Next: {al.get('what_you_can_do', '')}")
+    Path(a.out).write_text(json.dumps(out, indent=2))
+    print(f"\nwrote {a.out}  |  total spent ${budget.spent_usd:.4f}")
+
+
+def cmd_report(a):
+    """Summarise the real (non-mock) trace for the submission."""
+    if not TRACE.exists():
+        sys.exit("No real Ember calls yet (traces/ember_trace.jsonl missing).")
+    recs = [json.loads(l) for l in TRACE.read_text().splitlines() if l.strip()]
+    by_task: dict[str, dict] = {}
+    for r in recs:
+        t = by_task.setdefault(r["task"], {"calls": 0, "input_tokens": 0, "output_tokens": 0, "cost_usd": 0})
+        t["calls"] += 1
+        t["input_tokens"] += r["input_tokens"]
+        t["output_tokens"] += r["output_tokens"]
+        t["cost_usd"] += r["cost_usd"]
+    total = sum(t["cost_usd"] for t in by_task.values())
+    lines = ["# Muse Ember usage trace", "", f"Model: muse-ember-1.0  |  calls: {len(recs)}  |  "
+             f"total: ${total:.4f}", "", "| task | calls | input tokens | output tokens | cost |",
+             "|---|---|---|---|---|"]
+    for k, t in by_task.items():
+        lines.append(f"| {k} | {t['calls']} | {t['input_tokens']:,} | {t['output_tokens']:,} | ${t['cost_usd']:.4f} |")
+    lines += ["", "Every call, with prompt preview and token counts: `traces/ember_trace.jsonl`."]
+    (ROOT / "traces" / "USAGE.md").write_text("\n".join(lines))
+    print("\n".join(lines))
+
+
+def main():
+    p = argparse.ArgumentParser(prog="civic-ears")
+    sub = p.add_subparsers(dest="cmd", required=True)
+
+    f = sub.add_parser("fetch"); f.add_argument("--manifest", required=True); f.set_defaults(fn=cmd_fetch)
+
+    r = sub.add_parser("run")
+    r.add_argument("--manifest", required=True)
+    r.add_argument("--budget", type=float, default=8.0, help="hard cap in USD (default 8)")
+    r.add_argument("--chunk", type=int, default=1800, help="seconds of audio per Ember call")
+    r.add_argument("--effort", default="low", choices=["minimal", "low", "medium", "high", "max"])
+    r.add_argument("--limit", type=int, default=0)
+    r.add_argument("--mock", action="store_true")
+    r.add_argument("--offline", action="store_true", help="skip geocoding network calls")
+    r.add_argument("--fresh", action="store_true", help="ignore existing events.json")
+    r.set_defaults(fn=cmd_run)
+
+    al = sub.add_parser("alerts")
+    al.add_argument("--address", required=True)
+    al.add_argument("--city")
+    al.add_argument("--interests", default="")
+    al.add_argument("--radius", type=float, default=1.0)
+    al.add_argument("--lat", type=float); al.add_argument("--lon", type=float)
+    al.add_argument("--top", type=int, default=5)
+    al.add_argument("--budget", type=float, default=8.0)
+    al.add_argument("--mock", action="store_true")
+    al.add_argument("--out", default="alerts.json")
+    al.set_defaults(fn=cmd_alerts)
+
+    rp = sub.add_parser("report"); rp.set_defaults(fn=cmd_report)
+
+    a = p.parse_args()
+    a.fn(a)
+
+
+if __name__ == "__main__":
+    main()

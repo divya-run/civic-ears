@@ -1,1 +1,181 @@
-IiIiTXVzZSBFbWJlciBjbGllbnQgd2l0aCBhIGhhcmQgYnVkZ2V0IGd1YXJkIGFuZCBhIHRva2VuIHRyYWNlLgoKV2h5IGEgZ3VhcmQ6IHRoZSBNZXRhIHNwZW5kLWxpbWl0IGFsZXJ0IG9ubHkgZW1haWxzIHlvdTsgaXQgZG9lcyBub3Qgc3RvcAp1c2FnZS4gR29pbmcgb3ZlciAkMTAgZGlzcXVhbGlmaWVzIHRoZSBlbnRyeS4gRXZlcnkgY2FsbCBnb2VzIHRocm91Z2gKYEVtYmVyLmNhbGxgLCB3aGljaCByZWZ1c2VzIHRvIHNlbmQgYSByZXF1ZXN0IGlmIHRoZSB3b3JzdC1jYXNlIGNvc3Qgd291bGQKcHVzaCB0b3RhbCBzcGVuZCBwYXN0IHRoZSBjYXAuCgpFdmVyeSBjYWxsIGlzIGFwcGVuZGVkIHRvIHRyYWNlcy9lbWJlcl90cmFjZS5qc29ubCAocHJvbXB0IHN1bW1hcnksIHRva2VuCmNvdW50cywgY29zdCkuIFRoYXQgZmlsZSBpcyB0aGUgInByb21wdC90b2tlbiB0cmFjZSIgdGhlIHN1Ym1pc3Npb24gbmVlZHMuCiIiIgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgYmFzZTY0CmltcG9ydCBqc29uCmltcG9ydCBvcwppbXBvcnQgdGltZQpmcm9tIGRhdGFjbGFzc2VzIGltcG9ydCBkYXRhY2xhc3MsIGZpZWxkCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKTU9ERUwgPSBvcy5lbnZpcm9uLmdldCgiRU1CRVJfTU9ERUwiLCAibXVzZS1lbWJlci0xLjAiKQpCQVNFX1VSTCA9IG9zLmVudmlyb24uZ2V0KCJFTUJFUl9CQVNFX1VSTCIsICJodHRwczovL2FwaS5tZXRhLmFpL3YxIikKCiMgUHVibGlzaGVkIE11c2UgRW1iZXIgcHJpY2VzIChVU0QgcGVyIDFNIHRva2VucyksIHN0YW5kYXJkIGNvbnRleHQgKDwyMDBLIGlucHV0KS4KUFJJQ0VfSU4gPSAwLjEwClBSSUNFX09VVCA9IDAuNTAKIyBSZXF1ZXN0cyBvdmVyIDIwMEsgaW5wdXQgdG9rZW5zIGFyZSBiaWxsZWQgYXQgYSBoaWdoZXIgbG9uZy1jb250ZXh0IHJhdGUgdGhhdAojIGlzbid0IHB1Ymxpc2hlZCBvbiB0aGUgbW9kZWwgcGFnZSwgc28gd2UgbmV2ZXIgc2VuZCBvbmUuCk1BWF9JTlBVVF9UT0tFTlNfUEVSX0NBTEwgPSAxOTBfMDAwCgoKY2xhc3MgQnVkZ2V0RXhjZWVkZWQoUnVudGltZUVycm9yKToKICAgIHBhc3MKCgpkZWYgY29zdF91c2QoaW5wdXRfdG9rZW5zOiBpbnQsIG91dHB1dF90b2tlbnM6IGludCkgLT4gZmxvYXQ6CiAgICByZXR1cm4gaW5wdXRfdG9rZW5zIC8gMWU2ICogUFJJQ0VfSU4gKyBvdXRwdXRfdG9rZW5zIC8gMWU2ICogUFJJQ0VfT1VUCgoKQGRhdGFjbGFzcwpjbGFzcyBCdWRnZXQ6CiAgICBjYXBfdXNkOiBmbG9hdAogICAgdHJhY2VfcGF0aDogUGF0aAogICAgc3BlbnRfdXNkOiBmbG9hdCA9IDAuMAogICAgaW5wdXRfdG9rZW5zOiBpbnQgPSAwCiAgICBvdXRwdXRfdG9rZW5zOiBpbnQgPSAwCiAgICBjYWxsczogaW50ID0gMAogICAgIyBMZWFybmVkIHJhdGlvIG9mIHJlYWwgaW5wdXQgdG9rZW5zIHBlciBzZWNvbmQgb2YgYXVkaW8uIFN0YXJ0cwogICAgIyBjb25zZXJ2YXRpdmUgYW5kIGlzIHJlcGxhY2VkIGFmdGVyIHRoZSBmaXJzdCByZWFsIGF1ZGlvIGNhbGwuCiAgICBhdWRpb190b2tlbnNfcGVyX3NlYzogZmxvYXQgPSA1MC4wCiAgICBfYXVkaW9fY2FsaWJyYXRlZDogYm9vbCA9IGZpZWxkKGRlZmF1bHQ9RmFsc2UsIHJlcHI9RmFsc2UpCgogICAgQGNsYXNzbWV0aG9kCiAgICBkZWYgbG9hZChjbHMsIGNhcF91c2Q6IGZsb2F0LCB0cmFjZV9wYXRoOiBQYXRoKSAtPiAiQnVkZ2V0IjoKICAgICAgICAiIiJSZWJ1aWxkIHJ1bm5pbmcgdG90YWxzIGZyb20gYW4gZXhpc3RpbmcgdHJhY2Ugc28gcmVzdGFydHMgY2FuJ3Qgb3ZlcnNwZW5kLiIiIgogICAgICAgIGIgPSBjbHMoY2FwX3VzZD1jYXBfdXNkLCB0cmFjZV9wYXRoPXRyYWNlX3BhdGgpCiAgICAgICAgaWYgdHJhY2VfcGF0aC5leGlzdHMoKToKICAgICAgICAgICAgZm9yIGxpbmUgaW4gdHJhY2VfcGF0aC5yZWFkX3RleHQoKS5zcGxpdGxpbmVzKCk6CiAgICAgICAgICAgICAgICBpZiBub3QgbGluZS5zdHJpcCgpOgogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgICAgICByZWMgPSBqc29uLmxvYWRzKGxpbmUpCiAgICAgICAgICAgICAgICBpZiByZWMuZ2V0KCJtb2NrIik6CiAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgIGIuc3BlbnRfdXNkICs9IHJlY1siY29zdF91c2QiXQogICAgICAgICAgICAgICAgYi5pbnB1dF90b2tlbnMgKz0gcmVjWyJpbnB1dF90b2tlbnMiXQogICAgICAgICAgICAgICAgYi5vdXRwdXRfdG9rZW5zICs9IHJlY1sib3V0cHV0X3Rva2VucyJdCiAgICAgICAgICAgICAgICBiLmNhbGxzICs9IDEKICAgICAgICAgICAgICAgIGlmIHJlYy5nZXQoImF1ZGlvX3NlY29uZHMiKToKICAgICAgICAgICAgICAgICAgICBiLmF1ZGlvX3Rva2Vuc19wZXJfc2VjID0gbWF4KAogICAgICAgICAgICAgICAgICAgICAgICAxLjAsIHJlY1siaW5wdXRfdG9rZW5zIl0gLyByZWNbImF1ZGlvX3NlY29uZHMiXSkKICAgICAgICAgICAgICAgICAgICBiLl9hdWRpb19jYWxpYnJhdGVkID0gVHJ1ZQogICAgICAgIHJldHVybiBiCgogICAgZGVmIGNoZWNrKHNlbGYsIGVzdF9pbnB1dDogaW50LCBtYXhfb3V0cHV0OiBpbnQpIC0+IE5vbmU6CiAgICAgICAgaWYgZXN0X2lucHV0ID4gTUFYX0lOUFVUX1RPS0VOU19QRVJfQ0FMTDoKICAgICAgICAgICAgcmFpc2UgQnVkZ2V0RXhjZWVkZWQoCiAgICAgICAgICAgICAgICBmIlJlcXVlc3Qgd291bGQgdXNlIH57ZXN0X2lucHV0Oix9IGlucHV0IHRva2VuczsgIgogICAgICAgICAgICAgICAgZiJzcGxpdCBpdCB0byBzdGF5IHVuZGVyIHtNQVhfSU5QVVRfVE9LRU5TX1BFUl9DQUxMOix9IChsb25nLWNvbnRleHQgcHJpY2luZykuIikKICAgICAgICB3b3JzdCA9IGNvc3RfdXNkKGVzdF9pbnB1dCwgbWF4X291dHB1dCkKICAgICAgICBpZiBzZWxmLnNwZW50X3VzZCArIHdvcnN0ID4gc2VsZi5jYXBfdXNkOgogICAgICAgICAgICByYWlzZSBCdWRnZXRFeGNlZWRlZCgKICAgICAgICAgICAgICAgIGYiU3RvcHBpbmc6IHNwZW50ICR7c2VsZi5zcGVudF91c2Q6LjRmfSwgdGhpcyBjYWxsIGNvdWxkIGNvc3QgdXAgdG8gIgogICAgICAgICAgICAgICAgZiIke3dvcnN0Oi40Zn0sIGNhcCBpcyAke3NlbGYuY2FwX3VzZDouMmZ9LiIpCgogICAgZGVmIHJlY29yZChzZWxmLCByZWM6IGRpY3QpIC0+IE5vbmU6CiAgICAgICAgc2VsZi50cmFjZV9wYXRoLnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICAgICAgd2l0aCBzZWxmLnRyYWNlX3BhdGgub3BlbigiYSIpIGFzIGY6CiAgICAgICAgICAgIGYud3JpdGUoanNvbi5kdW1wcyhyZWMpICsgIlxuIikKICAgICAgICBpZiByZWMuZ2V0KCJtb2NrIik6CiAgICAgICAgICAgIHJldHVybgogICAgICAgIHNlbGYuc3BlbnRfdXNkICs9IHJlY1siY29zdF91c2QiXQogICAgICAgIHNlbGYuaW5wdXRfdG9rZW5zICs9IHJlY1siaW5wdXRfdG9rZW5zIl0KICAgICAgICBzZWxmLm91dHB1dF90b2tlbnMgKz0gcmVjWyJvdXRwdXRfdG9rZW5zIl0KICAgICAgICBzZWxmLmNhbGxzICs9IDEKICAgICAgICBpZiByZWMuZ2V0KCJhdWRpb19zZWNvbmRzIikgYW5kIG5vdCBzZWxmLl9hdWRpb19jYWxpYnJhdGVkOgogICAgICAgICAgICBzZWxmLmF1ZGlvX3Rva2Vuc19wZXJfc2VjID0gbWF4KDEuMCwgcmVjWyJpbnB1dF90b2tlbnMiXSAvIHJlY1siYXVkaW9fc2Vjb25kcyJdKQogICAgICAgICAgICBzZWxmLl9hdWRpb19jYWxpYnJhdGVkID0gVHJ1ZQoKCmNsYXNzIEVtYmVyOgogICAgIiIiVGhpbiB3cmFwcGVyIG92ZXIgdGhlIFJlc3BvbnNlcyBBUEkgKE9wZW5BSS1jb21wYXRpYmxlKSBmb3IgTXVzZSBFbWJlci4iIiIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgYnVkZ2V0OiBCdWRnZXQsIG1vY2s6IGJvb2wgPSBGYWxzZSwgZWZmb3J0OiBzdHIgPSAibG93Iik6CiAgICAgICAgc2VsZi5idWRnZXQgPSBidWRnZXQKICAgICAgICBzZWxmLm1vY2sgPSBtb2NrCiAgICAgICAgIyBNdXNlIEVtYmVyIGRlZmF1bHRzIHRvICJtYXgiIHJlYXNvbmluZyBlZmZvcnQuIFJlYXNvbmluZyB0b2tlbnMgYXJlCiAgICAgICAgIyBiaWxsZWQgYXMgb3V0cHV0LCBzbyBleHRyYWN0aW9uIHJ1bnMgYXQgImxvdyIgdW5sZXNzIHRvbGQgb3RoZXJ3aXNlLgogICAgICAgIHNlbGYuZWZmb3J0ID0gZWZmb3J0CiAgICAgICAgc2VsZi5fY2xpZW50ID0gTm9uZQogICAgICAgIGlmIG5vdCBtb2NrOgogICAgICAgICAgICBmcm9tIG9wZW5haSBpbXBvcnQgT3BlbkFJCiAgICAgICAgICAgIGtleSA9IG9zLmVudmlyb24uZ2V0KCJNT0RFTF9BUElfS0VZIikKICAgICAgICAgICAgaWYgbm90IGtleToKICAgICAgICAgICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoIlNldCBNT0RFTF9BUElfS0VZIChmcm9tIGRldi5tZXRhLmFpKSBvciB1c2UgLS1tb2NrLiIpCiAgICAgICAgICAgIHNlbGYuX2NsaWVudCA9IE9wZW5BSShiYXNlX3VybD1CQVNFX1VSTCwgYXBpX2tleT1rZXkpCgogICAgIyAtLSBjb250ZW50IGhlbHBlcnMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQogICAgQHN0YXRpY21ldGhvZAogICAgZGVmIHRleHRfcGFydCh0ZXh0OiBzdHIpIC0+IGRpY3Q6CiAgICAgICAgcmV0dXJuIHsidHlwZSI6ICJpbnB1dF90ZXh0IiwgInRleHQiOiB0ZXh0fQoKICAgIEBzdGF0aWNtZXRob2QKICAgIGRlZiBhdWRpb19wYXJ0KHBhdGg6IFBhdGgpIC0+IGRpY3Q6CiAgICAgICAgZm10ID0gIm1wMyIgaWYgcGF0aC5zdWZmaXgubG93ZXIoKSA9PSAiLm1wMyIgZWxzZSAid2F2IgogICAgICAgIGRhdGEgPSBiYXNlNjQuYjY0ZW5jb2RlKHBhdGgucmVhZF9ieXRlcygpKS5kZWNvZGUoKQogICAgICAgIHJldHVybiB7InR5cGUiOiAiaW5wdXRfYXVkaW8iLCAiaW5wdXRfYXVkaW8iOiB7ImRhdGEiOiBkYXRhLCAiZm9ybWF0IjogZm10fX0KCiAgICBkZWYgZmlsZV9wYXJ0KHNlbGYsIHBhdGg6IFBhdGgpIC0+IGRpY3Q6CiAgICAgICAgIiIiVXBsb2FkIGEgUERGIG9yIE1QNCB0aHJvdWdoIHRoZSBGaWxlcyBBUEkgYW5kIHJlZmVyZW5jZSBpdCBieSBpZC4iIiIKICAgICAgICBpZiBzZWxmLm1vY2s6CiAgICAgICAgICAgIHJldHVybiB7InR5cGUiOiAiaW5wdXRfZmlsZSIsICJmaWxlX2lkIjogZiJtb2NrLXtwYXRoLm5hbWV9In0KICAgICAgICB3aXRoIHBhdGgub3BlbigicmIiKSBhcyBmaDoKICAgICAgICAgICAgdXAgPSBzZWxmLl9jbGllbnQuZmlsZXMuY3JlYXRlKGZpbGU9ZmgsIHB1cnBvc2U9InVzZXJfZGF0YSIpCiAgICAgICAgcmV0dXJuIHsidHlwZSI6ICJpbnB1dF9maWxlIiwgImZpbGVfaWQiOiB1cC5pZH0KCiAgICAjIC0tIG1haW4gY2FsbCAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiAgICBkZWYgY2FsbChzZWxmLCAqLCB0YXNrOiBzdHIsIHBhcnRzOiBsaXN0W2RpY3RdLCBzY2hlbWE6IGRpY3QgfCBOb25lLAogICAgICAgICAgICAgZXN0X2lucHV0X3Rva2VuczogaW50LCBtYXhfb3V0cHV0X3Rva2VuczogaW50ID0gNjAwMCwKICAgICAgICAgICAgIGF1ZGlvX3NlY29uZHM6IGZsb2F0IHwgTm9uZSA9IE5vbmUsIG1ldGE6IGRpY3QgfCBOb25lID0gTm9uZSwKICAgICAgICAgICAgIG1vY2tfcmVzcG9uc2U6IGRpY3QgfCBOb25lID0gTm9uZSkgLT4gZGljdDoKICAgICAgICBzZWxmLmJ1ZGdldC5jaGVjayhlc3RfaW5wdXRfdG9rZW5zLCBtYXhfb3V0cHV0X3Rva2VucykKICAgICAgICB0MCA9IHRpbWUudGltZSgpCgogICAgICAgIGlmIHNlbGYubW9jazoKICAgICAgICAgICAgb3V0ID0gbW9ja19yZXNwb25zZSBpZiBtb2NrX3Jlc3BvbnNlIGlzIG5vdCBOb25lIGVsc2Uge30KICAgICAgICAgICAgaW5fdG9rLCBvdXRfdG9rID0gZXN0X2lucHV0X3Rva2VucywgbGVuKGpzb24uZHVtcHMob3V0KSkgLy8gNAogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGt3YXJncyA9IGRpY3QoCiAgICAgICAgICAgICAgICBtb2RlbD1NT0RFTCwKICAgICAgICAgICAgICAgIGlucHV0PVt7InJvbGUiOiAidXNlciIsICJjb250ZW50IjogcGFydHN9XSwKICAgICAgICAgICAgICAgIG1heF9vdXRwdXRfdG9rZW5zPW1heF9vdXRwdXRfdG9rZW5zLAogICAgICAgICAgICAgICAgcmVhc29uaW5nPXsiZWZmb3J0Ijogc2VsZi5lZmZvcnR9LAogICAgICAgICAgICApCiAgICAgICAgICAgIGlmIHNjaGVtYSBpcyBub3QgTm9uZToKICAgICAgICAgICAgICAgIGt3YXJnc1sidGV4dCJdID0geyJmb3JtYXQiOiB7CiAgICAgICAgICAgICAgICAgICAgInR5cGUiOiAianNvbl9zY2hlbWEiLCAibmFtZSI6IHRhc2ssICJzY2hlbWEiOiBzY2hlbWEsICJzdHJpY3QiOiBUcnVlfX0KICAgICAgICAgICAgcmVzcCA9IHNlbGYuX2NsaWVudC5yZXNwb25zZXMuY3JlYXRlKCoqa3dhcmdzKQogICAgICAgICAgICByYXcgPSByZXNwLm91dHB1dF90ZXh0IG9yICJ7fSIKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgb3V0ID0ganNvbi5sb2FkcyhyYXcpCiAgICAgICAgICAgIGV4Y2VwdCBqc29uLkpTT05EZWNvZGVFcnJvcjoKICAgICAgICAgICAgICAgICMgU2FsdmFnZSB0aGUgb3V0ZXJtb3N0IEpTT04gb2JqZWN0IGlmIHRoZSBtb2RlbCB3cmFwcGVkIGl0IGluIHByb3NlLgogICAgICAgICAgICAgICAgc3RhcnQsIGVuZCA9IHJhdy5maW5kKCJ7IiksIHJhdy5yZmluZCgifSIpCiAgICAgICAgICAgICAgICBvdXQgPSBqc29uLmxvYWRzKHJhd1tzdGFydDplbmQgKyAxXSkgaWYgc3RhcnQgPj0gMCBlbHNlIHt9CiAgICAgICAgICAgIGluX3RvayA9IHJlc3AudXNhZ2UuaW5wdXRfdG9rZW5zCiAgICAgICAgICAgIG91dF90b2sgPSByZXNwLnVzYWdlLm91dHB1dF90b2tlbnMKCiAgICAgICAgcHJvbXB0X3RleHQgPSAiICIuam9pbihwLmdldCgidGV4dCIsICIiKSBmb3IgcCBpbiBwYXJ0cyBpZiBwWyJ0eXBlIl0gPT0gImlucHV0X3RleHQiKQogICAgICAgIHJlYyA9IHsKICAgICAgICAgICAgInRzIjogdGltZS5zdHJmdGltZSgiJVktJW0tJWRUJUg6JU06JVMiKSwKICAgICAgICAgICAgIm1vZGVsIjogTU9ERUwsICJ0YXNrIjogdGFzaywgIm1vY2siOiBzZWxmLm1vY2ssCiAgICAgICAgICAgICJlZmZvcnQiOiBzZWxmLmVmZm9ydCwKICAgICAgICAgICAgInByb21wdF9wcmV2aWV3IjogcHJvbXB0X3RleHRbOjMwMF0sCiAgICAgICAgICAgICJtZWRpYSI6IFtwWyJ0eXBlIl0gZm9yIHAgaW4gcGFydHMgaWYgcFsidHlwZSJdICE9ICJpbnB1dF90ZXh0Il0sCiAgICAgICAgICAgICJpbnB1dF90b2tlbnMiOiBpbl90b2ssICJvdXRwdXRfdG9rZW5zIjogb3V0X3RvaywKICAgICAgICAgICAgImNvc3RfdXNkIjogcm91bmQoY29zdF91c2QoaW5fdG9rLCBvdXRfdG9rKSwgNiksCiAgICAgICAgICAgICJsYXRlbmN5X3MiOiByb3VuZCh0aW1lLnRpbWUoKSAtIHQwLCAyKSwKICAgICAgICAgICAgImF1ZGlvX3NlY29uZHMiOiBhdWRpb19zZWNvbmRzLAogICAgICAgICAgICAqKihtZXRhIG9yIHt9KSwKICAgICAgICB9CiAgICAgICAgc2VsZi5idWRnZXQucmVjb3JkKHJlYykKICAgICAgICByZXR1cm4gb3V0Cg==
+"""Muse Ember client with a hard budget guard and a token trace.
+
+Why a guard: the Meta spend-limit alert only emails you; it does not stop
+usage. Going over $10 disqualifies the entry. Every call goes through
+`Ember.call`, which refuses to send a request if the worst-case cost would
+push total spend past the cap.
+
+Every call is appended to traces/ember_trace.jsonl (prompt summary, token
+counts, cost). That file is the "prompt/token trace" the submission needs.
+"""
+from __future__ import annotations
+
+import base64
+import json
+import os
+import time
+from dataclasses import dataclass, field
+from pathlib import Path
+
+MODEL = os.environ.get("EMBER_MODEL", "muse-ember-1.0")
+BASE_URL = os.environ.get("EMBER_BASE_URL", "https://api.meta.ai/v1")
+
+# Published Muse Ember prices (USD per 1M tokens), standard context (<200K input).
+PRICE_IN = 0.10
+PRICE_OUT = 0.50
+# Requests over 200K input tokens are billed at a higher long-context rate that
+# isn't published on the model page, so we never send one.
+MAX_INPUT_TOKENS_PER_CALL = 190_000
+
+
+class BudgetExceeded(RuntimeError):
+    pass
+
+
+def cost_usd(input_tokens: int, output_tokens: int) -> float:
+    return input_tokens / 1e6 * PRICE_IN + output_tokens / 1e6 * PRICE_OUT
+
+
+@dataclass
+class Budget:
+    cap_usd: float
+    trace_path: Path
+    spent_usd: float = 0.0
+    input_tokens: int = 0
+    output_tokens: int = 0
+    calls: int = 0
+    # Learned ratio of real input tokens per second of audio. Starts
+    # conservative and is replaced after the first real audio call.
+    audio_tokens_per_sec: float = 50.0
+    _audio_calibrated: bool = field(default=False, repr=False)
+
+    @classmethod
+    def load(cls, cap_usd: float, trace_path: Path) -> "Budget":
+        """Rebuild running totals from an existing trace so restarts can't overspend."""
+        b = cls(cap_usd=cap_usd, trace_path=trace_path)
+        if trace_path.exists():
+            for line in trace_path.read_text().splitlines():
+                if not line.strip():
+                    continue
+                rec = json.loads(line)
+                if rec.get("mock"):
+                    continue
+                b.spent_usd += rec["cost_usd"]
+                b.input_tokens += rec["input_tokens"]
+                b.output_tokens += rec["output_tokens"]
+                b.calls += 1
+                if rec.get("audio_seconds"):
+                    b.audio_tokens_per_sec = max(
+                        1.0, rec["input_tokens"] / rec["audio_seconds"])
+                    b._audio_calibrated = True
+        return b
+
+    def check(self, est_input: int, max_output: int) -> None:
+        if est_input > MAX_INPUT_TOKENS_PER_CALL:
+            raise BudgetExceeded(
+                f"Request would use ~{est_input:,} input tokens; "
+                f"split it to stay under {MAX_INPUT_TOKENS_PER_CALL:,} (long-context pricing).")
+        worst = cost_usd(est_input, max_output)
+        if self.spent_usd + worst > self.cap_usd:
+            raise BudgetExceeded(
+                f"Stopping: spent ${self.spent_usd:.4f}, this call could cost up to "
+                f"${worst:.4f}, cap is ${self.cap_usd:.2f}.")
+
+    def record(self, rec: dict) -> None:
+        self.trace_path.parent.mkdir(parents=True, exist_ok=True)
+        with self.trace_path.open("a") as f:
+            f.write(json.dumps(rec) + "\n")
+        if rec.get("mock"):
+            return
+        self.spent_usd += rec["cost_usd"]
+        self.input_tokens += rec["input_tokens"]
+        self.output_tokens += rec["output_tokens"]
+        self.calls += 1
+        if rec.get("audio_seconds") and not self._audio_calibrated:
+            self.audio_tokens_per_sec = max(1.0, rec["input_tokens"] / rec["audio_seconds"])
+            self._audio_calibrated = True
+
+
+class Ember:
+    """Thin wrapper over the Responses API (OpenAI-compatible) for Muse Ember."""
+
+    def __init__(self, budget: Budget, mock: bool = False, effort: str = "low"):
+        self.budget = budget
+        self.mock = mock
+        # Muse Ember defaults to "max" reasoning effort. Reasoning tokens are
+        # billed as output, so extraction runs at "low" unless told otherwise.
+        self.effort = effort
+        self._client = None
+        if not mock:
+            from openai import OpenAI
+            key = os.environ.get("MODEL_API_KEY")
+            if not key:
+                raise SystemExit("Set MODEL_API_KEY (from dev.meta.ai) or use --mock.")
+            self._client = OpenAI(base_url=BASE_URL, api_key=key)
+
+    # -- content helpers -------------------------------------------------
+    @staticmethod
+    def text_part(text: str) -> dict:
+        return {"type": "input_text", "text": text}
+
+    @staticmethod
+    def audio_part(path: Path) -> dict:
+        fmt = "mp3" if path.suffix.lower() == ".mp3" else "wav"
+        data = base64.b64encode(path.read_bytes()).decode()
+        return {"type": "input_audio", "input_audio": {"data": data, "format": fmt}}
+
+    def file_part(self, path: Path) -> dict:
+        """Upload a PDF or MP4 through the Files API and reference it by id."""
+        if self.mock:
+            return {"type": "input_file", "file_id": f"mock-{path.name}"}
+        with path.open("rb") as fh:
+            up = self._client.files.create(file=fh, purpose="user_data")
+        return {"type": "input_file", "file_id": up.id}
+
+    # -- main call -------------------------------------------------------
+    def call(self, *, task: str, parts: list[dict], schema: dict | None,
+             est_input_tokens: int, max_output_tokens: int = 6000,
+             audio_seconds: float | None = None, meta: dict | None = None,
+             mock_response: dict | None = None) -> dict:
+        self.budget.check(est_input_tokens, max_output_tokens)
+        t0 = time.time()
+
+        if self.mock:
+            out = mock_response if mock_response is not None else {}
+            in_tok, out_tok = est_input_tokens, len(json.dumps(out)) // 4
+        else:
+            kwargs = dict(
+                model=MODEL,
+                input=[{"role": "user", "content": parts}],
+                max_output_tokens=max_output_tokens,
+                reasoning={"effort": self.effort},
+            )
+            if schema is not None:
+                kwargs["text"] = {"format": {
+                    "type": "json_schema", "name": task, "schema": schema, "strict": True}}
+            resp = self._client.responses.create(**kwargs)
+            raw = resp.output_text or "{}"
+            try:
+                out = json.loads(raw)
+            except json.JSONDecodeError:
+                # Salvage the outermost JSON object if the model wrapped it in prose.
+                start, end = raw.find("{"), raw.rfind("}")
+                out = json.loads(raw[start:end + 1]) if start >= 0 else {}
+            in_tok = resp.usage.input_tokens
+            out_tok = resp.usage.output_tokens
+
+        prompt_text = " ".join(p.get("text", "") for p in parts if p["type"] == "input_text")
+        rec = {
+            "ts": time.strftime("%Y-%m-%dT%H:%M:%S"),
+            "model": MODEL, "task": task, "mock": self.mock,
+            "effort": self.effort,
+            "prompt_preview": prompt_text[:300],
+            "media": [p["type"] for p in parts if p["type"] != "input_text"],
+            "input_tokens": in_tok, "output_tokens": out_tok,
+            "cost_usd": round(cost_usd(in_tok, out_tok), 6),
+            "latency_s": round(time.time() - t0, 2),
+            "audio_seconds": audio_seconds,
+            **(meta or {}),
+        }
+        self.budget.record(rec)
+        return out

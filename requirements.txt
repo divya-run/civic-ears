@@ -1,1 +1,3 @@
-b3BlbmFpPj0xLjQwCnB5eWFtbAp5dC1kbHAK
+openai>=1.40
+pyyaml
+yt-dlp

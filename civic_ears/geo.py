@@ -1,1 +1,81 @@
-IiIiUGxhY2UgZXZlbnRzIG9uIHRoZSBtYXAuIFVTIENlbnN1cyBnZW9jb2RlciBmaXJzdCAoZnJlZSwgbm8ga2V5KSwgdGhlbgpPcGVuU3RyZWV0TWFwIE5vbWluYXRpbSBmb3IgaW50ZXJzZWN0aW9ucyBhbmQgbGFuZG1hcmtzLCB0aGVuIG1hbnVhbCBoaW50cwpmcm9tIHRoZSBtYW5pZmVzdCwgdGhlbiB0aGUgY2l0eSBjZW50cmUgKGZsYWdnZWQgYXBwcm94aW1hdGUpLiIiIgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQganNvbgppbXBvcnQgbWF0aAppbXBvcnQgdGltZQppbXBvcnQgdXJsbGliLnBhcnNlCmltcG9ydCB1cmxsaWIucmVxdWVzdApmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCkNBQ0hFID0gUGF0aCgiLmdlb2NhY2hlLmpzb24iKQpVQSA9ICJjaXZpYy1lYXJzLWhhY2thdGhvbi8wLjEgKGdpdGh1Yi5jb20vZ3ByYXZpL2NpdmljLWVhcnMpIgoKCmRlZiBfZ2V0KHVybDogc3RyKSAtPiBkaWN0IHwgbGlzdCB8IE5vbmU6CiAgICB0cnk6CiAgICAgICAgcmVxID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdCh1cmwsIGhlYWRlcnM9eyJVc2VyLUFnZW50IjogVUF9KQogICAgICAgIHdpdGggdXJsbGliLnJlcXVlc3QudXJsb3BlbihyZXEsIHRpbWVvdXQ9MTUpIGFzIHI6CiAgICAgICAgICAgIHJldHVybiBqc29uLmxvYWRzKHIucmVhZCgpKQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICByZXR1cm4gTm9uZQoKCmRlZiBfY2Vuc3VzKHE6IHN0cik6CiAgICB1cmwgPSAoImh0dHBzOi8vZ2VvY29kaW5nLmdlby5jZW5zdXMuZ292L2dlb2NvZGVyL2xvY2F0aW9ucy9vbmVsaW5lYWRkcmVzcz8iICsKICAgICAgICAgICB1cmxsaWIucGFyc2UudXJsZW5jb2RlKHsiYWRkcmVzcyI6IHEsICJiZW5jaG1hcmsiOiAiUHVibGljX0FSX0N1cnJlbnQiLCAiZm9ybWF0IjogImpzb24ifSkpCiAgICBkID0gX2dldCh1cmwpCiAgICB0cnk6CiAgICAgICAgbSA9IGRbInJlc3VsdCJdWyJhZGRyZXNzTWF0Y2hlcyJdWzBdWyJjb29yZGluYXRlcyJdCiAgICAgICAgcmV0dXJuIG1bInkiXSwgbVsieCJdCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIHJldHVybiBOb25lCgoKZGVmIF9ub21pbmF0aW0ocTogc3RyKToKICAgIHRpbWUuc2xlZXAoMS4xKSAgIyBOb21pbmF0aW0gdXNhZ2UgcG9saWN5OiBtYXggMSByZXF1ZXN0L3NlY29uZAogICAgZCA9IF9nZXQoImh0dHBzOi8vbm9taW5hdGltLm9wZW5zdHJlZXRtYXAub3JnL3NlYXJjaD8iICsKICAgICAgICAgICAgIHVybGxpYi5wYXJzZS51cmxlbmNvZGUoeyJxIjogcSwgImZvcm1hdCI6ICJqc29uIiwgImxpbWl0IjogMSwgImNvdW50cnljb2RlcyI6ICJ1cyJ9KSkKICAgIGlmIGQ6CiAgICAgICAgcmV0dXJuIGZsb2F0KGRbMF1bImxhdCJdKSwgZmxvYXQoZFswXVsibG9uIl0pCiAgICByZXR1cm4gTm9uZQoKCmRlZiBnZW9jb2RlKHE6IHN0ciwgb2ZmbGluZTogYm9vbCA9IEZhbHNlKToKICAgIGNhY2hlID0ganNvbi5sb2FkcyhDQUNIRS5yZWFkX3RleHQoKSkgaWYgQ0FDSEUuZXhpc3RzKCkgZWxzZSB7fQogICAgaWYgcSBpbiBjYWNoZToKICAgICAgICByZXR1cm4gdHVwbGUoY2FjaGVbcV0pIGlmIGNhY2hlW3FdIGVsc2UgTm9uZQogICAgaWYgb2ZmbGluZToKICAgICAgICByZXR1cm4gTm9uZQogICAgaGl0ID0gX2NlbnN1cyhxKSBvciBfbm9taW5hdGltKHEpCiAgICBjYWNoZVtxXSA9IGxpc3QoaGl0KSBpZiBoaXQgZWxzZSBOb25lCiAgICBDQUNIRS53cml0ZV90ZXh0KGpzb24uZHVtcHMoY2FjaGUsIGluZGVudD0xKSkKICAgIHJldHVybiBoaXQKCgpkZWYgcGxhY2VfZXZlbnRzKGV2ZW50czogbGlzdFtkaWN0XSwgbWVldGluZ3M6IGRpY3QsIG9mZmxpbmU6IGJvb2wgPSBGYWxzZSkgLT4gTm9uZToKICAgIGZvciBlIGluIGV2ZW50czoKICAgICAgICBtID0gbWVldGluZ3MuZ2V0KGVbIm1lZXRpbmdfaWQiXSwge30pCiAgICAgICAgaGludHMgPSBtLmdldCgiZ2VvX2hpbnRzIiwge30pCiAgICAgICAgd2hlcmUgPSBlLmdldCgicGFyY2VsX29yX2FkZHJlc3MiKSBvciBlLmdldCgibG9jYXRpb25fdGV4dCIpCiAgICAgICAgaGl0LCBhcHByb3ggPSBOb25lLCBGYWxzZQogICAgICAgIGlmIHdoZXJlOgogICAgICAgICAgICBmb3Iga2V5LCBsbCBpbiBoaW50cy5pdGVtcygpOgogICAgICAgICAgICAgICAgaWYga2V5Lmxvd2VyKCkgaW4gd2hlcmUubG93ZXIoKToKICAgICAgICAgICAgICAgICAgICBoaXQgPSB0dXBsZShsbCkKICAgICAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICBpZiBub3QgaGl0OgogICAgICAgICAgICAgICAgaGl0ID0gZ2VvY29kZShmInt3aGVyZX0sIHtlWydjaXR5J119Iiwgb2ZmbGluZSkKICAgICAgICBpZiBub3QgaGl0IGFuZCBtLmdldCgiY2VudGVyIik6CiAgICAgICAgICAgIGhpdCwgYXBwcm94ID0gdHVwbGUobVsiY2VudGVyIl0pLCBUcnVlCiAgICAgICAgZVsibGF0Il0sIGVbImxvbiJdID0gKGhpdCBpZiBoaXQgZWxzZSAoTm9uZSwgTm9uZSkpCiAgICAgICAgZVsiYXBwcm94X2xvY2F0aW9uIl0gPSBhcHByb3ggb3Igbm90IHdoZXJlCgoKZGVmIG1pbGVzKGE6IHR1cGxlLCBiOiB0dXBsZSkgLT4gZmxvYXQ6CiAgICByID0gMzk1OC44CiAgICBsYTEsIGxvMSwgbGEyLCBsbzIgPSBtYXAobWF0aC5yYWRpYW5zLCAoKmEsICpiKSkKICAgIGggPSBtYXRoLnNpbigobGEyIC0gbGExKSAvIDIpICoqIDIgKyBtYXRoLmNvcyhsYTEpICogbWF0aC5jb3MobGEyKSAqIG1hdGguc2luKChsbzIgLSBsbzEpIC8gMikgKiogMgogICAgcmV0dXJuIDIgKiByICogbWF0aC5hc2luKG1hdGguc3FydChoKSkK
+"""Place events on the map. US Census geocoder first (free, no key), then
+OpenStreetMap Nominatim for intersections and landmarks, then manual hints
+from the manifest, then the city centre (flagged approximate)."""
+from __future__ import annotations
+
+import json
+import math
+import time
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+CACHE = Path(".geocache.json")
+UA = "civic-ears-hackathon/0.1 (github.com/gpravi/civic-ears)"
+
+
+def _get(url: str) -> dict | list | None:
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            return json.loads(r.read())
+    except Exception:
+        return None
+
+
+def _census(q: str):
+    url = ("https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?" +
+           urllib.parse.urlencode({"address": q, "benchmark": "Public_AR_Current", "format": "json"}))
+    d = _get(url)
+    try:
+        m = d["result"]["addressMatches"][0]["coordinates"]
+        return m["y"], m["x"]
+    except Exception:
+        return None
+
+
+def _nominatim(q: str):
+    time.sleep(1.1)  # Nominatim usage policy: max 1 request/second
+    d = _get("https://nominatim.openstreetmap.org/search?" +
+             urllib.parse.urlencode({"q": q, "format": "json", "limit": 1, "countrycodes": "us"}))
+    if d:
+        return float(d[0]["lat"]), float(d[0]["lon"])
+    return None
+
+
+def geocode(q: str, offline: bool = False):
+    cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
+    if q in cache:
+        return tuple(cache[q]) if cache[q] else None
+    if offline:
+        return None
+    hit = _census(q) or _nominatim(q)
+    cache[q] = list(hit) if hit else None
+    CACHE.write_text(json.dumps(cache, indent=1))
+    return hit
+
+
+def place_events(events: list[dict], meetings: dict, offline: bool = False) -> None:
+    for e in events:
+        m = meetings.get(e["meeting_id"], {})
+        hints = m.get("geo_hints", {})
+        where = e.get("parcel_or_address") or e.get("location_text")
+        hit, approx = None, False
+        if where:
+            for key, ll in hints.items():
+                if key.lower() in where.lower():
+                    hit = tuple(ll)
+                    break
+            if not hit:
+                hit = geocode(f"{where}, {e['city']}", offline)
+        if not hit and m.get("center"):
+            hit, approx = tuple(m["center"]), True
+        e["lat"], e["lon"] = (hit if hit else (None, None))
+        e["approx_location"] = approx or not where
+
+
+def miles(a: tuple, b: tuple) -> float:
+    r = 3958.8
+    la1, lo1, la2, lo2 = map(math.radians, (*a, *b))
+    h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
+    return 2 * r * math.asin(math.sqrt(h))
