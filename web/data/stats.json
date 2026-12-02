@@ -2,6 +2,8 @@
   "meetings": 1,
   "events": 5,
   "audio_hours_this_run": 1.83,
+  "audio_seconds": 6601,
+  "audio_tokens_per_sec": 12.66,
   "ember_calls": 4,
   "input_tokens": 83558,
   "output_tokens": 4012,

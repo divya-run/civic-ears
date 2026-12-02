@@ -152,6 +152,7 @@ ol.flow b{display:block}
       <div class="note" style="margin-top:10px">Hours your cap covers</div>
       <div class="big" id="covers">–</div>
       <p class="note" id="citiesNote"></p>
+      <p class="note" id="measuredNote"></p>
     </div>
   </div>
   <h2 style="margin-top:32px">What Ember returns for each item</h2>
@@ -375,7 +376,24 @@ function calc(){
 }
 [hrs,tps,cap].forEach(i=>i.oninput=calc);
 
-route();loadPipeline();
+/* Show measured numbers from the real run when stats.json exists. */
+async function loadStats(){
+  try{
+    const r=await fetch('data/stats.json');if(!r.ok)return;
+    const s=await r.json();
+    if(s.audio_tokens_per_sec){tps.value=s.audio_tokens_per_sec;
+      document.querySelector('label[for="tps"]').textContent='Audio tokens per second (measured)';}
+    if(s.audio_seconds){
+      document.getElementById('measuredNote').textContent=
+        `Measured on the San Jose Nov 17 meeting: ${Number(s.audio_seconds).toLocaleString()} seconds of audio, `+
+        `${Number(s.input_tokens).toLocaleString()} input tokens, ${s.ember_calls} Ember calls, `+
+        `$${Number(s.spent_usd).toFixed(4)} total.`;
+    }
+    calc();
+  }catch(_){}
+}
+
+route();loadPipeline();loadStats();
 }
 </script>
 </body>
