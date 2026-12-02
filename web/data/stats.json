@@ -4,10 +4,10 @@
   "audio_hours_this_run": 1.83,
   "audio_seconds": 6601,
   "audio_tokens_per_sec": 12.66,
-  "ember_calls": 4,
-  "input_tokens": 83558,
-  "output_tokens": 4012,
-  "spent_usd": 0.010362,
-  "cost_per_meeting_hour": 0.0057,
+  "ember_calls": 5,
+  "input_tokens": 83759,
+  "output_tokens": 4390,
+  "spent_usd": 0.010571,
+  "cost_per_meeting_hour": 0.0058,
   "mock": false
 }
