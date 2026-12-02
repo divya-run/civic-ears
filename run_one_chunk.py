@@ -47,6 +47,8 @@ def main() -> None:
     p.add_argument("--body", default="City Council")
     p.add_argument("--date", default="2026-11-17")
     p.add_argument("--meeting-id", default="sanjose-council-2026-11-17")
+    p.add_argument("--video-url", default="https://www.youtube.com/watch?v=_0PJCKH23k8",
+                   help="Source video URL recorded on each extracted event.")
     p.add_argument("--budget", type=float, default=float(os.environ.get("BUDGET_STOP_USD", "8.00")))
     a = p.parse_args()
 
@@ -84,8 +86,7 @@ def main() -> None:
     events = out.get("events", [])
     for e in events:
         e.update(meeting_id=a.meeting_id, city=a.city, body=a.body,
-                 date=a.date, source="audio",
-                 video_url="https://www.youtube.com/watch?v=_0PJCKH23k8")
+                 date=a.date, source="audio", video_url=a.video_url)
 
     out_path = ROOT / a.out
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,6 +1,13 @@
 # Festus, MO replay: the meetings where the data center was visible months
 # before the Mar 30, 2026 vote. Recordings/agendas: festusmo.gov (Agenda Center)
 # and the city's video channel. PDFs work too: set `pdf: media/<file>.pdf`.
+# VERIFIED Dec 2, 2026: the city's YouTube channel is @cityoffestus2200 and its
+# last council-meeting upload is May 27, 2025; there is NO YouTube video of the
+# Oct 27, Nov 10 or Nov 24, 2025 meetings on that channel. Three "probable"
+# URLs found by search were other cities and must NOT be used:
+#   OrDB9P_X4A0 = City of Shafter, CA; hdp5dHeDlOs = City of Eldora, IA;
+#   kwXrIebGAaQ = City of Center Point, 11/24/26 (not 2025, not Festus).
+# The Festus replay therefore stays on news-report seed data, as labelled.
 meetings:
   - {id: festus-council-2025-10-27, city: Festus, body: City Council, date: "2025-10-27", video_url: TODO, center: [38.2206, -90.3960], geo_hints: {"Hwy. CC": [38.2390, -90.4140], "Old England": [38.2390, -90.4140], "67": [38.2390, -90.4140]}}
   - {id: festus-council-2025-11-10, city: Festus, body: City Council, date: "2025-11-10", video_url: TODO, center: [38.2206, -90.3960], geo_hints: {"Hwy. CC": [38.2390, -90.4140], "Old England": [38.2390, -90.4140], "67": [38.2390, -90.4140]}}

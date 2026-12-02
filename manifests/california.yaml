@@ -36,7 +36,7 @@ meetings:
     city: Fairfield
     body: City Council
     date: "2026-11-10"            # 45-day data center moratorium adopted
-    video_url: TODO
+    video_url: https://www.youtube.com/watch?v=DNJIoS35az0  # verified Dec 2, 2026: City of Fairfield (@FFCATV), "Fairfield City Council Meeting November 10, 2026"
     center: [38.2494, -122.0400]
     geo_hints:
       "Vanden": [38.3010, -121.9620]
