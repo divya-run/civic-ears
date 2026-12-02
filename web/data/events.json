@@ -1,0 +1,182 @@
+[
+  {
+    "clip_end_sec": 1510,
+    "clip_start_sec": 1440,
+    "impact": 3,
+    "impact_reason": "Adds a data center pause ordinance to the agenda for later debate, which could affect large energy projects citywide.",
+    "key_quote": "I'll entertain a motion to approve.",
+    "location_text": null,
+    "next_step": {
+      "date": null,
+      "what": "Items 2.20 and 8.1 will be taken up during the normal course of the agenda."
+    },
+    "parcel_or_address": null,
+    "plain_summary": "The Council voted to add two new items to this meeting's agenda. They will be discussed later in the regular order of business.",
+    "public_comment": {
+      "mostly": "none",
+      "speakers": null
+    },
+    "speaker": "Mayor",
+    "stage": "approved",
+    "title": "Adding Items 2.20 and 8.1 to the Agenda",
+    "topic": "data_center",
+    "vote": {
+      "abstain": null,
+      "no": null,
+      "result": "passed unanimously",
+      "yes": null
+    },
+    "meeting_id": "sanjose-council-2026-11-17",
+    "city": "San Jose",
+    "body": "City Council",
+    "date": "2026-11-17",
+    "source": "audio",
+    "video_url": "https://www.youtube.com/watch?v=_0PJCKH23k8",
+    "lat": 37.3382,
+    "lon": -121.8863,
+    "approx_location": true
+  },
+  {
+    "clip_end_sec": 1580,
+    "clip_start_sec": 1540,
+    "impact": 1,
+    "impact_reason": "Routine approval of bundled non-controversial items with no public comment.",
+    "key_quote": "Motion passes unanimously with Cohen absent.",
+    "location_text": null,
+    "next_step": {
+      "date": null,
+      "what": "No further action mentioned."
+    },
+    "parcel_or_address": null,
+    "plain_summary": "The Council approved the consent calendar in one vote. No items were pulled for separate discussion.",
+    "public_comment": {
+      "mostly": "none",
+      "speakers": 0
+    },
+    "speaker": "Mayor",
+    "stage": "approved",
+    "title": "Consent Calendar Approval",
+    "topic": "other",
+    "vote": {
+      "abstain": null,
+      "no": null,
+      "result": "passed unanimously with Cohen absent",
+      "yes": null
+    },
+    "meeting_id": "sanjose-council-2026-11-17",
+    "city": "San Jose",
+    "body": "City Council",
+    "date": "2026-11-17",
+    "source": "audio",
+    "video_url": "https://www.youtube.com/watch?v=_0PJCKH23k8",
+    "lat": 37.3382,
+    "lon": -121.8863,
+    "approx_location": true
+  },
+  {
+    "clip_end_sec": 1620,
+    "clip_start_sec": 1580,
+    "impact": 1,
+    "impact_reason": "Routine land use consent approval with no discussion or public comment.",
+    "key_quote": "Motion passes unanimously.",
+    "location_text": null,
+    "next_step": {
+      "date": null,
+      "what": "No further action mentioned."
+    },
+    "parcel_or_address": null,
+    "plain_summary": "The Council approved Land Use Consent Item 10.1.A in one vote. No separate discussion took place.",
+    "public_comment": {
+      "mostly": "none",
+      "speakers": 0
+    },
+    "speaker": "Mayor",
+    "stage": "approved",
+    "title": "Land Use Consent Item 10.1.A",
+    "topic": "zoning_land_use",
+    "vote": {
+      "abstain": null,
+      "no": null,
+      "result": "passed unanimously",
+      "yes": null
+    },
+    "meeting_id": "sanjose-council-2026-11-17",
+    "city": "San Jose",
+    "body": "City Council",
+    "date": "2026-11-17",
+    "source": "audio",
+    "video_url": "https://www.youtube.com/watch?v=_0PJCKH23k8",
+    "lat": 37.3382,
+    "lon": -121.8863,
+    "approx_location": true
+  },
+  {
+    "clip_end_sec": 1980,
+    "clip_start_sec": 1620,
+    "impact": 2,
+    "impact_reason": "Encourages residents to keep storm drains clear to reduce flooding during a strong El Nino season.",
+    "key_quote": "Residents can also play a role in keeping our storm drains clear.",
+    "location_text": null,
+    "next_step": {
+      "date": null,
+      "what": "Residents can sign up to adopt a storm drain at sjenvironment.org/adoptastormdrain."
+    },
+    "parcel_or_address": null,
+    "plain_summary": "The City Manager reported on National Stormwater Day and keeping storm drains clear. Residents are encouraged to adopt a storm drain to help prevent flooding this rainy season.",
+    "public_comment": {
+      "mostly": "none",
+      "speakers": null
+    },
+    "speaker": "City Manager",
+    "stage": "discussed",
+    "title": "Report of the City Manager - National Stormwater Day and Adopt a Storm Drain",
+    "topic": "environment",
+    "vote": null,
+    "meeting_id": "sanjose-council-2026-11-17",
+    "city": "San Jose",
+    "body": "City Council",
+    "date": "2026-11-17",
+    "source": "audio",
+    "video_url": "https://www.youtube.com/watch?v=_0PJCKH23k8",
+    "lat": 37.3382,
+    "lon": -121.8863,
+    "approx_location": true
+  },
+  {
+    "clip_end_sec": 6253,
+    "clip_start_sec": 1925,
+    "impact": 5,
+    "impact_reason": "Pauses new data center and large energy-use approvals citywide and creates an urgency ordinance, affecting major developments and energy use.",
+    "key_quote": "we are calling loudly and clearly for you to put a moratorium on data centers",
+    "location_text": null,
+    "next_step": {
+      "what": "Council to take up uniform standards for data centers and large energy-use projects and consider the urgency ordinance",
+      "date": "2026-12-08"
+    },
+    "parcel_or_address": null,
+    "plain_summary": "The Council discussed pausing approvals for new data centers and large energy-use projects until December 8, then voted unanimously to move forward with strong standards for new data centers, with an urgency ordinance so any new standards would take effect immediately.",
+    "public_comment": {
+      "speakers": 48,
+      "mostly": "support"
+    },
+    "speaker": null,
+    "stage": "approved",
+    "title": "Item 8.1: Pause on Data Center Approvals and Urgency Ordinance",
+    "topic": "data_center",
+    "vote": {
+      "yes": null,
+      "no": null,
+      "abstain": null,
+      "result": "passed unanimously"
+    },
+    "meeting_id": "sanjose-council-2026-11-17",
+    "city": "San Jose",
+    "body": "City Council",
+    "date": "2026-11-17",
+    "source": "audio",
+    "video_url": "https://www.youtube.com/watch?v=_0PJCKH23k8",
+    "lat": 37.3382,
+    "lon": -121.8863,
+    "approx_location": true
+  }
+]

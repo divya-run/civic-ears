@@ -1,0 +1,36 @@
+[
+  {
+    "clip_end_sec": 6253,
+    "clip_start_sec": 5400,
+    "impact": 5,
+    "impact_reason": "Citywide rule for large data centers that sets environmental, labor, and community benefit standards for major energy-using developments.",
+    "key_quote": "I will move approval of this item.",
+    "location_text": null,
+    "next_step": {
+      "date": "2026-12-08",
+      "what": "Discussion and adoption of data center standards via urgency ordinance"
+    },
+    "parcel_or_address": null,
+    "plain_summary": "The Council voted unanimously to move forward with strong standards for new data centers in San Jose. The standards are meant to protect water, air, and neighborhoods, and to make sure residents share in the economic benefits.",
+    "public_comment": {
+      "mostly": "none",
+      "speakers": null
+    },
+    "speaker": "Councilmember Cohen",
+    "stage": "approved",
+    "title": "Data center standards - urgency ordinance and memorandum approval",
+    "topic": "data_center",
+    "vote": {
+      "abstain": null,
+      "no": null,
+      "result": "passed unanimously",
+      "yes": null
+    },
+    "meeting_id": "sanjose-council-2026-11-17",
+    "city": "San Jose",
+    "body": "City Council",
+    "date": "2026-11-17",
+    "source": "audio",
+    "video_url": "https://www.youtube.com/watch?v=_0PJCKH23k8"
+  }
+]

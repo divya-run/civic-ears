@@ -1,0 +1,31 @@
+[
+  {
+    "clip_end_sec": 5900,
+    "clip_start_sec": 3600,
+    "impact": 5,
+    "impact_reason": "A pause would delay approval of large, energy- and water-intensive data centers citywide while San Jose sets stricter standards that could affect electricity costs, water use, noise and air quality for many residents.",
+    "key_quote": "we are calling loudly and clearly for you to put a moratorium on data centers",
+    "location_text": null,
+    "next_step": {
+      "date": null,
+      "what": "Staff standards go to the Planning Commission and then back to Council; the proposed pause would run 45 days and push decisions into the new year."
+    },
+    "parcel_or_address": null,
+    "plain_summary": "The Council is considering a temporary pause on approving new large data centers while it writes stricter rules for energy, water, noise and other impacts. Many speakers asked for the pause to last longer and for stronger protections before any new projects are approved.",
+    "public_comment": {
+      "mostly": "support",
+      "speakers": 23
+    },
+    "speaker": "Linda Hutchins Knowles",
+    "stage": "discussed",
+    "title": "Pause on data center approvals while new standards are developed",
+    "topic": "data_center",
+    "vote": null,
+    "meeting_id": "sanjose-council-2026-11-17",
+    "city": "San Jose",
+    "body": "City Council",
+    "date": "2026-11-17",
+    "source": "audio",
+    "video_url": "https://www.youtube.com/watch?v=_0PJCKH23k8"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "meetings": 1,
+  "events": 5,
+  "audio_hours_this_run": 1.83,
+  "ember_calls": 4,
+  "input_tokens": 83558,
+  "output_tokens": 4012,
+  "spent_usd": 0.010362,
+  "cost_per_meeting_hour": 0.0057,
+  "mock": false
+}

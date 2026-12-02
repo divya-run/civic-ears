@@ -1,0 +1,31 @@
+[
+  {
+    "clip_end_sec": 3500,
+    "clip_start_sec": 1925,
+    "impact": 5,
+    "impact_reason": "Pauses new data center and large energy-use approvals citywide and creates an urgency ordinance, affecting major developments and energy use.",
+    "key_quote": "We support wholeheartedly a moratorium until that can",
+    "location_text": null,
+    "next_step": {
+      "date": "2026-12-08",
+      "what": "Council to take up uniform standards for data centers and large energy-use projects and consider the urgency ordinance"
+    },
+    "parcel_or_address": null,
+    "plain_summary": "The Council discussed pausing approvals for new data centers and large energy-use projects until December 8. It also discussed an urgency ordinance so any new standards would take effect immediately instead of later.",
+    "public_comment": {
+      "mostly": "support",
+      "speakers": 25
+    },
+    "speaker": null,
+    "stage": "public_hearing",
+    "title": "Item 8.1: Pause on Data Center Approvals and Urgency Ordinance",
+    "topic": "data_center",
+    "vote": null,
+    "meeting_id": "sanjose-council-2026-11-17",
+    "city": "San Jose",
+    "body": "City Council",
+    "date": "2026-11-17",
+    "source": "audio",
+    "video_url": "https://www.youtube.com/watch?v=_0PJCKH23k8"
+  }
+]
