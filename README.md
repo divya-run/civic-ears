@@ -23,6 +23,13 @@ The Meta spend-limit alert **only emails you; it doesn't stop usage**, and going
 - runs extraction at reasoning effort `low` (Ember defaults to `max`, and reasoning tokens bill as output);
 - measures the real audio tokens-per-second on the first call and uses that for every later estimate.
 
+## Measured results (real Ember runs, Dec 1-2, 2026)
+
+- San Jose City Council, Nov 17, 2026, full meeting (6,601 seconds of audio, 4 calls): 5 events merged, including Item 8.1, the data center approval pause, impact 5, passed unanimously, next step Dec 8, 2026, 1:30 p.m. vote on standards and the urgency ordinance.
+- Alert pass (1 call, effort minimal): 1 alert written for Item 8.1, neutral email with a bracketed blank for the resident's own view.
+- Totals: 5 calls, 83,759 input tokens, 4,390 output tokens, $0.0106 spent, 12.66 audio tokens per second measured. A full 110-minute meeting costs about $0.01 against the $8 code cap.
+- Fairfield Nov 10, 2026: YouTube blocked the audio download on every client ("sign in to confirm you're not a bot"), so no Fairfield events were extracted. Festus: the city's YouTube channel has no council meetings after May 27, 2025, so the Festus replay stays on hand-written seed items from news reports, as labelled in the demo.
+
 ## Run it
 
 ```bash
@@ -61,8 +68,14 @@ civic_ears/extract.py   chunking + extraction schema + prompt
 civic_ears/geo.py       geocoding + distance
 civic_ears/alerts.py    ranking + alert/email writer
 civic_ears/cli.py       fetch / run / alerts / report
+run_one_chunk.py        one 30-min chunk through Ember (Actions entry point)
+run_alerts.py           alert-writing pass over merged events
+merge_events.py         merge chunk outputs into web/data/events.json
+merge_expansion.py      merge expansion outputs, recompute stats
 manifests/              Festus replay + live California meetings
 web/index.html          demo: Festus replay, live California alerts, cost model
+demo/civic-ears-demo.mp4  3-minute demo video (180 s, 1280x720)
+screenshots/           real renders of the demo at 390px and 1280px
 traces/                 ember_trace.jsonl (every call), USAGE.md
 ```
 
