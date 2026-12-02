@@ -39,6 +39,10 @@ def main() -> None:
     p.add_argument("--start", type=int, required=True, help="Chunk start offset in seconds.")
     p.add_argument("--precut", action="store_true",
                    help="Audio is already the 1800-second chunk starting at --start; use it as-is.")
+    p.add_argument("--seconds", type=float, default=CHUNK_SEC,
+                   help="Chunk length in seconds (default 1800; use the real length for a short last chunk).")
+    p.add_argument("--out", default="outputs/one_chunk_events.json",
+                   help="Where to write the extracted events JSON.")
     p.add_argument("--city", default="San Jose")
     p.add_argument("--body", default="City Council")
     p.add_argument("--date", default="2026-11-17")
@@ -53,13 +57,15 @@ def main() -> None:
     budget = Budget.load(a.budget, ROOT / "traces" / "ember_trace.jsonl")
     ember = Ember(budget, mock=False, effort="low")
 
+    chunk_sec = a.seconds
+    est_input = int(chunk_sec * 50 + 800)
     with tempfile.TemporaryDirectory() as td:
         chunk = Path(td) / "chunk.mp3"
         if a.precut:
             chunk.write_bytes(src.read_bytes())
         else:
             subprocess.run(
-                ["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a.start), "-t", str(CHUNK_SEC),
+                ["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a.start), "-t", str(chunk_sec),
                  "-i", str(src), "-ac", "1", "-ar", "16000", "-b:a", "32k", str(chunk)],
                 check=True,
             )
@@ -69,9 +75,9 @@ def main() -> None:
             task="extract_events",
             parts=[ember.text_part(prompt), ember.audio_part(chunk)],
             schema=EVENT_SCHEMA,
-            est_input_tokens=EST_INPUT_TOKENS,
+            est_input_tokens=est_input,
             max_output_tokens=MAX_OUTPUT_TOKENS,
-            audio_seconds=float(CHUNK_SEC),
+            audio_seconds=float(chunk_sec),
             meta={"meeting_id": a.meeting_id, "chunk_offset": a.start},
         )
 
@@ -81,9 +87,9 @@ def main() -> None:
                  date=a.date, source="audio",
                  video_url="https://www.youtube.com/watch?v=_0PJCKH23k8")
 
-    out_dir = ROOT / "outputs"
-    out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "one_chunk_events.json").write_text(json.dumps(events, indent=2))
+    out_path = ROOT / a.out
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(json.dumps(events, indent=2))
 
     in_tok = budget.input_tokens
     out_tok = budget.output_tokens
@@ -92,9 +98,9 @@ def main() -> None:
     print(f"input_tokens: {in_tok}")
     print(f"output_tokens: {out_tok}")
     print(f"cost_usd: {cost:.6f}")
-    print(f"measured_audio_tokens_per_sec: {in_tok / CHUNK_SEC:.2f}")
+    print(f"measured_audio_tokens_per_sec: {in_tok / chunk_sec:.2f}")
     print(f"spent_usd_total: {budget.spent_usd:.6f}")
-    print("wrote outputs/one_chunk_events.json")
+    print(f"wrote {a.out}")
 
 
 if __name__ == "__main__":
