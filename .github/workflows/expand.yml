@@ -1,0 +1,110 @@
+name: Expansion - Fairfield + alerts
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/expand.yml
+permissions:
+  contents: write
+jobs:
+  expand:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg and dependencies
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python -m pip install -q -r requirements.txt
+      - name: Download Fairfield audio from YouTube
+        id: download
+        run: |
+          URL="https://www.youtube.com/watch?v=DNJIoS35az0"
+          ok=0
+          for client in "" "android" "ios" "tv_embedded"; do
+            args=()
+            [ -n "$client" ] && args+=(--extractor-args "youtube:player_client=$client")
+            echo "--- yt-dlp attempt with client '${client:-default}'"
+            if yt-dlp -x --audio-format mp3 --audio-quality 9 --no-playlist \
+                --retries 2 "${args[@]}" \
+                -o "media/fairfield-council-2026-11-10.%(ext)s" "$URL"; then
+              ok=1; break
+            fi
+          done
+          echo "downloaded=$ok" >> "$GITHUB_OUTPUT"
+          if [ "$ok" = "1" ]; then
+            ls -lh media/fairfield-council-2026-11-10.mp3
+            ffprobe -v error -show_entries format=duration -of csv=p=0 \
+              media/fairfield-council-2026-11-10.mp3
+          else
+            echo "YouTube download failed with every client; extraction will be skipped."
+          fi
+      - name: Extract Fairfield chunks with Ember
+        if: steps.download.outputs.downloaded == '1'
+        timeout-minutes: 40
+        env:
+          MODEL_API_KEY: ${{ secrets.MODEL_API_KEY }}
+          BUDGET_STOP_USD: "8.00"
+        run: |
+          AUDIO=media/fairfield-council-2026-11-10.mp3
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$AUDIO" | cut -d. -f1)
+          echo "Fairfield meeting duration: ${DUR}s"
+          START=0
+          while [ "$START" -lt "$DUR" ]; do
+            SECS=$(( DUR - START > 1800 ? 1800 : DUR - START ))
+            OUT="outputs/events_fairfield_${START}.json"
+            if [ -f "$OUT" ]; then
+              echo "skip chunk $START (already extracted)"
+            else
+              ffmpeg -y -loglevel error -ss "$START" -t "$SECS" -i "$AUDIO" \
+                -ac 1 -ar 16000 -b:a 32k /tmp/chunk.mp3
+              python -u run_one_chunk.py --audio /tmp/chunk.mp3 --start "$START" \
+                --precut --seconds "$SECS" --out "$OUT" \
+                --city Fairfield --body "City Council" --date 2026-11-10 \
+                --meeting-id fairfield-council-2026-11-10 \
+                --video-url "https://www.youtube.com/watch?v=DNJIoS35az0"
+            fi
+            START=$(( START + 1800 ))
+          done
+      - name: Merge new events and refresh stats
+        if: always()
+        run: python -u merge_expansion.py
+      - name: Write real alerts (Ember, effort minimal)
+        if: always()
+        env:
+          MODEL_API_KEY: ${{ secrets.MODEL_API_KEY }}
+          BUDGET_STOP_USD: "8.00"
+        run: python -u run_alerts.py
+      - name: Regenerate usage report
+        if: always()
+        run: python -m civic_ears.cli report
+      - name: Upload expansion results (backup)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: civic-ears-expansion
+          path: |
+            outputs/events_fairfield_*.json
+            outputs/alerts.json
+            web/data/events.json
+            web/data/stats.json
+            traces/ember_trace.jsonl
+            traces/USAGE.md
+      - name: Commit results back to main
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add outputs/events_fairfield_*.json outputs/alerts.json \
+            web/data/events.json web/data/stats.json \
+            traces/ember_trace.jsonl traces/USAGE.md 2>/dev/null || true
+          git status --short
+          if git diff --cached --quiet; then
+            echo "nothing new to commit"
+          else
+            git commit -m "Expansion: Fairfield Nov 10 events + real alert copy"
+            git push
+          fi
