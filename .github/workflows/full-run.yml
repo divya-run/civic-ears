@@ -1,0 +1,49 @@
+name: Full run - San Jose Nov 17
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  full-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg and dependencies
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python -m pip install -q -r requirements.txt
+      - name: Check pre-cut chunks are in the repo
+        run: |
+          ls -lh media/chunk_0.mp3 media/chunk_3600.mp3 media/chunk_5400.mp3
+      - name: Ember chunk 0-1800s
+        timeout-minutes: 10
+        env:
+          MODEL_API_KEY: ${{ secrets.MODEL_API_KEY }}
+          BUDGET_STOP_USD: "8.00"
+        run: python -u run_one_chunk.py --audio media/chunk_0.mp3 --start 0 --precut --out outputs/events_chunk_0.json
+      - name: Ember chunk 3600-5400s
+        timeout-minutes: 10
+        env:
+          MODEL_API_KEY: ${{ secrets.MODEL_API_KEY }}
+          BUDGET_STOP_USD: "8.00"
+        run: python -u run_one_chunk.py --audio media/chunk_3600.mp3 --start 3600 --precut --out outputs/events_chunk_3600.json
+      - name: Ember chunk 5400-6601s
+        timeout-minutes: 10
+        env:
+          MODEL_API_KEY: ${{ secrets.MODEL_API_KEY }}
+          BUDGET_STOP_USD: "8.00"
+        run: python -u run_one_chunk.py --audio media/chunk_5400.mp3 --start 5400 --precut --seconds 1201 --out outputs/events_chunk_5400.json
+      - name: Upload full-run results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: civic-ears-full-run
+          path: |
+            outputs/events_chunk_0.json
+            outputs/events_chunk_3600.json
+            outputs/events_chunk_5400.json
+            traces/ember_trace.jsonl
