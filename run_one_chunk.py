@@ -37,6 +37,8 @@ def main() -> None:
     p = argparse.ArgumentParser(description="Send one 30-minute chunk to Ember.")
     p.add_argument("--audio", required=True, help="Local MP3 path, full meeting.")
     p.add_argument("--start", type=int, required=True, help="Chunk start offset in seconds.")
+    p.add_argument("--precut", action="store_true",
+                   help="Audio is already the 1800-second chunk starting at --start; use it as-is.")
     p.add_argument("--city", default="San Jose")
     p.add_argument("--body", default="City Council")
     p.add_argument("--date", default="2026-11-17")
@@ -53,11 +55,14 @@ def main() -> None:
 
     with tempfile.TemporaryDirectory() as td:
         chunk = Path(td) / "chunk.mp3"
-        subprocess.run(
-            ["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a.start), "-t", str(CHUNK_SEC),
-             "-i", str(src), "-ac", "1", "-ar", "16000", "-b:a", "32k", str(chunk)],
-            check=True,
-        )
+        if a.precut:
+            chunk.write_bytes(src.read_bytes())
+        else:
+            subprocess.run(
+                ["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a.start), "-t", str(CHUNK_SEC),
+                 "-i", str(src), "-ac", "1", "-ar", "16000", "-b:a", "32k", str(chunk)],
+                check=True,
+            )
         prompt = PROMPT.format(
             offset=a.start, body=a.body, city=a.city, date=a.date)
         out = ember.call(
