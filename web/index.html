@@ -31,6 +31,8 @@ h2{font-size:clamp(26px,3.4vw,36px);line-height:1.1;margin:0 0 6px;text-wrap:bal
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 button,select{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;cursor:pointer}
 button.pri{background:var(--red);border-color:var(--red);color:#fff;font-weight:700}
+a.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid #ffffff55;background:transparent;color:#fff;font:inherit;font-size:16px;font-weight:600;text-decoration:none;cursor:pointer}
+a.btn.pri{background:var(--red);border-color:var(--red);color:#fff;font-weight:700}
 .chip[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
 .big{font-size:clamp(34px,5vw,56px);font-weight:800;line-height:1}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:18px}
@@ -73,8 +75,8 @@ ol.flow b{display:block}
   <p>We listen to every council meeting, so you hear about the ones near you in time to speak up.</p>
   <p class="note" style="color:#cfe3e7;margin-top:10px">Answering the Scale the Real World prize: solving a real, messy problem at a scale, speed, or unit cost that only works because of Ember.</p>
   <div class="row" style="margin-top:18px">
-    <a href="https://github.com/divya-run/civic-ears/blob/main/demo/civic-ears-demo.mp4" style="text-decoration:none"><button class="pri">▶ Watch the 3-min demo</button></a>
-    <a href="#live" style="text-decoration:none"><button>Try it live (San Jose)</button></a>
+    <a class="btn pri" href="https://github.com/divya-run/civic-ears/blob/main/demo/civic-ears-demo.mp4">▶ Watch the 3-min demo</a>
+    <a class="btn" href="#v-live">Try it live (San Jose)</a>
     <span class="tag" style="background:#ffffff22;color:#fff;border:1px solid #ffffff55">Built with Muse Ember</span>
   </div>
   <nav id="nav">
