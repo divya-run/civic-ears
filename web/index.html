@@ -68,12 +68,18 @@ ol.flow b{display:block}
 </head>
 <body>
 <header class="band"><div class="wrap">
-  <p class="kicker">Built with Muse Ember</p>
+  <p class="kicker">Scale the Real World · Muse Ember Hackathon</p>
   <h1>Civic Ears</h1>
   <p>We listen to every council meeting, so you hear about the ones near you in time to speak up.</p>
+  <p class="note" style="color:#cfe3e7;margin-top:10px">Answering the Scale the Real World prize: solving a real, messy problem at a scale, speed, or unit cost that only works because of Ember.</p>
+  <div class="row" style="margin-top:18px">
+    <a href="https://github.com/divya-run/civic-ears/blob/main/demo/civic-ears-demo.mp4" style="text-decoration:none"><button class="pri">▶ Watch the 3-min demo</button></a>
+    <a href="#live" style="text-decoration:none"><button>Try it live (San Jose)</button></a>
+    <span class="tag" style="background:#ffffff22;color:#fff;border:1px solid #ffffff55">Built with Muse Ember</span>
+  </div>
   <nav id="nav">
-    <a href="#replay">Replay: Festus, MO</a>
     <a href="#live">Live: California</a>
+    <a href="#replay">Replay: Festus, MO</a>
     <a href="#how">How it works</a>
   </nav>
 </div></header>
@@ -85,7 +91,7 @@ ol.flow b{display:block}
     <p>Civic Ears listens to the whole recording and alerts you only when something near your home is about to be decided.</p>
   </div>
   <h2>Festus found out too late.</h2>
-  <p class="sub">The council approved a $6 billion data center. A week later, voters fired half the council. Press play: every warning was public, five months early.</p>
+  <p class="sub">The council approved a $6 billion development agreement 6–2. A week later, voters removed all four incumbents on the ballot, half the eight-seat council. Press play: every warning was public, five months early.</p>
   <div class="row" style="margin-bottom:12px">
     <button class="pri" id="play">▶ Play the timeline</button>
     <button id="reset">Reset</button>
@@ -101,35 +107,54 @@ ol.flow b{display:block}
   <p class="note" style="margin-top:16px">These sample alerts were written from public news reports (St. Louis Public Radio, KCUR, Leader, E&amp;E News). In the full run, Ember writes them from the meeting recordings.</p>
   <div class="card" style="margin-top:14px">
     <h3>Same story, 250 miles west</h3>
-    <p style="margin:0">Independence, MO gave a data center $6 billion in tax breaks. Voters removed two council members in April and recalled a third in September.</p>
+    <p style="margin:0">Independence, MO gave a Nebius data center more than $6 billion in tax breaks. Voters removed two council members in April and recalled a third in September.</p>
   </div>
-  <h2 style="margin-top:36px">Why it works</h2>
-  <p class="sub">Four facts, no jargon.</p>
+  <p class="note" style="margin-top:14px"><b>Real vs seeded.</b> San Jose items are real Ember output from the Nov 17 recording. Festus, Independence and the other California items are hand-written from news reports. Fairfield's recording was blocked by YouTube, and Festus has no council recordings after May 27, 2025, so those two stay seeded.</p>
   <div class="grid">
     <article class="card">
-      <span class="tag red">Impact</span>
-      <h3>People find out too late</h3>
-      <p style="margin:0">Festus had 154 days of warning and still lost. Monterey Park caught it early and won, 86% of voters backed the ban. At $0.01 a meeting, $10 covers about 900 meetings.</p>
+      <h3>Who it's for</h3>
+      <p style="margin:0">Residents near a proposed project. Local reporters tracking a beat. Neighborhood groups that need to know when to show up.</p>
     </article>
     <article class="card">
-      <span class="tag">Meta AI Tooling</span>
-      <h3>Ember hears the audio itself</h3>
-      <p style="margin:0">No transcription step. Ember takes the recording and returns one structured record per agenda item: what, where, stage, vote, impact, next deadline, clip time.</p>
+      <h3>What it takes to run</h3>
+      <p style="margin:0">A city with about two dozen meetings a year costs cents to cover. $10 covers roughly 900 full meetings, about $0.01 each.</p>
     </article>
     <article class="card">
-      <span class="tag">Technical Depth</span>
-      <h3>It cannot overspend or invent</h3>
-      <p style="margin:0">A budget guard stops any call that would pass the $8 cap. It never guesses a vote it did not hear. Duplicate segments merge instead of double-counting.</p>
+      <h3>What's next</h3>
+      <p style="margin:0">Address signup, email and SMS alerts, and more cities. School boards next.</p>
     </article>
     <article class="card">
-      <span class="tag">Demo</span>
-      <h3>Real meeting, real numbers</h3>
-      <p style="margin:0">San Jose, Nov 17: 6,601 seconds of audio, 5 calls, $0.0106. The trace is in the repo. This page is the demo.</p>
+      <h3>Your address stays yours</h3>
+      <p style="margin:0">The address you pick is used only to rank items by distance. It never leaves your browser, and it is never sent to any server.</p>
     </article>
   </div>
 </div></section>
 
 <section id="v-live" class="band" hidden><div class="wrap">
+  <article class="card alert" style="margin-bottom:18px">
+    <div class="meta">San Jose City Council, Nov 17, 2026 · Item 8.1</div>
+    <span class="tag red">from Ember</span> <span class="tag">Impact 5/5</span> <span class="tag">Passed unanimously</span>
+    <h3 style="font-size:24px">San Jose Council advances pause and standards for data centers</h3>
+    <div class="impactbar"><i style="width:100%"></i></div>
+    <p style="margin:0">The council paused data center approvals citywide until standards are adopted. 48 public speakers, mostly in support. Next step: the vote on final standards and the urgency ordinance, <b>Dec 8, 1:30 p.m.</b></p>
+    <p class="note" style="margin:10px 0 6px">Hear the moment, straight from the meeting recording:</p>
+    <audio id="clipAudio" controls preload="metadata" src="item-8-1-audio.mp3" style="width:100%"></audio>
+    <div class="row" style="margin-top:8px"><button class="pri" id="playClip">▶ Hear Item 8.1 (0:32 into the clip)</button><span class="note">Clip: 30 min of the hearing, Item 8.1 starts 18 seconds in. Quote heard: “we are calling loudly and clearly for you to put a moratorium on data centers.”</span></div>
+    <p class="note" style="margin:12px 0 4px">The alert email Ember wrote for a Downtown San Jose resident:</p>
+    <pre style="white-space:pre-wrap">Subject: Public Comment on Item 8.1 - Data Center Pause and Standards
+
+Dear San Jose City Council,
+
+I am writing regarding Item 8.1 on data center approvals and the urgency ordinance. I ask that my comment be entered into the public record regarding the proposed pause and standards to be considered on December 8, 2026.
+
+My view: [Resident to fill in their stance here]
+
+Thank you for your consideration.
+
+Sincerely,
+[Your Name]
+Downtown San Jose resident</pre>
+  </article>
   <div class="card howto" style="margin-bottom:18px">
     <h3 style="margin-top:0">This is the part a resident would use.</h3>
     <p>Pick your home and your topics. Items near you, ranked. "From Ember" means it came from the real San Jose recording. The rest are samples from news reports.</p>
@@ -141,6 +166,7 @@ ol.flow b{display:block}
       <div class="row" style="margin-bottom:10px">
         <label for="home" class="note">Home</label>
         <select id="home"></select>
+        <span class="note">Prefilled: 200 E Santa Clara St, Downtown San Jose · data centers · 1.5 mi radius. Change any of them and the list re-ranks.</span>
       </div>
       <div class="row" id="chips" style="margin-bottom:10px"></div>
       <label class="note" for="rad">Alert radius: <b id="radv"></b></label>
@@ -172,6 +198,61 @@ ol.flow b{display:block}
     <li><b>Rank</b>Distance × impact × how soon the vote is.</li>
     <li><b>Alert</b>A second Ember pass writes the alert and the email.</li>
   </ol>
+  <h2 style="margin-top:32px">What Ember actually did</h2>
+  <p class="sub">One 30-minute chunk of the San Jose hearing, in. One structured record, out. Press play to hear what Ember heard.</p>
+  <div class="split">
+    <div class="card">
+      <span class="tag red">Audio in · 30:00 · Item 8.1 starts 0:18</span>
+      <audio controls preload="metadata" src="item-8-1-audio.mp3" style="width:100%;margin-top:10px"></audio>
+      <p class="note" style="margin:10px 0 0">Chunk 1907–3707 s of the Nov 17 meeting. Ember heard the whole 30 minutes, not a transcript of it.</p>
+      <p class="note">Voiceover on the demo video was generated with Meta Muse speech.</p>
+    </div>
+    <div class="card">
+      <span class="tag">JSON out · schema-guaranteed</span>
+      <pre style="margin-top:10px">{ "title": "Item 8.1: Pause on Data Center
+  Approvals and Urgency Ordinance",
+  "topic": "data_center",
+  "stage": "approved",
+  "impact": 5,
+  "vote": { "result": "passed unanimously" },
+  "public_comment": { "speakers": 48,
+    "mostly": "support" },
+  "next_step": { "what": "Council to take up
+    uniform standards and the urgency
+    ordinance", "date": "2026-12-08" },
+  "clip_start_sec": 1925,
+  "clip_end_sec": 6253 }</pre>
+    </div>
+  </div>
+  <div class="grid" style="margin-top:14px">
+    <article class="card"><h3>Native audio input</h3><p style="margin:0">No transcription step. The recording goes straight to Ember.</p></article>
+    <article class="card"><h3>Schema-guaranteed output</h3><p style="margin:0">Every record matches the schema: place, stage, vote, impact, next deadline, clip time.</p></article>
+    <article class="card"><h3>Long context</h3><p style="margin:0">A whole 110-minute meeting is about 84K audio tokens, so it fits in one call.</p></article>
+    <article class="card"><h3>Reasoning effort as a cost lever</h3><p style="margin:0">Low for extraction, minimal for alerts. Ember defaults to max, and reasoning bills as output.</p></article>
+    <article class="card"><h3>Two-pass design</h3><p style="margin:0">First pass listens and extracts. Second pass writes the alert and the email.</p></article>
+    <article class="card"><h3>Measured calibration</h3><p style="margin:0">Audio token rate is not published, so the pipeline measures it on its first call: 12.66 tokens per second.</p></article>
+  </div>
+  <h2 style="margin-top:32px">Coverage: what Ember heard, and what it didn't</h2>
+  <p class="sub">San Jose, Nov 17, 2026. 6,601 seconds. Four chunks, one overlap merged, one gap we own.</p>
+  <div style="background:var(--teal2);border-radius:12px;padding:16px">
+    <div style="display:flex;height:26px;border-radius:8px;overflow:hidden;font-size:12px;font-weight:700">
+      <div style="flex:1800;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center">0–1800</div>
+      <div style="flex:107;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center" title="1800–1907 not heard">gap</div>
+      <div style="flex:1800;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center">1907–3707</div>
+      <div style="flex:1800;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center">3600–5400</div>
+      <div style="flex:1201;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center">5400–6601</div>
+    </div>
+    <p class="note" style="margin:10px 0 0">1800–1907 s (1 min 47 s, about 2%) was never heard. 3600–3707 s was heard twice and merged, so no item was double-counted. Coverage: 98% of the meeting.</p>
+  </div>
+  <h2 style="margin-top:32px">The budget guard, in numbers</h2>
+  <p class="sub">The hackathon cap is $10. The code cap is $8. This run spent $0.0106 across 5 calls.</p>
+  <div class="stat">
+    <div><span class="num">$8</span><span>Code cap, enforced before every call</span></div>
+    <div><span class="num">$10</span><span>Hackathon hard cap</span></div>
+    <div><span class="num">$0.0106</span><span>This run, 5 calls</span></div>
+    <div><span class="num">190K</span><span>Input-token refusal per call</span></div>
+  </div>
+  <p class="note">Spend is rebuilt from the trace file on every restart, so the guard cannot be fooled by a stale counter. Read the proof: <a href="https://github.com/divya-run/civic-ears/blob/main/traces/ember_trace.jsonl">traces/ember_trace.jsonl</a> · <a href="https://github.com/divya-run/civic-ears/blob/main/civic_ears/ember.py">civic_ears/ember.py</a> · <a href="https://github.com/divya-run/civic-ears/blob/main/civic_ears/extract.py">civic_ears/extract.py</a></p>
   <h2 style="margin-top:32px">What $10 buys</h2>
   <p class="sub">Ember costs $0.10 per million input tokens and $0.50 per million output. Audio token rates aren't published, so the pipeline measures them on its first call and recalibrates. The default below is an assumption.</p>
   <div class="split">
@@ -205,8 +286,37 @@ ol.flow b{display:block}
   "next_step": { "what": "Final council vote", "date": "2026-03-30" },
   "clip_start_sec": 600, "clip_end_sec": 2400 }</pre>
   <p class="note">Every call is logged with its token counts and cost in traces/ember_trace.jsonl. The pipeline stops itself before going over the cap.</p>
+  <h2 style="margin-top:36px">Why it works</h2>
+  <p class="sub">Four facts, no jargon.</p>
+  <div class="grid">
+    <article class="card">
+      <span class="tag red">Impact</span>
+      <h3>People find out too late</h3>
+      <p style="margin:0">Festus had 154 days of warning and still lost. Monterey Park caught it early and won, 86% of voters backed the ban. At $0.01 a meeting, $10 covers about 900 meetings.</p>
+    </article>
+    <article class="card">
+      <span class="tag">Meta AI Tooling</span>
+      <h3>Ember hears the audio itself</h3>
+      <p style="margin:0">No transcription step. Ember takes the recording and returns one structured record per agenda item: what, where, stage, vote, impact, next deadline, clip time.</p>
+    </article>
+    <article class="card">
+      <span class="tag">Technical Depth</span>
+      <h3>It cannot overspend or invent</h3>
+      <p style="margin:0">A budget guard stops any call that would pass the $8 cap. It never guesses a vote it did not hear. Duplicate segments merge instead of double-counting.</p>
+    </article>
+    <article class="card">
+      <span class="tag">Demo</span>
+      <h3>Real meeting, real numbers</h3>
+      <p style="margin:0">San Jose, Nov 17: 6,601 seconds of audio, 5 calls, $0.0106. The trace is in the repo. This page is the demo.</p>
+    </article>
+  </div>
 </div></section>
 </main>
+
+<footer class="band" style="padding-top:0"><div class="wrap">
+  <hr style="border:0;border-top:1px solid var(--line);margin:0 0 18px">
+  <p class="note" style="margin:0">Civic Ears · Built with Muse Ember · <a href="https://github.com/divya-run/civic-ears">Repo</a> · <a href="https://github.com/divya-run/civic-ears/blob/main/demo/civic-ears-demo.mp4">Demo video (3 min)</a> · <a href="https://github.com/divya-run/civic-ears/blob/main/traces/USAGE.md">Usage report</a> · <a href="https://github.com/divya-run/civic-ears/blob/main/traces/ember_trace.jsonl">Prompt and token trace</a></p>
+</div></footer>
 
 <dialog id="dlg">
   <h3 id="dlgT" style="margin-top:0"></h3>
@@ -276,7 +386,7 @@ async function loadPipeline(){
 /* ---------- Routing ---------- */
 const views=['replay','live','how'];
 function route(){
-  const v=views.includes(location.hash.slice(1))?location.hash.slice(1):'replay';
+  const v=views.includes(location.hash.slice(1))?location.hash.slice(1):'live';
   views.forEach(x=>document.getElementById('v-'+x).hidden=x!==v);
   document.querySelectorAll('#nav a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+v));
   if(v==='replay')drawTL();if(v==='live')renderLive();if(v==='how')calc();
@@ -403,6 +513,7 @@ function openDraft(e){
   dlg.showModal();
 }
 document.getElementById('close').onclick=()=>dlg.close();
+document.getElementById('playClip').onclick=()=>{const a=document.getElementById('clipAudio');a.currentTime=18;a.play();};
 document.getElementById('copy').onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById('dlgB').value);document.getElementById('copied').textContent='Copied';}catch(_){document.getElementById('dlgB').select();document.getElementById('copied').textContent='Press Ctrl/⌘+C';}};
 
 /* ---------- Cost ---------- */
