@@ -164,6 +164,30 @@ ol.flow b{display:block}
   "next_step": { "what": "Final council vote", "date": "2026-03-30" },
   "clip_start_sec": 600, "clip_end_sec": 2400 }</pre>
   <p class="note">Every call is logged with its token counts and cost in traces/ember_trace.jsonl. The pipeline stops itself before going over the cap.</p>
+  <h2 style="margin-top:32px">What this is, by the numbers</h2>
+  <p class="sub">Four things the judges score, and what Civic Ears actually does on each one.</p>
+  <div class="grid">
+    <article class="card">
+      <span class="tag red">Impact · 30%</span>
+      <h3>Who benefits, and how much</h3>
+      <p style="margin:0">Residents who live near a proposed data center, a rezoning, or a housing project, and only find out after the vote. In Festus, residents had 154 days of public warning and still lost the vote; in Monterey Park, residents who caught it early won, with about 86% of voters approving a permanent ban. In San Jose, Item 8.1 drew 48 public speakers and now comes back for a vote on Dec 8. At about $0.01 per meeting, $10 covers roughly 900 full meetings, so listening to every meeting in a city is affordable, not a research project.</p>
+    </article>
+    <article class="card">
+      <span class="tag">Meta AI Tooling · 25%</span>
+      <h3>Ember does the listening, not just the writing</h3>
+      <p style="margin:0">Meeting audio goes straight into Muse Ember as native audio input, no separate transcription step, no transcript to chunk and retrieve. Ember returns schema-guaranteed JSON per agenda item: place, stage, vote, impact, next deadline, clip time. A second pass at minimal reasoning effort writes the alert and the neutral comment email. Extraction runs at effort low, because Ember defaults to max and reasoning tokens bill as output. Every call is logged with tokens and cost.</p>
+    </article>
+    <article class="card">
+      <span class="tag">Technical Depth · 20%</span>
+      <h3>Built to not overspend or invent</h3>
+      <p style="margin:0">A budget guard refuses any call whose worst-case cost would pass the $8 cap, rebuilds total spend from the trace file on every start, and refuses requests over 190K input tokens so the higher long-context rate never applies. Audio is cut into 30-minute chunks, geocoding falls back from Census to OpenStreetMap to city hints, and duplicate segments of the same item are merged instead of double-counted. The pipeline never guesses a vote it did not hear, and budget unit tests pass.</p>
+    </article>
+    <article class="card">
+      <span class="tag">Demo · 25%</span>
+      <h3>It runs live, on a real meeting</h3>
+      <p style="margin:0">This page is the demo. The replay walks the Festus timeline with 154 days of warning. The live view ranks real alerts from the San Jose Nov 17 meeting, which Ember extracted from 6,601 seconds of audio, and lets you draft a comment to the council. The 3-minute video walks the same story end to end, and the full prompt and token trace is in the repo at traces/ember_trace.jsonl.</p>
+    </article>
+  </div>
 </div></section>
 </main>
 
