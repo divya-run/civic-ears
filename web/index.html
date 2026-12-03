@@ -7,11 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: plain-spoken civic utility; urgent only where a deadline is real.
-   IDEA: the public notice stapled to a pole, re-addressed to one resident.
-   PICTURE: a timeline that rings an alert months before the backlash; a radar of nearby items.
-   COLOUR and TYPE: council-chamber teal field, white notices, signal red for alerts; Public Sans (US government lettering).
-   LAYOUT: teal masthead with three views; one big working picture per view, notices below. */
+/* Visual-first civic notice: one big number per idea, short lines, lots of air. */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1416);--ink:light-dark(#121417,#e9eef0);--mute:light-dark(#5b6670,#9aa8ae);
 --teal:light-dark(#0e4d5c,#0f3b46);--teal2:light-dark(#e3f0f2,#13252a);--red:#ff4b2b;--line:light-dark(#dfe5e8,#24353a);--card:light-dark(#fff,#111d20)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -20,14 +16,15 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans"
 .band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 header{background:var(--teal);color:#fff}
-header h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0;font-weight:800;text-wrap:balance}
-header p{margin:8px 0 0;max-width:60ch;color:#cfe3e7;font-size:17px}
-nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+header h1{font-size:clamp(40px,6vw,64px);line-height:1;margin:0;font-weight:800}
+header p{margin:10px 0 0;max-width:52ch;color:#cfe3e7;font-size:18px}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#8fd0dc;margin:0 0 10px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
 nav a{color:#fff;text-decoration:none;padding:10px 16px;border-radius:999px;border:1px solid #ffffff55;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
 nav a[aria-current=true]{background:#fff;color:var(--teal)}
 nav a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 6px;text-wrap:balance}
-.sub{color:var(--mute);margin:0 0 18px;max-width:70ch}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.1;margin:0 0 6px;text-wrap:balance}
+.sub{color:var(--mute);margin:0 0 18px;max-width:64ch;font-size:17px}
 .note{font-size:13px;color:var(--mute)}
 .fig{position:relative;min-height:300px;background:var(--teal2);border-radius:14px}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
@@ -35,19 +32,22 @@ h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 6px;text-wrap:balan
 button,select{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;cursor:pointer}
 button.pri{background:var(--red);border-color:var(--red);color:#fff;font-weight:700}
 .chip[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
-.big{font-size:clamp(28px,4vw,44px);font-weight:800;line-height:1.05}
+.big{font-size:clamp(34px,5vw,56px);font-weight:800;line-height:1}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
-.card h3{margin:4px 0 6px;font-size:18px;line-height:1.25}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{margin:4px 0 6px;font-size:19px;line-height:1.25}
 .card .meta{font-size:13px;color:var(--mute)}
 .card.alert{border-color:var(--red);box-shadow:0 0 0 1px var(--red) inset}
+.card.howto{border-top:4px solid var(--teal)}
+.card.howto p{margin:0;font-size:15px}
 .tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:6px;background:var(--teal2);color:var(--ink);white-space:nowrap}
 .tag.red{background:var(--red);color:#fff}
 .next{margin-top:10px;font-weight:600}
 .split{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;align-items:start}
 @media(max-width:820px){.split{grid-template-columns:minmax(0,1fr)}}
-.stat{display:flex;gap:28px;flex-wrap:wrap;margin:14px 0}
-.stat div span{display:block;font-size:13px;color:var(--mute)}
+.stat{display:flex;gap:clamp(20px,4vw,48px);flex-wrap:wrap;margin:18px 0}
+.stat div span{display:block;font-size:13px;color:var(--mute);margin-top:6px}
+.stat .num{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1}
 input[type=range]{width:100%;accent-color:var(--red);min-height:44px}
 input[type=number]{font:inherit;font-size:16px;width:7em;min-height:44px;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
 dialog{border:0;border-radius:16px;max-width:560px;width:calc(100% - 32px);background:var(--card);color:var(--ink);padding:20px}
@@ -55,8 +55,11 @@ dialog::backdrop{background:#0008}
 textarea{width:100%;min-height:200px;font:inherit;font-size:16px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 pre{overflow-x:auto;background:var(--teal2);padding:14px;border-radius:12px;font-size:13px}
 ol.flow{counter-reset:s;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px}
-ol.flow li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+ol.flow li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;position:relative}
+ol.flow li::before{counter-increment:s;content:counter(s);display:block;width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;text-align:center;line-height:34px;margin-bottom:10px}
 ol.flow b{display:block}
+.impactbar{height:8px;border-radius:99px;background:var(--teal2);overflow:hidden;margin:8px 0 4px}
+.impactbar i{display:block;height:100%;background:var(--red)}
 [hidden]{display:none!important}
 @keyframes ping{0%{r:6;opacity:1}100%{r:26;opacity:0}}
 .pulse{animation:ping 1.4s ease-out infinite}
@@ -65,8 +68,9 @@ ol.flow b{display:block}
 </head>
 <body>
 <header class="band"><div class="wrap">
+  <p class="kicker">Built with Muse Ember</p>
   <h1>Civic Ears</h1>
-  <p>Ember listens to every council and planning meeting, then tells you only what affects your block, while there's still time to speak up.</p>
+  <p>We listen to every council meeting, so you hear about the ones near you in time to speak up.</p>
   <nav id="nav">
     <a href="#replay">Replay: Festus, MO</a>
     <a href="#live">Live: California</a>
@@ -76,12 +80,12 @@ ol.flow b{display:block}
 
 <main>
 <section id="v-replay" class="band"><div class="wrap">
-  <div class="card" style="margin-bottom:18px">
-    <h3 style="margin-top:0">What is Civic Ears?</h3>
-    <p style="margin:0">City councils decide things that change your street: data centers, new housing, rezonings, fees. The meetings are public, but they run four hours, and nobody has time to watch them all. Civic Ears listens to the full recording for you with Muse Ember, pulls out one record per agenda item (what it is, where it is, how big the impact is, when it comes back for a vote), and alerts you only when something near your home is about to be decided, early enough to comment. This page shows three things: a replay of a real town where residents found out too late, a live view of what is happening in California right now, and how the whole thing works.</p>
+  <div class="card howto" style="margin-bottom:18px">
+    <h3 style="margin-top:0">Council meetings are 4 hours long. Nobody watches them all.</h3>
+    <p>Civic Ears listens to the whole recording and alerts you only when something near your home is about to be decided.</p>
   </div>
-  <h2>Festus voted out half its council. The warning signs were public for five months.</h2>
-  <p class="sub">On March 30, 2026 the council approved a $6 billion data center 6–2. A week later, voters removed all four incumbents on the ballot. Every step before that happened in an open meeting. Press play to see when a nearby resident would have heard.</p>
+  <h2>Festus found out too late.</h2>
+  <p class="sub">The council approved a $6 billion data center. A week later, voters fired half the council. Press play: every warning was public, five months early.</p>
   <div class="row" style="margin-bottom:12px">
     <button class="pri" id="play">▶ Play the timeline</button>
     <button id="reset">Reset</button>
@@ -89,48 +93,49 @@ ol.flow b{display:block}
   </div>
   <div class="fig" id="tlfig" style="min-height:260px"><svg id="tl" role="img" aria-label="Timeline of Festus meetings and backlash"></svg></div>
   <div class="stat">
-    <div><span>First alert would fire</span><b class="big" id="lead">–</b></div>
-    <div><span>Public meetings before the final vote</span><b class="big" id="nmeet">–</b></div>
+    <div><span class="num" id="lead">–</span><span>First alert would fire</span></div>
+    <div><span class="num" id="nmeet">–</span><span>Public meetings before the final vote</span></div>
+    <div><span class="num">48</span><span>Speakers at the San Jose hearing</span></div>
   </div>
   <div class="grid" id="rcards"></div>
   <p class="note" style="margin-top:16px">These sample alerts were written from public news reports (St. Louis Public Radio, KCUR, Leader, E&amp;E News). In the full run, Ember writes them from the meeting recordings.</p>
   <div class="card" style="margin-top:14px">
-    <h3>The same story, 250 miles west</h3>
-    <p style="margin:0">In Independence, MO, the council voted in March 2026 for more than $6 billion in tax breaks for a Nebius AI data center despite heavy public opposition. Voters removed two of those council members in April, and recalled a third on September 1 with almost 70% of the vote.</p>
+    <h3>Same story, 250 miles west</h3>
+    <p style="margin:0">Independence, MO gave a data center $6 billion in tax breaks. Voters removed two council members in April and recalled a third in September.</p>
   </div>
-  <h2 style="margin-top:36px">What this is, by the numbers</h2>
-  <p class="sub">Four things to know about Civic Ears, and what it actually does on each one.</p>
+  <h2 style="margin-top:36px">Why it works</h2>
+  <p class="sub">Four facts, no jargon.</p>
   <div class="grid">
     <article class="card">
       <span class="tag red">Impact</span>
-      <h3>Who benefits, and how much</h3>
-      <p style="margin:0">Residents who live near a proposed data center, a rezoning, or a housing project, and only find out after the vote. In Festus, residents had 154 days of public warning and still lost the vote; in Monterey Park, residents who caught it early won, with about 86% of voters approving a permanent ban. In San Jose, Item 8.1 drew 48 public speakers and now comes back for a vote on Dec 8. At about $0.01 per meeting, $10 covers roughly 900 full meetings, so listening to every meeting in a city is affordable, not a research project.</p>
+      <h3>People find out too late</h3>
+      <p style="margin:0">Festus had 154 days of warning and still lost. Monterey Park caught it early and won, 86% of voters backed the ban. At $0.01 a meeting, $10 covers about 900 meetings.</p>
     </article>
     <article class="card">
       <span class="tag">Meta AI Tooling</span>
-      <h3>Ember does the listening, not just the writing</h3>
-      <p style="margin:0">Meeting audio goes straight into Muse Ember as native audio input, no separate transcription step, no transcript to chunk and retrieve. Ember returns schema-guaranteed JSON per agenda item: place, stage, vote, impact, next deadline, clip time. A second pass at minimal reasoning effort writes the alert and the neutral comment email. Extraction runs at effort low, because Ember defaults to max and reasoning tokens bill as output. Every call is logged with tokens and cost.</p>
+      <h3>Ember hears the audio itself</h3>
+      <p style="margin:0">No transcription step. Ember takes the recording and returns one structured record per agenda item: what, where, stage, vote, impact, next deadline, clip time.</p>
     </article>
     <article class="card">
       <span class="tag">Technical Depth</span>
-      <h3>Built to not overspend or invent</h3>
-      <p style="margin:0">A budget guard refuses any call whose worst-case cost would pass the $8 cap, rebuilds total spend from the trace file on every start, and refuses requests over 190K input tokens so the higher long-context rate never applies. Audio is cut into 30-minute chunks, geocoding falls back from Census to OpenStreetMap to city hints, and duplicate segments of the same item are merged instead of double-counted. The pipeline never guesses a vote it did not hear, and budget unit tests pass.</p>
+      <h3>It cannot overspend or invent</h3>
+      <p style="margin:0">A budget guard stops any call that would pass the $8 cap. It never guesses a vote it did not hear. Duplicate segments merge instead of double-counting.</p>
     </article>
     <article class="card">
       <span class="tag">Demo</span>
-      <h3>It runs live, on a real meeting</h3>
-      <p style="margin:0">This page is the demo. The replay walks the Festus timeline with 154 days of warning. The live view ranks real alerts from the San Jose Nov 17 meeting, which Ember extracted from 6,601 seconds of audio, and lets you draft a comment to the council. The 3-minute video walks the same story end to end, and the full prompt and token trace is in the repo at traces/ember_trace.jsonl.</p>
+      <h3>Real meeting, real numbers</h3>
+      <p style="margin:0">San Jose, Nov 17: 6,601 seconds of audio, 5 calls, $0.0106. The trace is in the repo. This page is the demo.</p>
     </article>
   </div>
 </div></section>
 
 <section id="v-live" class="band" hidden><div class="wrap">
-  <div class="card" style="margin-bottom:18px">
-    <h3 style="margin-top:0">What am I looking at?</h3>
-    <p style="margin:0">This is the live view, the part a resident would actually use. It shows agenda items from San Jose and Fairfield that could affect you, ranked by how much they matter, how close they are to your home, and how soon they come to a vote. Items tagged "from Ember" were extracted by Muse Ember from the real San Jose Nov 17 council recording; the other items are samples written from news reports, and are labelled as such. Pick your home, pick the topics you care about, set your radius, and the list re-ranks. Anything that does not pass the bar goes into a weekly digest instead of an alert. "Draft a comment" opens a ready-to-send email to the city clerk, with a blank for your own view, because Civic Ears never tells you what position to take.</p>
+  <div class="card howto" style="margin-bottom:18px">
+    <h3 style="margin-top:0">This is the part a resident would use.</h3>
+    <p>Pick your home and your topics. Items near you, ranked. "From Ember" means it came from the real San Jose recording. The rest are samples from news reports.</p>
   </div>
-  <h2>What's coming up near you this month</h2>
-  <p class="sub">Pick where you live and what you care about. Civic Ears ranks every item by distance, impact and how close it is to a vote. Anything that doesn't make the cut goes into a weekly digest.</p>
+  <h2>What's coming up near you</h2>
+  <p class="sub">Ranked by impact, distance, and how soon it gets voted on. Anything below the bar goes to a weekly digest.</p>
   <div class="split">
     <div>
       <div class="row" style="margin-bottom:10px">
@@ -148,24 +153,24 @@ ol.flow b{display:block}
     </div>
   </div>
   <h2 style="margin-top:36px">When residents catch it early</h2>
-  <p class="sub">In Monterey Park, a data center was proposed in December 2025, about 65 feet from the nearest home. Residents showed up from the start. The council paused it in January, and in June about 86% of voters approved a permanent ban.</p>
+  <p class="sub">Monterey Park: a data center 65 feet from the nearest home. Residents showed up from day one. The council paused it in January, and 86% of voters made the ban permanent in June.</p>
   <p class="note">Sample items built from KQED, ABC10 and LA Times reporting (Aug–Nov 2026). Confirm dates on the city's agenda before acting.</p>
 </div></section>
 
 <section id="v-how" class="band" hidden><div class="wrap">
-  <div class="card" style="margin-bottom:18px">
-    <h3 style="margin-top:0">What am I looking at?</h3>
-    <p style="margin:0">This page explains how Civic Ears works, step by step, and what it costs. The pipeline is six steps: collect the recording, cut it into 30-minute audio chunks, let Ember listen and return one structured record per agenda item, place each item on the map, rank it by distance and impact, and alert only the residents it affects. The calculator below shows what it costs in real money, using the measured rate from the actual San Jose run, 12.66 audio tokens per second, not a guess. The sample record at the bottom shows exactly what Ember returns for one item.</p>
+  <div class="card howto" style="margin-bottom:18px">
+    <h3 style="margin-top:0">Six steps. One minute to read.</h3>
+    <p>Collect the recording. Cut it into 30-minute chunks. Ember listens. Place each item on the map. Rank it. Alert only the people it affects.</p>
   </div>
   <h2>Four-hour meetings in, thirty-second alerts out</h2>
-  <p class="sub">Muse Ember reads audio, video and PDFs directly, and it's cheap enough to listen to every meeting from dozens of cities instead of a hand-picked few.</p>
+  <p class="sub">Ember reads audio directly. Cheap enough to listen to every meeting in dozens of cities.</p>
   <ol class="flow">
-    <li><b>1. Collect</b>Recordings from city video pages (Granicus, YouTube) and agenda PDFs.</li>
-    <li><b>2. Chunk</b>30-minute mono audio slices keep every call under the 200K-token price tier.</li>
-    <li><b>3. Ember listens</b>Schema-guaranteed JSON: item, place, stage, vote, impact, next deadline, clip time.</li>
-    <li><b>4. Place</b>Census and OpenStreetMap geocoding turn "north of Hwy 67" into a point.</li>
-    <li><b>5. Rank</b>Distance × interest × impact × how close it is to a vote.</li>
-    <li><b>6. Alert</b>A second, minimal-effort Ember pass writes the alert and a neutral comment email.</li>
+    <li><b>Collect</b>Grab the recording and the agenda.</li>
+    <li><b>Chunk</b>30-minute audio slices.</li>
+    <li><b>Ember listens</b>One record per item: what, where, stage, vote, impact, deadline.</li>
+    <li><b>Place</b>Geocode it to a point on the map.</li>
+    <li><b>Rank</b>Distance × impact × how soon the vote is.</li>
+    <li><b>Alert</b>A second Ember pass writes the alert and the email.</li>
   </ol>
   <h2 style="margin-top:32px">What $10 buys</h2>
   <p class="sub">Ember costs $0.10 per million input tokens and $0.50 per million output. Audio token rates aren't published, so the pipeline measures them on its first call and recalibrates. The default below is an assumption.</p>
