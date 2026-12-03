@@ -33,7 +33,7 @@ The Meta spend-limit alert **only emails you; it doesn't stop usage**, and going
 - The pipeline run logged in traces/ember_trace.jsonl: 5 Ember calls, 83,759 input tokens, 4,390 output tokens, $0.0106. Across all development and testing on this account, the Meta dashboard shows 23 requests, about 91k input tokens, 11k output tokens, and about $0.02 of the $10 credit used. The dashboard total includes earlier experiments on a different, dropped project, which is why it is higher than the pipeline log.
 - A full 110-minute meeting is only about 84K audio tokens, so even a whole meeting fits in one call at the standard rate, and costs about $0.01 against the $8 code cap.
 - Fairfield Nov 10, 2026: YouTube blocked the audio download on every client ("sign in to confirm you're not a bot"), so no Fairfield events were extracted. Festus: the city's YouTube channel has no council meetings after May 27, 2025, so the Festus replay stays on hand-written seed items from news reports, as labelled in the demo.
-- The demo voiceover was generated with Meta Muse speech. Civic Ears itself calls no model other than Ember; the voiceover and this agent's coding help are the only other AI involvement.
+- The demo video is Divya's own recording and voiceover. Civic Ears itself calls no model other than Ember; this agent's coding help is the only other AI involvement.
 
 ## Run it
 
