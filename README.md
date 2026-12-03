@@ -1,5 +1,7 @@
 # Civic Ears
 
+**Live demo: https://divya-run.github.io/civic-ears/**
+
 **Muse Ember listens to every city council and planning meeting, then tells each resident only what affects their block, while there's still time to speak up.**
 
 Most people never watch a four-hour council meeting, so they find out about a rezoning or a data center after the vote. In Festus, MO, the data center went through five public meetings over 154 days before the final 6–2 vote on March 30, 2026. A week later, voters removed every incumbent on the ballot. Civic Ears would have alerted nearby residents at the first of those meetings.
