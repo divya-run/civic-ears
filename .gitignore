@@ -1,6 +1,8 @@
 media/
 *.mp3
+!demo/*.mp3
 *.mp4
+!demo/*.mp4
 .geocache.json
 alerts.json
 traces/mock_trace.jsonl

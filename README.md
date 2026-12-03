@@ -27,10 +27,13 @@ The Meta spend-limit alert **only emails you; it doesn't stop usage**, and going
 
 ## Measured results (real Ember runs, Dec 1-2, 2026)
 
-- San Jose City Council, Nov 17, 2026, full meeting (6,601 seconds of audio, 4 calls): 5 events merged, including Item 8.1, the data center approval pause, impact 5, passed unanimously, next step Dec 8, 2026, 1:30 p.m. vote on standards and the urgency ordinance.
+- San Jose City Council, Nov 17, 2026, 6,601 seconds of audio, 4 extraction calls: 5 events merged, including Item 8.1, the data center approval pause, impact 5, passed unanimously, next step Dec 8, 2026, 1:30 p.m. vote on standards and the urgency ordinance.
+- Coverage note: the chunks heard 0-1800 s, 1907-3707 s, 3600-5400 s and 5400-6601 s, so 1800-1907 s (1 minute 47 seconds, about 2% of the meeting) was never heard, and 3600-3707 s was heard twice and merged. The event list covers 98% of the audio.
 - Alert pass (1 call, effort minimal): 1 alert written for Item 8.1, neutral email with a bracketed blank for the resident's own view.
-- Totals: 5 calls, 83,759 input tokens, 4,390 output tokens, $0.0106 spent, 12.66 audio tokens per second measured. A full 110-minute meeting costs about $0.01 against the $8 code cap.
+- The pipeline run logged in traces/ember_trace.jsonl: 5 Ember calls, 83,759 input tokens, 4,390 output tokens, $0.0106. Across all development and testing on this account, the Meta dashboard shows 23 requests, about 91k input tokens, 11k output tokens, and about $0.02 of the $10 credit used. The dashboard total includes earlier experiments on a different, dropped project, which is why it is higher than the pipeline log.
+- A full 110-minute meeting is only about 84K audio tokens, so even a whole meeting fits in one call at the standard rate, and costs about $0.01 against the $8 code cap.
 - Fairfield Nov 10, 2026: YouTube blocked the audio download on every client ("sign in to confirm you're not a bot"), so no Fairfield events were extracted. Festus: the city's YouTube channel has no council meetings after May 27, 2025, so the Festus replay stays on hand-written seed items from news reports, as labelled in the demo.
+- The demo voiceover was generated with Meta Muse speech. Civic Ears itself calls no model other than Ember; the voiceover and this agent's coding help are the only other AI involvement.
 
 ## Run it
 
