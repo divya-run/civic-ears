@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Civic Ears</title>
+<meta name="description" content="Ember listens to every city council meeting and alerts residents only when something near their home is about to be decided.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -75,8 +76,8 @@ ol.flow b{display:block}
   <p>We listen to every council meeting, so you hear about the ones near you in time to speak up.</p>
   <p class="note" style="color:#cfe3e7;margin-top:10px">Answering the Scale the Real World prize: solving a real, messy problem at a scale, speed, or unit cost that only works because of Ember.</p>
   <div class="row" style="margin-top:18px">
-    <a class="btn pri" href="https://github.com/divya-run/civic-ears/blob/main/demo/civic-ears-demo.mp4">▶ Watch the 3-min demo</a>
-    <a class="btn" href="#v-live">Try it live (San Jose)</a>
+    <a class="btn pri" href="#demo">▶ Watch the 3-min demo</a>
+    <a class="btn" href="#live">Try it live (San Jose)</a>
     <span class="tag" style="background:#ffffff22;color:#fff;border:1px solid #ffffff55">Built with Muse Ember</span>
   </div>
   <nav id="nav">
@@ -85,6 +86,12 @@ ol.flow b{display:block}
     <a href="#how">How it works</a>
   </nav>
 </div></header>
+<section id="demo" class="band" style="padding-bottom:0"><div class="wrap">
+  <h2>3-minute demo</h2>
+  <video controls preload="metadata" playsinline style="width:100%;max-width:960px;border-radius:14px;background:#000" src="https://raw.githubusercontent.com/divya-run/civic-ears/main/demo/civic-ears-demo.mp4">
+    Your browser can't play this video. <a href="https://github.com/divya-run/civic-ears/blob/main/demo/civic-ears-demo.mp4">Open it on GitHub</a>.
+  </video>
+</div></section>
 
 <main>
 <section id="v-replay" class="band"><div class="wrap">
@@ -102,33 +109,13 @@ ol.flow b{display:block}
   <div class="fig" id="tlfig" style="min-height:260px"><svg id="tl" role="img" aria-label="Timeline of Festus meetings and backlash"></svg></div>
   <div class="stat">
     <div><span class="num" id="lead">–</span><span>First alert would fire</span></div>
-    <div><span class="num" id="nmeet">–</span><span>Public meetings before the final vote</span></div>
-    <div><span class="num">48</span><span>Speakers at the San Jose hearing</span></div>
+    <div><span class="num" id="nmeet">–</span><span>Public milestones before the final vote</span></div>
   </div>
   <div class="grid" id="rcards"></div>
   <p class="note" style="margin-top:16px">These sample alerts were written from public news reports (St. Louis Public Radio, KCUR, Leader, E&amp;E News). In the full run, Ember writes them from the meeting recordings.</p>
   <div class="card" style="margin-top:14px">
     <h3>Same story, 250 miles west</h3>
     <p style="margin:0">Independence, MO gave a Nebius data center more than $6 billion in tax breaks. Voters removed two council members in April and recalled a third in September.</p>
-  </div>
-  <p class="note" style="margin-top:14px"><b>Real vs seeded.</b> San Jose items are real Ember output from the Nov 17 recording. Festus, Independence and the other California items are hand-written from news reports. Fairfield's recording was blocked by YouTube, and Festus has no council recordings after May 27, 2025, so those two stay seeded.</p>
-  <div class="grid">
-    <article class="card">
-      <h3>Who it's for</h3>
-      <p style="margin:0">Residents near a proposed project. Local reporters tracking a beat. Neighborhood groups that need to know when to show up.</p>
-    </article>
-    <article class="card">
-      <h3>What it takes to run</h3>
-      <p style="margin:0">A city with about two dozen meetings a year costs cents to cover. $10 covers roughly 900 full meetings, about $0.01 each.</p>
-    </article>
-    <article class="card">
-      <h3>What's next</h3>
-      <p style="margin:0">Address signup, email and SMS alerts, and more cities. School boards next.</p>
-    </article>
-    <article class="card">
-      <h3>Your address stays yours</h3>
-      <p style="margin:0">The address you pick is used only to rank items by distance. It never leaves your browser, and it is never sent to any server.</p>
-    </article>
   </div>
 </div></section>
 
@@ -138,10 +125,10 @@ ol.flow b{display:block}
     <span class="tag red">from Ember</span> <span class="tag">Impact 5/5</span> <span class="tag">Passed unanimously</span>
     <h3 style="font-size:24px">San Jose Council advances pause and standards for data centers</h3>
     <div class="impactbar"><i style="width:100%"></i></div>
-    <p style="margin:0">The council paused data center approvals citywide until standards are adopted. 48 public speakers, mostly in support. Next step: the vote on final standards and the urgency ordinance, <b>Dec 8, 1:30 p.m.</b></p>
+    <p class="tag red" id="cd" style="margin:0 0 8px" hidden></p><p style="margin:0">The council paused data center approvals citywide until standards are adopted. 48 public speakers, mostly in support. Next step: the vote on final standards and the urgency ordinance, <b>Dec 8, 1:30 p.m.</b></p>
     <p class="note" style="margin:10px 0 6px">Hear the moment, straight from the meeting recording:</p>
-    <audio id="clipAudio" controls preload="metadata" src="item-8-1-audio.mp3" style="width:100%"></audio>
-    <div class="row" style="margin-top:8px"><button class="pri" id="playClip">▶ Hear Item 8.1 (0:18 into the clip)</button><span class="note">Clip: 30 min of the hearing, Item 8.1 starts 18 seconds in. Quote heard: “we are calling loudly and clearly for you to put a moratorium on data centers.”</span></div>
+    <audio id="clipAudio" aria-label="Council meeting audio, Item 8.1" controls preload="metadata" src="item-8-1-audio.mp3" style="width:100%"></audio>
+    <div class="row" style="margin-top:8px"><button class="pri" id="playClip">▶ Hear Item 8.1 (0:18 into the clip)</button><span class="note">Clip: 30 min of the hearing, Item 8.1 starts 18 seconds in. A public speaker later in this clip says: “we are calling loudly and clearly for you to put a moratorium on data centers.”</span></div>
     <p class="note" style="margin:12px 0 4px">The alert email Ember wrote for a Downtown San Jose resident:</p>
     <pre style="white-space:pre-wrap">Subject: Public Comment on Item 8.1 - Data Center Pause and Standards
 
@@ -168,7 +155,7 @@ Downtown San Jose resident</pre>
       <div class="row" style="margin-bottom:10px">
         <label for="home" class="note">Home</label>
         <select id="home"></select>
-        <span class="note">Prefilled: 200 E Santa Clara St, Downtown San Jose · data centers · 1.5 mi radius. Change any of them and the list re-ranks.</span>
+        <span class="note">Prefilled: Downtown San Jose · data centers · 1.5 mi radius. Pick from 5 homes here (the CLI takes any typed address). Change anything and the list re-ranks.</span>
       </div>
       <div class="row" id="chips" style="margin-bottom:10px"></div>
       <label class="note" for="rad">Alert radius: <b id="radv"></b></label>
@@ -205,8 +192,8 @@ Downtown San Jose resident</pre>
   <div class="split">
     <div class="card">
       <span class="tag red">Audio in · 30:00 · Item 8.1 starts 0:18</span>
-      <audio controls preload="metadata" src="item-8-1-audio.mp3" style="width:100%;margin-top:10px"></audio>
-      <p class="note" style="margin:10px 0 0">Chunk 1907–3707 s of the Nov 17 meeting. Ember heard the whole 30 minutes, not a transcript of it.</p>
+      <audio aria-label="30-minute meeting chunk sent to Ember" controls preload="metadata" src="item-8-1-audio.mp3" style="width:100%;margin-top:10px"></audio>
+      <p class="note" style="margin:10px 0 0">Chunk 1907–3707 s of the Nov 17 meeting. Ember heard the whole 30 minutes, not a transcript of it. Item 8.1 starts in this chunk; the record at right was merged across chunks, which is why its clip runs to 6253 s.</p>
       <p class="note">Voiceover on the demo video was generated with Meta Muse speech.</p>
     </div>
     <div class="card">
@@ -256,14 +243,14 @@ Downtown San Jose resident</pre>
   </div>
   <p class="note">Spend is rebuilt from the trace file on every restart, so the guard cannot be fooled by a stale counter. Read the proof: <a href="https://github.com/divya-run/civic-ears/blob/main/traces/ember_trace.jsonl">traces/ember_trace.jsonl</a> · <a href="https://github.com/divya-run/civic-ears/blob/main/civic_ears/ember.py">civic_ears/ember.py</a> · <a href="https://github.com/divya-run/civic-ears/blob/main/civic_ears/extract.py">civic_ears/extract.py</a></p>
   <h2 style="margin-top:32px">What $10 buys</h2>
-  <p class="sub">Ember costs $0.10 per million input tokens and $0.50 per million output. Audio token rates aren't published, so the pipeline measures them on its first call and recalibrates. The default below is an assumption.</p>
+  <p class="sub">Ember costs $0.10 per million input tokens and $0.50 per million output. Audio token rates aren't published, so the pipeline measures them on its first call and recalibrates. The default below is the rate measured on the San Jose run; change it to test other rates.</p>
   <div class="split">
     <div class="card">
       <label class="note" for="hrs">Meeting hours per month: <b id="hrsv"></b></label>
       <input type="range" id="hrs" min="10" max="2000" step="10" value="400">
       <div class="row">
-        <label class="note" for="tps">Audio tokens per second (assumed)</label>
-        <input type="number" id="tps" value="32" min="1" max="500">
+        <label class="note" for="tps">Audio tokens per second (measured on the San Jose run)</label>
+        <input type="number" id="tps" value="12.66" min="1" max="500" step="0.01">
       </div>
       <div class="row">
         <label class="note" for="cap">Hard budget cap ($)</label>
@@ -279,14 +266,6 @@ Downtown San Jose resident</pre>
       <p class="note" id="measuredNote"></p>
     </div>
   </div>
-  <h2 style="margin-top:32px">What Ember returns for each item</h2>
-  <p class="note">Shape of one record; values are illustrative.</p>
-  <pre>{ "title": "Data center development agreement",
-  "topic": "data_center", "stage": "public_hearing", "impact": 5,
-  "location_text": "north of US-67 and west of Old England Road",
-  "public_comment": { "speakers": 40, "mostly": "oppose" },
-  "next_step": { "what": "Final council vote", "date": "2026-03-30" },
-  "clip_start_sec": 600, "clip_end_sec": 2400 }</pre>
   <p class="note">Every call is logged with its token counts and cost in traces/ember_trace.jsonl. The pipeline stops itself before going over the cap.</p>
   <h2 style="margin-top:36px">Why it works</h2>
   <p class="sub">Four facts, no jargon.</p>
@@ -310,6 +289,27 @@ Downtown San Jose resident</pre>
       <span class="tag">Demo</span>
       <h3>Real meeting, real numbers</h3>
       <p style="margin:0">San Jose, Nov 17: 6,601 seconds of audio, 5 calls, $0.0106. The trace is in the repo. This page is the demo.</p>
+    </article>
+  </div>
+</div></section>
+<section class="band" id="about"><div class="wrap">
+  <p class="note" style="margin-top:14px"><b>Real vs seeded.</b> Only items tagged "from Ember" are real Ember output, from the San Jose Nov 17 recording. Everything else, including the other San Jose projects, Festus, Independence and Fairfield, is hand-written from news reports. Fairfield's recording was blocked by YouTube, and Festus has no council recordings after May 27, 2025.</p>
+  <div class="grid">
+    <article class="card">
+      <h3>Who it's for</h3>
+      <p style="margin:0">Residents near a proposed project. Local reporters tracking a beat. Neighborhood groups that need to know when to show up.</p>
+    </article>
+    <article class="card">
+      <h3>What it takes to run</h3>
+      <p style="margin:0">A city with about two dozen meetings a year costs cents to cover. $10 covers roughly 900 full meetings, about $0.01 each.</p>
+    </article>
+    <article class="card">
+      <h3>What's next</h3>
+      <p style="margin:0">Address signup, email and SMS alerts, and more cities. School boards next.</p>
+    </article>
+    <article class="card">
+      <h3>Your address stays yours</h3>
+      <p style="margin:0">The address you pick is used only to rank items by distance. It never leaves your browser, and it is never sent to any server.</p>
     </article>
   </div>
 </div></section>
@@ -368,7 +368,6 @@ const LIVE=[
  {id:5,city:'San Jose',t:'Data center with 21 generators off West Trimble',topic:['data_center','environment'],ll:[37.3941,-121.9419],impact:5,stage:'Application on file',s:'Would remove 224 trees and add a private substation.',next:'Citywide data center rules return to council in December.',to:'San Jose City Council'},
  {id:6,city:'San Jose',t:'Two data centers near Silver Creek Valley Rd & Great Oaks Pkwy',topic:['data_center'],ll:[37.2447,-121.7860],impact:5,stage:'Pending',s:'516,000 and 444,436 sq ft projects near Highway 85.',next:'Citywide data center rules return to council in December.',to:'San Jose City Council'},
  {id:7,city:'San Jose',t:'Council votes on citywide data center standards, Dec 8',topic:['data_center','environment'],ll:null,impact:5,stage:'Vote Dec 8, 1:30 p.m.',s:'Final standards plus an urgency ordinance so they take effect immediately. Fees of $5.20 per sq ft and $50,101 per MW are on the table.',next:'Send written comments before the Dec 8 council hearing at 1:30 p.m.',to:'San Jose City Council'},
- {id:9,city:'San Jose',t:'Council paused data center approvals Nov 17, covering 12 proposals',topic:['data_center'],ll:null,impact:5,stage:'Moratorium (pause)',s:'Item 8.1, file 26-1220: unanimous pause on data center and large energy use approvals until uniform standards are adopted.',next:'Standards and urgency ordinance come to a vote Dec 8.',to:'San Jose City Council'},
  {id:8,city:'Fairfield',t:'Data center moratorium expires Dec 25 unless renewed',topic:['data_center'],ll:[38.3010,-121.9620],impact:5,stage:'Moratorium (45 days)',s:'Adopted unanimously Nov 10 after NorthPoint Development asked about a 289–300 acre site east of Vanden Road. Renewal needs 6 of 7 votes.',next:'Extension vote must happen before Dec 25.',to:'Fairfield City Council'},
 ];
 
@@ -521,7 +520,7 @@ document.getElementById('copy').onclick=async()=>{try{await navigator.clipboard.
 /* ---------- Cost ---------- */
 const hrs=document.getElementById('hrs'),tps=document.getElementById('tps'),cap=document.getElementById('cap');
 function calc(){
-  const h=+hrs.value,t=Math.max(1,+tps.value||32),c=Math.min(10,Math.max(1,+cap.value||8));
+  const h=+hrs.value,t=Math.max(1,+tps.value||12.66),c=Math.min(10,Math.max(1,+cap.value||8));
   const perHr=(t*3600)/1e6*0.10+ (2*2500)/1e6*0.50; // 2 chunks/hr, ~2.5K output tokens each
   document.getElementById('hrsv').textContent=h.toLocaleString();
   document.getElementById('cost').textContent='$'+(h*perHr).toFixed(2);
@@ -547,6 +546,7 @@ async function loadStats(){
   }catch(_){}
 }
 
+(function(){const el=document.getElementById('cd');const n=Math.ceil((new Date('2026-12-08T13:30:00-08:00')-new Date())/864e5);if(n>=0){el.textContent=n===0?'Vote today, 1:30 p.m.':'Vote in '+n+' day'+(n>1?'s':'');el.hidden=false;}})();
 route();loadPipeline();loadStats();
 }
 </script>
